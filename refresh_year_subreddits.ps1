@@ -11,7 +11,7 @@
 # Set Window Title
 $Host.UI.RawUI.WindowTitle = "reddit-scraper-yearly-update"
 Write-Host "Starting Reddit Scraper (Yearly Update)..." -ForegroundColor Cyan
-Set-Location "D:\Projects\_Projects_Synced\music-library\reddit-scraper"
+Set-Location "B:\Projects\_Projects_Synced\music-library\reddit-scraper"
 
 # ==========================================
 # 1. EXCLUSION LIST (BANNED SUBREDDITS)
