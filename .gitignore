@@ -13,3 +13,4 @@ secret*
 *.DS_Store
 
 notebooks/
+config.py
