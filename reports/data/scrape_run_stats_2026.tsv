@@ -1,0 +1,202 @@
+sub	status	posts_fetched	saved_tsv	elapsed_sec	error	timestamp
+2000smusic	saved	31	logs\2000smusic_top-year_1000_1797721630.tsv	6.534		2026-12-19T23:07:03+00:00
+2010smusic	saved	291	logs\2010smusic_top-year_1000_1797721636.tsv	6.713		2026-12-19T23:07:10+00:00
+2020smusic	skipped_low_yield	0		0.138		2026-12-19T23:07:16+00:00
+50smusic	saved	60	logs\50smusic_top-year_1000_1797721642.tsv	5.529		2026-12-19T23:07:17+00:00
+60smusic	saved	106	logs\60smusic_top-year_1000_1797721648.tsv	5.671		2026-12-19T23:07:22+00:00
+70smusic	saved	139	logs\70smusic_top-year_1000_1797721654.tsv	6.42		2026-12-19T23:07:28+00:00
+80shiphop	saved	47	logs\80shiphop_top-year_1000_1797721663.tsv	8.738		2026-12-19T23:07:34+00:00
+80smusic	saved	142	logs\80smusic_top-year_1000_1797721669.tsv	6.136		2026-12-19T23:07:43+00:00
+90salternative	saved	287	logs\90salternative_top-year_1000_1797721675.tsv	5.85		2026-12-19T23:07:49+00:00
+90shiphop	skipped_low_yield	1		7.56		2026-12-19T23:07:55+00:00
+90smusic	saved	71	logs\90smusic_top-year_1000_1797721689.tsv	6.211		2026-12-19T23:08:02+00:00
+90srock	saved	17	logs\90srock_top-year_1000_1797721691.tsv	2.009		2026-12-19T23:08:09+00:00
+acidhouse	saved	89	logs\acidhouse_top-year_1000_1797721701.tsv	10.486		2026-12-19T23:08:11+00:00
+africanmusic	saved	35	logs\africanmusic_top-year_1000_1797721704.tsv	2.796		2026-12-19T23:08:21+00:00
+afrobeat	saved	171	logs\afrobeat_top-year_1000_1797721710.tsv	5.639		2026-12-19T23:08:24+00:00
+afropop	skipped_low_yield	2		0.32		2026-12-19T23:08:30+00:00
+aggrotech	saved	19	logs\aggrotech_top-year_1000_1797721711.tsv	1.246		2026-12-19T23:08:30+00:00
+altcountry	saved	101	logs\altcountry_top-year_1000_1797721719.tsv	7.99		2026-12-19T23:08:31+00:00
+alternativerock	saved	42	logs\alternativerock_top-year_1000_1797721725.tsv	6.338		2026-12-19T23:08:39+00:00
+ambientmusic	saved	24	logs\ambientmusic_top-year_1000_1797721731.tsv	5.39		2026-12-19T23:08:45+00:00
+americana	saved	60	logs\americana_top-year_1000_1797721743.tsv	12.106		2026-12-19T23:08:51+00:00
+animemusic	saved	66	logs\animemusic_top-year_1000_1797721757.tsv	13.668		2026-12-19T23:09:03+00:00
+artpop	skipped_low_yield	0		0.372		2026-12-19T23:09:17+00:00
+atmosphericdnb	saved	116	logs\atmosphericdnb_top-year_1000_1797721763.tsv	5.512		2026-12-19T23:09:17+00:00
+baroque	saved	185	logs\baroque_top-year_1000_1797721771.tsv	8.024		2026-12-19T23:09:23+00:00
+bassheavy	skipped_low_yield	1		0.518		2026-12-19T23:09:31+00:00
+bedroompop	saved	103	logs\bedroompop_top-year_1000_1797721780.tsv	8.765		2026-12-19T23:09:31+00:00
+bigband	saved	3	logs\bigband_top-year_1000_1797721781.tsv	0.7		2026-12-19T23:09:40+00:00
+bigbeat	saved	12	logs\bigbeat_top-year_1000_1797721781.tsv	0.67		2026-12-19T23:09:41+00:00
+binauralmusic	skipped_low_yield	0		0.289		2026-12-19T23:09:41+00:00
+blackmetal	saved	141	logs\blackmetal_top-year_1000_1797721787.tsv	5.487		2026-12-19T23:09:42+00:00
+bluegrass	saved	16	logs\bluegrass_top-year_1000_1797721795.tsv	7.677		2026-12-19T23:09:47+00:00
+blues	saved	13	logs\blues_top-year_1000_1797721803.tsv	7.954		2026-12-19T23:09:55+00:00
+bluesrock	saved	117	logs\bluesrock_top-year_1000_1797721811.tsv	8.86		2026-12-19T23:10:03+00:00
+bossanova	error	0		0.126	received 404 HTTP response	2026-12-19T23:10:11+00:00
+boybands	saved	66	logs\boybands_top-year_1000_1797721821.tsv	9.225		2026-12-19T23:10:12+00:00
+brazilianmusic	saved	94	logs\brazilianmusic_top-year_1000_1797721831.tsv	10.248		2026-12-19T23:10:21+00:00
+breakbeat	saved	94	logs\breakbeat_top-year_1000_1797721839.tsv	7.816		2026-12-19T23:10:31+00:00
+britpop	saved	24	logs\britpop_top-year_1000_1797721846.tsv	7.099		2026-12-19T23:10:39+00:00
+brostep	skipped_low_yield	0		0.251		2026-12-19T23:10:46+00:00
+burial	saved	30	logs\burial_top-year_1000_1797721851.tsv	5.19		2026-12-19T23:10:46+00:00
+celticpunk	saved	4	logs\celticpunk_top-year_1000_1797721852.tsv	0.905		2026-12-19T23:10:51+00:00
+chillmusic	saved	98	logs\chillmusic_top-year_1000_1797721861.tsv	9.009		2026-12-19T23:10:52+00:00
+chillwave	saved	41	logs\chillwave_top-year_1000_1797721865.tsv	3.807		2026-12-19T23:11:01+00:00
+choralmusic	saved	56	logs\choralmusic_top-year_1000_1797721875.tsv	9.422		2026-12-19T23:11:05+00:00
+classicrock	saved	80	logs\classicrock_top-year_1000_1797721881.tsv	6.357		2026-12-19T23:11:15+00:00
+codingmusic	skipped_low_yield	0		0.159		2026-12-19T23:11:21+00:00
+coldwave	saved	23	logs\coldwave_top-year_1000_1797721883.tsv	1.565		2026-12-19T23:11:21+00:00
+complextro	skipped_low_yield	1		0.213		2026-12-19T23:11:23+00:00
+contemporary	saved	6	logs\contemporary_top-year_1000_1797721884.tsv	1.231		2026-12-19T23:11:23+00:00
+cpop	saved	84	logs\cpop_top-year_1000_1797721893.tsv	8.727		2026-12-19T23:11:24+00:00
+cyberpunk_music	saved	118	logs\cyberpunk-music_top-year_1000_1797721902.tsv	9.446		2026-12-19T23:11:33+00:00
+dancehall	saved	12	logs\dancehall_top-year_1000_1797721913.tsv	10.735		2026-12-19T23:11:42+00:00
+darkjazz	saved	6	logs\darkjazz_top-year_1000_1797721914.tsv	0.641		2026-12-19T23:11:53+00:00
+darkwave	saved	76	logs\darkwave_top-year_1000_1797721922.tsv	7.87		2026-12-19T23:11:54+00:00
+deathcore	saved	38	logs\deathcore_top-year_1000_1797721927.tsv	5.312		2026-12-19T23:12:02+00:00
+deathmetal	saved	193	logs\deathmetal_top-year_1000_1797721933.tsv	5.745		2026-12-19T23:12:07+00:00
+deephouse	saved	160	logs\deephouse_top-year_1000_1797721941.tsv	8.622		2026-12-19T23:12:13+00:00
+desertblues	skipped_low_yield	0		0.237		2026-12-19T23:12:21+00:00
+disco	saved	124	logs\disco_top-year_1000_1797721948.tsv	6.845		2026-12-19T23:12:21+00:00
+djent	saved	9	logs\djent_top-year_1000_1797721955.tsv	6.315		2026-12-19T23:12:28+00:00
+dnb	saved	20	logs\dnb_top-year_1000_1797721962.tsv	7.626		2026-12-19T23:12:35+00:00
+doommetal	saved	5	logs\doommetal_top-year_1000_1797721969.tsv	7.248		2026-12-19T23:12:42+00:00
+downtempo	saved	210	logs\downtempo_top-year_1000_1797721975.tsv	5.043		2026-12-19T23:12:49+00:00
+dreampop	saved	134	logs\dreampop_top-year_1000_1797721984.tsv	9.359		2026-12-19T23:12:55+00:00
+dub	saved	28	logs\dub_top-year_1000_1797721992.tsv	7.696		2026-12-19T23:13:04+00:00
+dubstep	saved	6	logs\dubstep_top-year_1000_1797721997.tsv	5.778		2026-12-19T23:13:12+00:00
+dubtechno	saved	93	logs\dubtechno_top-year_1000_1797722004.tsv	7.13		2026-12-19T23:13:17+00:00
+earlymusic	saved	154	logs\earlymusic_top-year_1000_1797722009.tsv	4.838		2026-12-19T23:13:24+00:00
+ebm	saved	55	logs\ebm_top-year_1000_1797722013.tsv	3.494		2026-12-19T23:13:29+00:00
+electronicmusic	saved	105	logs\electronicmusic_top-year_1000_1797722019.tsv	5.782		2026-12-19T23:13:33+00:00
+electroswing	saved	45	logs\electroswing_top-year_1000_1797722020.tsv	1.843		2026-12-19T23:13:39+00:00
+elephant6	skipped_low_yield	0		2.398		2026-12-19T23:13:40+00:00
+elitistclassical	saved	131	logs\elitistclassical_top-year_1000_1797722025.tsv	1.982		2026-12-19T23:13:43+00:00
+exotica	saved	3	logs\exotica_top-year_1000_1797722026.tsv	1.22		2026-12-19T23:13:45+00:00
+flamenco	saved	22	logs\flamenco_top-year_1000_1797722030.tsv	3.607		2026-12-19T23:13:46+00:00
+folk	saved	32	logs\folk_top-year_1000_1797722038.tsv	8.71		2026-12-19T23:13:50+00:00
+folkmetal	saved	135	logs\folkmetal_top-year_1000_1797722046.tsv	7.389		2026-12-19T23:13:58+00:00
+freejazz	saved	29	logs\freejazz_top-year_1000_1797722050.tsv	4.298		2026-12-19T23:14:06+00:00
+frenchhouse	saved	94	logs\frenchhouse_top-year_1000_1797722060.tsv	9.531		2026-12-19T23:14:10+00:00
+frenchrap	saved	53	logs\frenchrap_top-year_1000_1797722067.tsv	7.531		2026-12-19T23:14:20+00:00
+frisson	saved	86	logs\frisson_top-year_1000_1797722072.tsv	5.087		2026-12-19T23:14:27+00:00
+futurebass	skipped_low_yield	0		0.293		2026-12-19T23:14:32+00:00
+futurebeats	saved	5	logs\futurebeats_top-year_1000_1797722075.tsv	2.764		2026-12-19T23:14:32+00:00
+futuregarage	saved	23	logs\futuregarage_top-year_1000_1797722076.tsv	1.097		2026-12-19T23:14:35+00:00
+futuresynth	saved	94	logs\futuresynth_top-year_1000_1797722082.tsv	6.076		2026-12-19T23:14:36+00:00
+gamemusic	saved	22	logs\gamemusic_top-year_1000_1797722089.tsv	6.869		2026-12-19T23:14:42+00:00
+garagepunk	saved	89	logs\garagepunk_top-year_1000_1797722096.tsv	7.148		2026-12-19T23:14:49+00:00
+garagerock	saved	125	logs\garagerock_top-year_1000_1797722105.tsv	8.939		2026-12-19T23:14:56+00:00
+germanrap	saved	29	logs\germanrap_top-year_1000_1797722112.tsv	6.622		2026-12-19T23:15:05+00:00
+glitchhop	saved	4	logs\glitchhop_top-year_1000_1797722113.tsv	1.323		2026-12-19T23:15:12+00:00
+grime	saved	13	logs\grime_top-year_1000_1797722120.tsv	6.738		2026-12-19T23:15:13+00:00
+grindcore	saved	75	logs\grindcore_top-year_1000_1797722127.tsv	7.189		2026-12-19T23:15:20+00:00
+guiltypleasuremusic	saved	198	logs\guiltypleasuremusic_top-year_1000_1797722133.tsv	5.701		2026-12-19T23:15:27+00:00
+gypsyjazz	saved	27	logs\gypsyjazz_top-year_1000_1797722135.tsv	2.399		2026-12-19T23:15:33+00:00
+hiphop	saved	38	logs\hiphop_top-year_1000_1797722146.tsv	10.497		2026-12-19T23:15:35+00:00
+hiphopheads	saved	28	logs\hiphopheads_top-year_1000_1797722150.tsv	4.357		2026-12-19T23:15:46+00:00
+hiphopheadsnorthwest	skipped_low_yield	0		0.191		2026-12-19T23:15:50+00:00
+house	saved	132	logs\house_top-year_1000_1797722156.tsv	5.729		2026-12-19T23:15:50+00:00
+hyperpop	skipped_low_yield	2		6.48		2026-12-19T23:15:56+00:00
+icm	saved	12	logs\icm_top-year_1000_1797722172.tsv	9.679		2026-12-19T23:16:03+00:00
+idm	saved	25	logs\idm_top-year_1000_1797722179.tsv	6.488		2026-12-19T23:16:12+00:00
+indianindie	skipped_low_yield	0		0.275		2026-12-19T23:16:19+00:00
+indie	saved	16	logs\indie_top-year_1000_1797722188.tsv	9.021		2026-12-19T23:16:19+00:00
+indiefolk	saved	61	logs\indiefolk_top-year_1000_1797722201.tsv	13.344		2026-12-19T23:16:28+00:00
+indieheads	saved	12	logs\indieheads_top-year_1000_1797722207.tsv	5.877		2026-12-19T23:16:41+00:00
+indierock	saved	158	logs\indierock_top-year_1000_1797722217.tsv	9.336		2026-12-19T23:16:47+00:00
+industrialmetal	saved	3	logs\industrialmetal_top-year_1000_1797722218.tsv	1.167		2026-12-19T23:16:57+00:00
+industrialmusic	saved	17	logs\industrialmusic_top-year_1000_1797722225.tsv	7.218		2026-12-19T23:16:58+00:00
+instrumentals	saved	4	logs\instrumentals_top-year_1000_1797722226.tsv	0.643		2026-12-19T23:17:05+00:00
+italianmusic	saved	178	logs\italianmusic_top-year_1000_1797722234.tsv	8.234		2026-12-19T23:17:06+00:00
+japanesemusic	saved	31	logs\japanesemusic_top-year_1000_1797722242.tsv	8.045		2026-12-19T23:17:14+00:00
+jazz	saved	8	logs\jazz_top-year_1000_1797722249.tsv	6.968		2026-12-19T23:17:22+00:00
+jazzfusion	saved	127	logs\jazzfusion_top-year_1000_1797722255.tsv	6.243		2026-12-19T23:17:29+00:00
+jazznoir	saved	31	logs\jazznoir_top-year_1000_1797722256.tsv	1.139		2026-12-19T23:17:35+00:00
+jazzyhiphop	saved	5	logs\jazzyhiphop_top-year_1000_1797722257.tsv	0.286		2026-12-19T23:17:36+00:00
+jpop	saved	102	logs\jpop_top-year_1000_1797722265.tsv	8.32		2026-12-19T23:17:37+00:00
+jungle	saved	33	logs\jungle_top-year_1000_1797722271.tsv	6.285		2026-12-19T23:17:45+00:00
+kindie	saved	58	logs\kindie_top-year_1000_1797722274.tsv	2.442		2026-12-19T23:17:51+00:00
+koreanrock	saved	10	logs\koreanrock_top-year_1000_1797722275.tsv	1.496		2026-12-19T23:17:54+00:00
+kpop	saved	27	logs\kpop_top-year_1000_1797722282.tsv	7.027		2026-12-19T23:17:55+00:00
+krautrock	saved	38	logs\krautrock_top-year_1000_1797722291.tsv	9.127		2026-12-19T23:18:02+00:00
+latinpopheads	skipped_low_yield	0		0.144		2026-12-19T23:18:11+00:00
+liftingmusic	saved	7	logs\liftingmusic_top-year_1000_1797722293.tsv	1.423		2026-12-19T23:18:11+00:00
+lostwave	saved	25	logs\lostwave_top-year_1000_1797722300.tsv	7.331		2026-12-19T23:18:13+00:00
+mathcore	saved	35	logs\mathcore_top-year_1000_1797722308.tsv	7.563		2026-12-19T23:18:20+00:00
+mathrock	saved	44	logs\mathrock_top-year_1000_1797722314.tsv	6.578		2026-12-19T23:18:28+00:00
+melancholymusic	skipped_low_yield	0		0.137		2026-12-19T23:18:34+00:00
+melodichouse	saved	19	logs\melodichouse_top-year_1000_1797722317.tsv	2.414		2026-12-19T23:18:34+00:00
+metal	saved	157	logs\metal_top-year_1000_1797722322.tsv	5.546		2026-12-19T23:18:37+00:00
+metalcore	saved	68	logs\metalcore_top-year_1000_1797722328.tsv	5.168		2026-12-19T23:18:42+00:00
+minimal	saved	79	logs\minimal_top-year_1000_1797722334.tsv	5.936		2026-12-19T23:18:48+00:00
+modernjazz	saved	232	logs\modernjazz_top-year_1000_1797722342.tsv	8.74		2026-12-19T23:18:54+00:00
+modernrockmusic	saved	10	logs\modernrockmusic_top-year_1000_1797722343.tsv	1.178		2026-12-19T23:19:02+00:00
+monsterfuzz	saved	5	logs\monsterfuzz_top-year_1000_1797722344.tsv	0.223		2026-12-19T23:19:03+00:00
+motown	saved	45	logs\motown_top-year_1000_1797722352.tsv	8.233		2026-12-19T23:19:04+00:00
+musicforconcentration	saved	55	logs\musicforconcentration_top-year_1000_1797722354.tsv	2.406		2026-12-19T23:19:12+00:00
+neopsychedelia	saved	16	logs\neopsychedelia_top-year_1000_1797722355.tsv	0.956		2026-12-19T23:19:14+00:00
+neosoul	saved	38	logs\neosoul_top-year_1000_1797722364.tsv	8.961		2026-12-19T23:19:15+00:00
+newmusic	saved	135	logs\newmusic_top-year_1000_1797722375.tsv	10.41		2026-12-19T23:19:24+00:00
+newretrowave	saved	72	logs\newretrowave_top-year_1000_1797722381.tsv	6.769		2026-12-19T23:19:35+00:00
+newwave	saved	258	logs\newwave_top-year_1000_1797722388.tsv	6.781		2026-12-19T23:19:41+00:00
+nightdrive	skipped_low_yield	0		0.147		2026-12-19T23:19:48+00:00
+noiserock	saved	56	logs\noiserock_top-year_1000_1797722393.tsv	5.175		2026-12-19T23:19:48+00:00
+nowave	saved	3	logs\nowave_top-year_1000_1797722394.tsv	0.487		2026-12-19T23:19:53+00:00
+nudisco	skipped_low_yield	0		0.142		2026-12-19T23:19:54+00:00
+nujazz	skipped_low_yield	0		0.142		2026-12-19T23:19:54+00:00
+oldelectronicmusic	saved	294	logs\oldelectronicmusic_top-year_1000_1797722400.tsv	6.104		2026-12-19T23:19:54+00:00
+oldiesmusic	saved	100	logs\oldiesmusic_top-year_1000_1797722407.tsv	6.786		2026-12-19T23:20:00+00:00
+oldskoolrave	saved	29	logs\oldskoolrave_top-year_1000_1797722413.tsv	5.977		2026-12-19T23:20:07+00:00
+outlawcountry	saved	40	logs\outlawcountry_top-year_1000_1797722424.tsv	10.748		2026-12-19T23:20:13+00:00
+popheads	saved	15	logs\popheads_top-year_1000_1797722428.tsv	4.218		2026-12-19T23:20:24+00:00
+posthardcore	saved	94	logs\posthardcore_top-year_1000_1797722433.tsv	5.381		2026-12-19T23:20:28+00:00
+postmetal	saved	37	logs\postmetal_top-year_1000_1797722440.tsv	6.726		2026-12-19T23:20:33+00:00
+postpunk	saved	219	logs\postpunk_top-year_1000_1797722446.tsv	6.278		2026-12-19T23:20:40+00:00
+postrock	saved	39	logs\postrock_top-year_1000_1797722453.tsv	6.891		2026-12-19T23:20:46+00:00
+powermetal	saved	132	logs\powermetal_top-year_1000_1797722459.tsv	5.145		2026-12-19T23:20:53+00:00
+progmetal	saved	125	logs\progmetal_top-year_1000_1797722464.tsv	5.268		2026-12-19T23:20:59+00:00
+psybient	saved	164	logs\psybient_top-year_1000_1797722470.tsv	5.788		2026-12-19T23:21:04+00:00
+psychedelicrock	saved	22	logs\psychedelicrock_top-year_1000_1797722476.tsv	6.077		2026-12-19T23:21:10+00:00
+punk_rock	saved	170	logs\punk-rock_top-year_1000_1797722485.tsv	9.734		2026-12-19T23:21:16+00:00
+rainymood	skipped_low_yield	0		0.15		2026-12-19T23:21:25+00:00
+realdubstep	saved	34	logs\realdubstep_top-year_1000_1797722492.tsv	6.645		2026-12-19T23:21:26+00:00
+reggae	saved	9	logs\reggae_top-year_1000_1797722500.tsv	7.606		2026-12-19T23:21:32+00:00
+rock	saved	57	logs\rock_top-year_1000_1797722507.tsv	7.387		2026-12-19T23:21:40+00:00
+rootsmusic	saved	20	logs\rootsmusic_top-year_1000_1797722507.tsv	0.29		2026-12-19T23:21:47+00:00
+samplehunters	saved	49	logs\samplehunters_top-year_1000_1797722518.tsv	10.279		2026-12-19T23:21:47+00:00
+screamo	saved	22	logs\screamo_top-year_1000_1797722526.tsv	7.784		2026-12-19T23:21:58+00:00
+shoegaze	saved	5	logs\shoegaze_top-year_1000_1797722536.tsv	10.653		2026-12-19T23:22:06+00:00
+ska	saved	18	logs\ska_top-year_1000_1797722544.tsv	7.498		2026-12-19T23:22:16+00:00
+skapunk	saved	4	logs\skapunk_top-year_1000_1797722546.tsv	2.494		2026-12-19T23:22:24+00:00
+slowcore	saved	42	logs\slowcore_top-year_1000_1797722556.tsv	9.802		2026-12-19T23:22:26+00:00
+sludge	saved	12	logs\sludge_top-year_1000_1797722563.tsv	6.93		2026-12-19T23:22:36+00:00
+soca	skipped_low_yield	2		0.64		2026-12-19T23:22:43+00:00
+soundsvintage	error	0		0.143	received 403 HTTP response	2026-12-19T23:22:44+00:00
+spacebass	saved	8	logs\spacebass_top-year_1000_1797722570.tsv	6.528		2026-12-19T23:22:44+00:00
+spacemusic	saved	80	logs\spacemusic_top-year_1000_1797722572.tsv	2.137		2026-12-19T23:22:50+00:00
+speedmetal	saved	6	logs\speedmetal_top-year_1000_1797722573.tsv	0.42		2026-12-19T23:22:52+00:00
+stonerrock	saved	16	logs\stonerrock_top-year_1000_1797722581.tsv	7.98		2026-12-19T23:22:53+00:00
+surfpunk	saved	12	logs\surfpunk_top-year_1000_1797722584.tsv	3.382		2026-12-19T23:23:01+00:00
+surfrock	saved	226	logs\surfrock_top-year_1000_1797722592.tsv	7.793		2026-12-19T23:23:04+00:00
+symphonicmetal	saved	120	logs\symphonicmetal_top-year_1000_1797722598.tsv	6.287		2026-12-19T23:23:12+00:00
+synthrock	skipped_low_yield	0		0.14		2026-12-19T23:23:18+00:00
+synthwave	saved	122	logs\synthwave_top-year_1000_1797722601.tsv	2.63		2026-12-19T23:23:18+00:00
+tech_house	saved	38	logs\tech-house_top-year_1000_1797722609.tsv	7.723		2026-12-19T23:23:21+00:00
+techno	saved	100	logs\techno_top-year_1000_1797722615.tsv	6.262		2026-12-19T23:23:29+00:00
+theoverload	saved	61	logs\theoverload_top-year_1000_1797722621.tsv	6.19		2026-12-19T23:23:35+00:00
+thrashmetal	saved	103	logs\thrashmetal_top-year_1000_1797722626.tsv	4.899		2026-12-19T23:23:41+00:00
+trap	saved	26	logs\trap_top-year_1000_1797722631.tsv	4.795		2026-12-19T23:23:46+00:00
+trapmuzik	skipped_low_yield	2		1.129		2026-12-19T23:23:51+00:00
+treemusic	saved	10	logs\treemusic_top-year_1000_1797722638.tsv	5.757		2026-12-19T23:23:52+00:00
+triphop	saved	47	logs\triphop_top-year_1000_1797722644.tsv	5.951		2026-12-19T23:23:58+00:00
+tropicalhouse	skipped_low_yield	0		0.139		2026-12-19T23:24:04+00:00
+ukgarage	saved	14	logs\ukgarage_top-year_1000_1797722654.tsv	10.308		2026-12-19T23:24:04+00:00
+undergroundmusic	skipped_low_yield	0		0.149		2026-12-19T23:24:14+00:00
+unheardof	saved	70	logs\unheardof_top-year_1000_1797722663.tsv	8.897		2026-12-19T23:24:14+00:00
+vaporwave	saved	13	logs\vaporwave_top-year_1000_1797722670.tsv	6.515		2026-12-19T23:24:23+00:00
+vikingmetal	skipped_low_yield	0		0.229		2026-12-19T23:24:30+00:00
+vintageobscura	saved	424	logs\vintageobscura_top-year_1000_1797722676.tsv	5.702		2026-12-19T23:24:30+00:00
+witch_house	saved	44	logs\witch-house_top-year_1000_1797722682.tsv	6.672		2026-12-19T23:24:36+00:00
+worldmusic	saved	187	logs\worldmusic_top-year_1000_1797722688.tsv	5.497		2026-12-19T23:24:42+00:00

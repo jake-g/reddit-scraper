@@ -131,26 +131,34 @@ to `legacy/` as well.
 
 ### Execution, Post-Run Review
 
-- [ ] Commit 2026 prep changes.
-- [ ] Run initial 2026 yearly scrape on PC (`refresh_year_subreddits.ps1` or
-      `make run`).
+- [x] Commit 2026 prep changes (`dc75029`, `b9fbfc7`).
+- [x] Run initial 2026 yearly scrape on PC (17m47s, 172 saved, 12,087 media
+      posts, 27 low-yield `<3`, 2 errors).
 - [ ] Run Dec 30 year-end re-run (reuse cache for unchanged subs; use
       `--no-cache` or move cached TSVs for final top-of-year refresh).
-- [ ] Review `reports/data/scrape_run_stats_2026.tsv` for errors, zero-post
-      staples (check the 16 subs that yielded 0 in 2025), and low-yield subs.
+- [x] Review `reports/data/scrape_run_stats_2026.tsv` for errors, zero-post
+      staples, and low-yield subs (10/13 2025 zero-post staples bounced back;
+      only `futurebass` (0), `synthrock` (0), and `90shiphop` (1) stayed low).
+- [ ] Manually check error subs before archiving: `bossanova` (404, likely
+      deleted/banned) and `soundsvintage` (403, likely private/restricted).
 - [ ] Merge 2026 logs into `db/new_2026/` via
       `notebooks/merge_reddit_logs.ipynb`.
 - [ ] Match 2026 tracks and albums to YTMusic and grade with Gemini.
 - [ ] Apply `MERGE_MAP`, album threshold (`>= 8` or allowlisted), and `>= 10`
       track floor when creating or updating YTMusic playlists.
-- [ ] Run `make -C reddit-scraper report` to update `scrape_history.tsv`,
-      `historical_scrape_report.md`, and all 7 plots with 2026 data.
-- [ ] Revisit `PURGATORY_SUBS` (11): `LatinPopHeads`, `Sludge`, `Elephant6`,
-      `GermanRap`, `Grindcore`, `Ska`, `nightdrive`, `stonerrock`, `vaporwave`,
-      `UKGarage`, `UndergroundMusic`.
-- [ ] Evaluate re-added subs (3): `reggae`, `witch_house`, `TropicalHouse`.
-- [ ] Evaluate recovered 2025 subs (5): `complextro`, `electroswing`,
-      `garagepunk`, `neosoul`, `motown`.
+- [ ] Run `make -C reddit-scraper report` after grading to update
+      `scrape_history.tsv`, `historical_scrape_report.md`, and all 7 plots
+      with 2026 match/pass metrics.
+- [ ] Revisit `PURGATORY_SUBS` (11) using 2026 results:
+  - **Promote candidates (bounced back):** `Grindcore` (75), `GermanRap` (29),
+    `Ska` (18), `stonerrock` (16), `UKGarage` (14), `vaporwave` (13),
+    `Sludge` (12).
+  - **Archive candidates (0 posts):** `LatinPopHeads`, `Elephant6`,
+    `nightdrive`, `UndergroundMusic`.
+- [ ] Evaluate re-added subs (3): `witch_house` (44, keep), `reggae` (9, keep),
+      `TropicalHouse` (0, archive candidate).
+- [ ] Evaluate recovered 2025 subs (5): `garagepunk` (89), `electroswing` (45),
+      `motown` (45), `neosoul` (38), `complextro` (1, review).
 - [ ] Consider optional new subs for future runs: `GaragePunk` (now active),
       `UKHipHop`, `synthpop`, `soul`, `funk`, `afrobeats` (and re-check
       `citypop`).

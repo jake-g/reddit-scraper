@@ -13,8 +13,8 @@ Consolidated from `reports/data/scrape_history.tsv` and current YouTube Music pl
 | Graveyard (dated archive) | 15 |
 | Banned list | 55 |
 | Albums allowlist | 19 |
-| `scrape_history.tsv` rows | 643 |
-| Latest scrape year | 2025 |
+| `scrape_history.tsv` rows | 844 |
+| Latest scrape year | 2026 |
 | Latest graded year | 2025 |
 | Current YTMusic `xr *` playlists | 180 |
 | Small `xr *` playlists (< 10 tracks) | 0 |
@@ -31,37 +31,38 @@ Consolidated from `reports/data/scrape_history.tsv` and current YouTube Music pl
 | 2023 | 86 | 13,688 | — | — | — | — |
 | 2024 | 93 | 17,760 | — | — | — | — |
 | 2025 | 187 | 9,706 | 9,411 | 6,481 | 68.9% | 91 |
+| 2026 | 179 | 12,087 | — | — | — | — |
 
 ## Cluster Breakdown
 
 ![Cluster Breakdown](plots/cluster_breakdown.png)
 
-## Top 20 Subreddits (2025)
+## Top 20 Subreddits (2026)
 
 ![Top Subreddits](plots/top_subreddits_latest.png)
 
 | Subreddit | Status | Scraped | Pass Rate | Merge Target | Effective YT Tracks |
 | --- | --- | --- | --- | --- | --- |
-| synthwave | active | 293 | 65.1% | — | 185 |
-| ElitistClassical | active | 289 | 65.6% | — | 188 |
-| ItalianMusic | active | 193 | 81.2% | xr WorldMusic radio | 745 |
-| EarlyMusic | active | 181 | 64.4% | — | 115 |
-| downtempo | active | 173 | 78.5% | — | 86 |
+| vintageobscura | active | 424 | 44.1% | — | 1016 |
+| OldElectronicMusic | active | 294 | 75.8% | — | 714 |
+| 2010smusic | active | 291 | 90.8% | — | 1342 |
+| 90sAlternative | active | 287 | 96.9% | rock 1990s alternative | 252 |
+| NewWave | active | 258 | 96.4% | Rock 1980s New Wave radio | 1075 |
+| ModernJazz | active | 232 | 45.5% | xr jazz radio | 444 |
+| SurfRock | active | 226 | 69.7% | rock surf radio | 0 |
+| PostPunk | active | 219 | 95.9% | Post-Punk 1970s-1980s radio | 0 |
+| downtempo | active | 210 | 78.5% | — | 86 |
+| GuiltyPleasureMusic | active | 198 | 90.0% | — | 117 |
+| DeathMetal | active | 193 | 92.0% | xr metal radio | 836 |
+| WorldMusic | active | 187 | 64.1% | — | 764 |
+| baroque | active | 185 | 67.7% | — | 176 |
+| ItalianMusic | active | 178 | 81.2% | xr WorldMusic radio | 745 |
 | AfroBeat | active | 171 | 81.8% | — | 118 |
-| Brostep | active | 171 | 58.9% | xr dubstep radio | 103 |
-| brazilianmusic | active | 167 | 76.0% | — | 149 |
-| Cyberpunk_Music | active | 165 | 69.5% | — | 95 |
-| vintageobscura | active | 153 | 44.1% | — | 1016 |
-| OldElectronicMusic | active | 153 | 75.8% | — | 714 |
-| GuiltyPleasureMusic | active | 153 | 90.0% | — | 117 |
-| UnheardOf | active | 151 | 59.5% | — | 87 |
-| NewMusic | active | 148 | 71.7% | xr 2020smusic radio | 191 |
-| complextro | active | 141 | 60.4% | — | 114 |
-| contemporary | active | 141 | 52.1% | — | 70 |
-| DeathMetal | active | 137 | 92.0% | xr metal radio | 836 |
-| ModernJazz | active | 136 | 45.5% | xr jazz radio | 444 |
-| koreanrock | active | 132 | 58.8% | — | 76 |
-| psybient | active | 130 | 84.5% | — | 92 |
+| Punk_Rock | active | 170 | 84.7% | xr PunkRock radio | 565 |
+| psybient | active | 164 | 84.5% | — | 92 |
+| deephouse | active | 160 | 70.0% | — | 806 |
+| indierock | active | 158 | 91.2% | — | 225 |
+| Metal | active | 157 | 90.9% | — | 836 |
 
 ## Match Quality (2025)
 
@@ -93,53 +94,53 @@ Consolidated from `reports/data/scrape_history.tsv` and current YouTube Music pl
 | complextro | 2 | no | merge (<8) |
 | garagepunk | 2 | no | merge (<8) |
 
-## Bottom 20 Active Subreddits (2025)
+## Bottom 20 Active Subreddits (2026)
 
-| Subreddit | Status | 2025 Posts | All-Time | Merge Target | Effective YT Tracks | Recommendation |
+| Subreddit | Status | 2026 Posts | All-Time | Merge Target | Effective YT Tracks | Recommendation |
 | --- | --- | --- | --- | --- | --- | --- |
-| industrialmusic | active | 0 | 220 | — | 91 | review_low_yield |
-| DoomMetal | active | 0 | 277 | — | 125 | review_low_yield |
-| jazz | active | 0 | 362 | — | 444 | review_low_yield |
-| neopsychedelia | active | 0 | 412 | — | 323 | review_low_yield |
-| indieheads | active | 0 | 455 | xr indie radio | 1028 | review_low_yield |
-| ClassicRock | active | 0 | 494 | rock classic radio | 0 | review_low_yield |
-| shoegaze | active | 0 | 555 | Shoegaze radio | 0 | review_low_yield |
+| LatinPopHeads | purgatory | 0 | 3 | xr WorldMusic radio | 745 | revisit_purgatory |
+| nightdrive | purgatory | 0 | 4 | xr synthwave radio | 185 | revisit_purgatory |
+| UndergroundMusic | purgatory | 0 | 10 | hiphop modern radio | 673 | revisit_purgatory |
+| ArtPop | active | 0 | 15 | xr 2020smusic radio | 191 | review_low_yield |
+| codingmusic | active | 0 | 27 | electronic Focus radio | 226 | review_low_yield |
+| 2020sMusic | active | 0 | 41 | — | 191 | review_low_yield |
+| IndianIndie | active | 0 | 47 | xr WorldMusic radio | 745 | review_low_yield |
+| NuJazz | active | 0 | 50 | xr jazz radio | 444 | review_low_yield |
+| VikingMetal | active | 0 | 50 | xr metal radio | 836 | review_low_yield |
+| DesertBlues | active | 0 | 54 | — | 19 | review_low_yield |
+| Brostep | active | 0 | 171 | xr dubstep radio | 103 | review_low_yield |
+| Elephant6 | purgatory | 0 | 242 | — | 409 | revisit_purgatory |
+| BinauralMusic | active | 0 | 252 | — | 31 | review_low_yield |
 | synthrock | active | 0 | 637 | — | 190 | review_low_yield |
-| 90shiphop | active | 0 | 919 | Hip Hop 1990s radio | 337 | review_low_yield |
-| indie | active | 0 | 1045 | — | 1028 | review_low_yield |
-| blues | active | 0 | 1075 | blues radio | 0 | review_low_yield |
+| rainymood | active | 0 | 1086 | ambient modern radio | 290 | review_low_yield |
+| hiphopheadsnorthwest | active | 0 | 1144 | xr hiphop radio | 1767 | review_low_yield |
 | TropicalHouse | active | 0 | 1216 | — | 261 | review_low_yield |
-| Rock | active | 0 | 1318 | — | 325 | review_low_yield |
-| witch_house | active | 0 | 2061 | xr witchHouse radio | 583 | review_low_yield |
-| reggae | active | 0 | 2125 | Reggae radio | 1601 | review_low_yield |
-| futurebass | active | 0 | 3002 | future bass | 256 | review_low_yield |
-| LatinPopHeads | purgatory | 3 | 3 | xr WorldMusic radio | 745 | revisit_purgatory |
-| Sludge | purgatory | 3 | 3 | rock stoner sludge dank radio | 379 | revisit_purgatory |
-| nightdrive | purgatory | 4 | 4 | xr synthwave radio | 185 | revisit_purgatory |
-| stonerrock | purgatory | 4 | 1396 | rock stoner sludge dank radio | 379 | revisit_purgatory |
+| bossanova | active | 0 | 1222 | — | 261 | review_low_yield |
+| MelancholyMusic | active | 0 | 1403 | — | 294 | review_low_yield |
+| SoundsVintage | active | 0 | 1829 | — | 394 | review_low_yield |
 
 ## Purgatory Watchlist
 
 | Subreddit | Latest Posts | Effective YT Tracks | Note |
 | --- | --- | --- | --- |
-| LatinPopHeads | 3 | 745 | 3 posts in 2025; revisit after 2026 run |
-| Sludge | 3 | 379 | 3 posts in 2025; revisit after 2026 run |
-| Elephant6 | 5 | 409 | 5 posts in 2025; revisit after 2026 run |
-| GermanRap | 5 | 25 | 5 posts in 2025; revisit after 2026 run |
-| Grindcore | 5 | 836 | 5 posts in 2025; revisit after 2026 run |
-| Ska | 5 | 1601 | 5 posts in 2025; revisit after 2026 run |
-| nightdrive | 4 | 185 | 4 deduped posts in 2025 (0 passing); revisit after 2026 run |
-| stonerrock | 4 | 379 | 4 deduped posts in 2025 (67 in 2024); revisit after 2026 run |
-| vaporwave | 5 | 658 | 5 posts in 2025; revisit after 2026 run |
-| UKGarage | 6 | 330 | 6 posts in 2025 (1 passing); revisit after 2026 run |
-| UndergroundMusic | 10 | 673 | 10 posts in 2025 (4 passing); revisit after 2026 run |
+| LatinPopHeads | 0 | 745 | 3 posts in 2025; revisit after 2026 run |
+| Sludge | 12 | 379 | 3 posts in 2025; revisit after 2026 run |
+| Elephant6 | 0 | 409 | 5 posts in 2025; revisit after 2026 run |
+| GermanRap | 29 | 25 | 5 posts in 2025; revisit after 2026 run |
+| Grindcore | 75 | 836 | 5 posts in 2025; revisit after 2026 run |
+| Ska | 18 | 1601 | 5 posts in 2025; revisit after 2026 run |
+| nightdrive | 0 | 185 | 4 deduped posts in 2025 (0 passing); revisit after 2026 run |
+| stonerrock | 16 | 379 | 4 deduped posts in 2025 (67 in 2024); revisit after 2026 run |
+| vaporwave | 13 | 658 | 5 posts in 2025; revisit after 2026 run |
+| UKGarage | 14 | 330 | 6 posts in 2025 (1 passing); revisit after 2026 run |
+| UndergroundMusic | 0 | 673 | 10 posts in 2025 (4 passing); revisit after 2026 run |
 
 ## Re-Added Subreddits Watch (2026)
 
 | Subreddit | Status | Hist Posts | YT xr* Lists | Effective Tracks |
 | --- | --- | --- | --- | --- |
-| reggae | active | 2125 | 1 | 1601 |
-| witch_house | active | 2061 | 1 | 583 |
+| reggae | active | 2134 | 1 | 1601 |
+| witch_house | active | 2105 | 1 | 583 |
 | TropicalHouse | active | 1216 | 1 | 261 |
 
 ## YTMusic `xr *` Playlist Health
