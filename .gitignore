@@ -1,4 +1,6 @@
 .idea/
+.mypy_cache/
+.pytest_cache/
 downloads/
 .ipynb_checkpoints/
 logs/
@@ -10,7 +12,8 @@ old/
 db/
 secret*
 *.pyc
+*.log
+*.egg-info/
 *.DS_Store
-
 notebooks/
 config.py

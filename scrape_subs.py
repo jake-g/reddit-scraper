@@ -1,17 +1,21 @@
 import argparse
+from datetime import date
+from datetime import datetime
+from datetime import timezone
 import glob
 import logging
 import os
 import time
 
-from secret import APPNAME
-from secret import CLIENT
-from secret import SECRET
+import pandas as pd
 
 from reddit_scraper_lib import check_cache
 from reddit_scraper_lib import download_url
 from reddit_scraper_lib import log_files_in_folder
 from reddit_scraper_lib import RedditFetcher
+from secret import APPNAME
+from secret import CLIENT
+from secret import SECRET
 
 # Any subreddit yielding fewer posts than this will not have a .tsv file saved.
 MINIMUM_ENTRIES_TO_SAVE = 3
@@ -40,6 +44,17 @@ dl_opts = {  # Settings for youtube-dl
 
 
 def scrape_sub(sub, args):
+    start_time = time.monotonic()
+    timestamp = datetime.now(timezone.utc).isoformat(timespec='seconds')
+    stats = {
+        'sub': sub,
+        'status': 'error',
+        'posts_fetched': 0,
+        'saved_tsv': '',
+        'elapsed_sec': 0.0,
+        'error': '',
+        'timestamp': timestamp,
+    }
     # Sanitize sub name (replace underscores with dashes for filename consistency)
     clean_sub_name = sub.replace('_', '-')
     search_str = '%s_%s-%s_%d' % (clean_sub_name, args.sort, args.time_range, args.num_posts)
@@ -54,10 +69,13 @@ def scrape_sub(sub, args):
 
         if existing_files:
             logging.info(f"Skipping scrape for '{sub}': Found existing log {existing_files[0]}")
+            stats['status'] = 'skipped_cached'
+            stats['saved_tsv'] = existing_files[0]
 
             # If we are NOT downloading, we are done with this sub.
             if not args.download_posts:
-                return
+                stats['elapsed_sec'] = round(time.monotonic() - start_time, 3)
+                return stats
 
             # If we ARE downloading, we assume check_cache will load the existing file below.
             # But usually, if you just want to update the log index, you can return here.
@@ -69,6 +87,9 @@ def scrape_sub(sub, args):
 
     if cached_data:
         post_df, output_f = cached_data
+        stats['status'] = 'skipped_cached'
+        stats['posts_fetched'] = len(post_df) if post_df is not None else 0
+        stats['saved_tsv'] = output_f or ''
     else:
         # CRASH PROTECTION (Try/Except)
         try:
@@ -77,6 +98,7 @@ def scrape_sub(sub, args):
             res = reddit.search(sub, sort_order=args.sort, time_filter=args.time_range,
                                 limit=args.num_posts, content_type='media')
             post_df = res.to_df()
+            stats['posts_fetched'] = len(post_df)
             logging.info('Reddit returned %d media posts from %s' % (len(post_df), sub))
 
             # Check if the number of posts meets our minimum threshold before saving.
@@ -85,6 +107,7 @@ def scrape_sub(sub, args):
                     f"Subreddit '{sub}' yielded only {len(post_df)} posts. "
                     f"Skipping TSV file creation to avoid clutter (threshold is {MINIMUM_ENTRIES_TO_SAVE})."
                 )
+                stats['status'] = 'skipped_low_yield'
             elif args.cache_dir:
                 # This block only runs if we have enough entries AND a cache dir is specified.
                 if not os.path.exists(args.cache_dir):
@@ -94,18 +117,26 @@ def scrape_sub(sub, args):
                 # Improved log message includes the count
                 logging.info(f'Saving {len(post_df)} posts from {sub} to cache: {output_f}')
                 post_df.to_csv(output_f, header=True, index=True, sep='\t')
+                stats['status'] = 'saved'
+                stats['saved_tsv'] = output_f
+            else:
+                stats['status'] = 'saved'
 
         except Exception as e:
             # This catches the PRAW/Network error for missing sub
             logging.error(f"CRITICAL ERROR scraping subreddit '{sub}': {e}")
             logging.error("Skipping this subreddit and continuing...")
-            return
+            stats['status'] = 'error'
+            stats['error'] = str(e)
+            stats['elapsed_sec'] = round(time.monotonic() - start_time, 3)
+            return stats
 
     # DOWNLOAD LOGIC
     if args.download_posts:
         if post_df is None or len(post_df) == 0:
             logging.warning(f"No posts found to download for {sub}")
-            return
+            stats['elapsed_sec'] = round(time.monotonic() - start_time, 3)
+            return stats
 
         logging.info('Attempting to download %d posts...' % len(post_df))
         download_folder = os.path.join(args.download_dir, search_str)
@@ -122,6 +153,40 @@ def scrape_sub(sub, args):
         if args.log_filenames:
             log_f = os.path.join(args.cache_dir, '%s_files.csv' % search_str)
             log_files_in_folder(log_f, download_folder)
+
+    stats['elapsed_sec'] = round(time.monotonic() - start_time, 3)
+    return stats
+
+
+def _write_run_stats(stats_list, stats_path):
+    """Writes per-subreddit run metrics TSV and logs an aggregate summary."""
+    parent = os.path.dirname(os.path.abspath(stats_path))
+    if parent and not os.path.exists(parent):
+        os.makedirs(parent, exist_ok=True)
+    cols = [
+        'sub',
+        'status',
+        'posts_fetched',
+        'saved_tsv',
+        'elapsed_sec',
+        'error',
+        'timestamp',
+    ]
+    df = pd.DataFrame(stats_list, columns=cols)
+    df.to_csv(stats_path, sep='\t', index=False)
+
+    counts = df['status'].value_counts().to_dict() if not df.empty else {}
+    total_posts = int(df['posts_fetched'].sum()) if not df.empty else 0
+    logging.info('Saved run stats TSV: %s', stats_path)
+    logging.info(
+        'Summary: total=%d saved=%d cached=%d low_yield=%d errors=%d posts=%d',
+        len(df),
+        counts.get('saved', 0),
+        counts.get('skipped_cached', 0),
+        counts.get('skipped_low_yield', 0),
+        counts.get('error', 0),
+        total_posts,
+    )
 
 if __name__ == "__main__":
     """
@@ -151,6 +216,8 @@ if __name__ == "__main__":
     parser.add_argument("--use_cache", action="store_true", help="Load Reddit results from cached_file.")
     parser.add_argument("--download_posts", action="store_true", help="Downloads the media file.")
     parser.add_argument("--log_filenames", action="store_true", help="Saves a log of the filenames.")
+    parser.add_argument("--stats_out", default=None, type=str,
+                        help="Optional path for per-subreddit run stats TSV.")
     args = parser.parse_args()
     if args.debug:
         logging.basicConfig(level=logging.DEBUG)
@@ -167,4 +234,9 @@ if __name__ == "__main__":
     if args.num_posts > 1000:
         logging.warning('num_posts too large (%d), Reddit only makes a max of 1000 posts available' % args.num_posts)
     logging.info('Processing %d subreddits' % len(args.subs))
-    [scrape_sub(sub, args) for sub in args.subs]
+    run_stats = [scrape_sub(sub, args) for sub in args.subs]
+    default_stats_name = f'scrape_run_stats_{date.today().isoformat()}.tsv'
+    stats_path = args.stats_out or os.path.join(
+        args.cache_dir or '.', default_stats_name
+    )
+    _write_run_stats(run_stats, stats_path)

@@ -97,7 +97,8 @@ class TestRedditScraperUtils(unittest.TestCase):
     # Verify it selected the one with the larger timestamp (2000)
     self.assertEqual(path, "/dummy/cache/sub_search_0_2000.tsv")
     self.assertEqual(df, mock_df)
-    mock_read_csv.assert_called_once_with("/dummy/cache/sub_search_0_2000.tsv", sep='\t', index_col=0)
+    mock_read_csv.assert_called_once_with(
+        "/dummy/cache/sub_search_0_2000.tsv", sep='\t', index_col=0)
 
 
 if __name__ == "__main__":
