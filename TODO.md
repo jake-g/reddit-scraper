@@ -166,3 +166,50 @@ to `legacy/` as well.
       config.
 - [ ] Future cleanup: port `merge_reddit_logs.ipynb` and
       `merge_gemini_match_results.ipynb` to tested Python scripts.
+
+### Manual Review Notes (Dec 19, 2026)
+
+- **Initial 2026 scrape snapshot (`f47140d`):** Finished cleanly on PC in
+  17m47s (avg 5.3s/sub) with 172 saved, 12,087 media posts (+24.5% vs. 2025's
+  9,706), 27 low-yield (`<3`), and 2 HTTP errors. Raw 2026 TSVs live in `logs/`
+  on PC (`gitignored`).
+- **HTTP error subreddits (verify in browser before moving to `GRAVEYARD`):**
+  - `bossanova` — 404 HTTP response (likely deleted or banned on Reddit).
+  - `soundsvintage` — 403 HTTP response (likely private or restricted).
+- **Remaining low-yield 2025 staples:** `futurebass` (0), `synthrock` (0), and
+  `90shiphop` (1). The other 10 zero-2025 staples bounced back cleanly.
+- **Purgatory promote candidates (7 bounced back):** `Grindcore` (75),
+  `GermanRap` (29), `Ska` (18), `stonerrock` (16), `UKGarage` (14),
+  `vaporwave` (13), and `Sludge` (12).
+- **Zero-post archive candidates (5):** `LatinPopHeads`, `Elephant6`,
+  `nightdrive`, `UndergroundMusic`, plus re-added `TropicalHouse` (keep
+  `witch_house` [44] and `reggae` [9]).
+- **Recovered 2025 subs (5):** `garagepunk` (89), `electroswing` (45),
+  `motown` (45), `neosoul` (38), and `complextro` (1).
+
+### YouTube Music Upload Steps (2026)
+
+Nothing from the 2026 scrape has been pushed to YouTube Music yet.
+
+- **Dec 30 year-end re-run (optional catch-up on PC):** Run
+  `refresh_year_subreddits.ps1` (or `make -C reddit-scraper run`). Existing
+  TSVs in `logs/` are reused automatically via `--use_cache`; pass `--no-cache`
+  (with optional `--subs=sub1,sub2`) only for subreddits needing a fresh pass.
+- **Merge raw 2026 TSVs into `db/new_2026/`:** Run
+  `notebooks/merge_reddit_logs.ipynb` with `YEAR = 2026` and log paths pointing
+  to the 2026 TSVs.
+- **Score matches against YouTube Music:** Verify `ytmusic/browser.json` auth
+  is valid, then run `ytmusic/notebooks/reddit_logs_to_ytmusic_playlists.ipynb`
+  to generate 2026 scored matches.
+- **Grade borderline matches with Gemini:** Grade ambiguous rows and merge
+  overrides via `notebooks/merge_gemini_match_results.ipynb`, saving a
+  year-specific `logs/ytmusic/reddit_2026-new_...gemini-graded_<DATE>.tsv`.
+- **Create, update YouTube Music playlists:** Use `subreddit_config.py`:
+  - Route titles through `resolve_playlist_target()` (`MERGE_MAP`).
+  - Route albums through `should_create_albums_playlist()` (`ALBUMS_ALLOWLIST`
+    or `>= 8` unique passing albums; otherwise into target radio).
+  - Enforce `MIN_TRACKS_FOR_NEW_PLAYLIST = 10`.
+- **Refresh reports, archive raw logs:** Run `make -C reddit-scraper report`
+  to pull 2026 match/pass rates into `reports/data/scrape_history.tsv` and all
+  7 plots, move raw 2026 `logs/` folders into `legacy/2026/logs/`, then commit
+  and push updated config, `TODO.md`, and `reports/`.
