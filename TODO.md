@@ -112,8 +112,8 @@ to `legacy/` as well.
 - [x] Verify live YTMusic auth (`ytmusic/browser.json`).
 - [x] Restore `reddit-scraper/secret.py` from bytecode (Mac and PC) and verify
       Reddit API auth.
-- [x] Consolidate config into `subreddit_config.py` (201 active targets, 55
-      banned, 15 graveyard, 11 purgatory, 19 `ALBUMS_ALLOWLIST`).
+- [x] Consolidate config into `subreddit_config.py` (191 active targets, 55
+      banned, 25 graveyard, 20 purgatory for 2027 watch, 19 `ALBUMS_ALLOWLIST`).
 - [x] Update 2026 `MERGE_MAP` from 2025 track-overlap forensics.
 - [x] Re-add `reggae`, `witch_house`, and `TropicalHouse` to track metrics in
       2026.
@@ -139,8 +139,9 @@ to `legacy/` as well.
 - [x] Review `reports/data/scrape_run_stats_2026.tsv` for errors, zero-post
       staples, and low-yield subs (10/13 2025 zero-post staples bounced back;
       only `futurebass` (0), `synthrock` (0), and `90shiphop` (1) stayed low).
-- [ ] Manually check error subs before archiving: `bossanova` (404, likely
-      deleted/banned) and `soundsvintage` (403, likely private/restricted).
+- [x] Manually check error subs before archiving: `bossanova` (404 NotFound)
+      and `soundsvintage` (403 Forbidden/private) confirmed via authenticated
+      PRAW and moved to `GRAVEYARD` (2026-12-19).
 - [ ] Merge 2026 logs into `db/new_2026/` via
       `notebooks/merge_reddit_logs.ipynb`.
 - [ ] Match 2026 tracks and albums to YTMusic and grade with Gemini.
@@ -149,23 +150,52 @@ to `legacy/` as well.
 - [ ] Run `make -C reddit-scraper report` after grading to update
       `scrape_history.tsv`, `historical_scrape_report.md`, and all 7 plots
       with 2026 match/pass metrics.
-- [ ] Revisit `PURGATORY_SUBS` (11) using 2026 results:
-  - **Promote candidates (bounced back):** `Grindcore` (75), `GermanRap` (29),
+- [x] Revisit 2026 `PURGATORY_SUBS` (11):
+  - **Promoted back to active (7):** `Grindcore` (75), `GermanRap` (29),
     `Ska` (18), `stonerrock` (16), `UKGarage` (14), `vaporwave` (13),
     `Sludge` (12).
-  - **Archive candidates (0 posts):** `LatinPopHeads`, `Elephant6`,
+  - **Archived to `GRAVEYARD` (4):** `LatinPopHeads`, `Elephant6`,
     `nightdrive`, `UndergroundMusic`.
-- [ ] Evaluate re-added subs (3): `witch_house` (44, keep), `reggae` (9, keep),
-      `TropicalHouse` (0, archive candidate).
-- [ ] Evaluate recovered 2025 subs (5): `garagepunk` (89), `electroswing` (45),
-      `motown` (45), `neosoul` (38), `complextro` (1, review).
-- [ ] Consider optional new subs for future runs: `GaragePunk` (now active),
-      `UKHipHop`, `synthpop`, `soul`, `funk`, `afrobeats` (and re-check
-      `citypop`).
+- [x] Evaluate re-added subs (3): kept `witch_house` (44) and `reggae` (9);
+      archived `TropicalHouse` (0 in 2025 and 2026).
+- [x] Audit 29 previously archived/banned subs via live PRAW: revived
+      `RunningMusic` (25 live YT/SC links in 2026; 98 posts, 84.7% pass in
+      2025; mapped to `electronic Focus`). All other 28 yielded 0-5 links.
+- [x] Evaluate recovered 2025 subs (5): `garagepunk` (89), `electroswing` (45),
+      `motown` (45), `neosoul` (38); moved `complextro` (1) to 2027 purgatory.
+- [x] Archive noisy/dead subs (2026-12-19): `RootsMusic` (95% vinyl DJ sets),
+      `Trap` (35% live EDM sets, 5.6% pass), `Samplehunters` (loop kits),
+      `synthrock` (0 in 2025 and 2026).
+- [x] Rotate 20 subs with 0-2 posts in 2026 into `PURGATORY_SUBS` for 2027
+      watch.
+- [ ] Consider optional new subs for future runs: `UKHipHop`, `synthpop`,
+      `soul`, `funk`, `afrobeats`.
 - [ ] Archive 2026 raw logs to `legacy/2026/logs/` and commit reports and
       config.
 - [ ] Future cleanup: port `merge_reddit_logs.ipynb` and
       `merge_gemini_match_results.ipynb` to tested Python scripts.
+
+### Remaining Manual Decisions
+
+- **`electroswing` (66 posts in 2025 at 74.2% pass; 45 posts in 2026):** Keep
+  standalone (creates `xr electroswing radio`, ~30-35 tracks) or add a
+  `MERGE_MAP` rule to `electronic big beats radio` or `nudisco radio`.
+- **`gamemusic` (`xr gamemusic radio`, 27 tracks):** Keep standalone or merge
+  into `xr animemusic radio` (247 tracks).
+- **YouTube Music manual playlist cleanup:**
+  - Leftover duplicates already in `MERGE_MAP`: merge and delete
+    `xr darkjazz radio` (47) into `xr jazznoir radio`, and `xr futuregarage`
+    (15) into `future garage` (204).
+  - Delete `xr Samplehunters radio` (23, loop kits).
+  - Merge newly mapped small playlists: `xr icm radio` (30) into
+    `xr WorldMusic radio`, `xr BinauralMusic radio` (31) into
+    `xr musicforconcentration radio`, `xr soca radio` (49) into `Reggae radio`,
+    and `xr desertblues` (19) into `blues`.
+  - Optionally fold frozen graveyard like playlists (`xr HeadNodders` [29],
+    `xr 90sPunk` [30], `xr dancepunk` [32]) into parent playlists.
+- **2026 albums forecast (`>= 8` threshold):** Confirm whether to keep fresh
+  albums playlists if Gemini grading confirms `>= 8` unique passing albums for
+  `psybient` (33 album-like) and `bluesrock` (17 album-like).
 
 ### Manual Review Notes (Dec 19, 2026)
 
@@ -173,19 +203,9 @@ to `legacy/` as well.
   17m47s (avg 5.3s/sub) with 172 saved, 12,087 media posts (+24.5% vs. 2025's
   9,706), 27 low-yield (`<3`), and 2 HTTP errors. Raw 2026 TSVs live in `logs/`
   on PC (`gitignored`).
-- **HTTP error subreddits (verify in browser before moving to `GRAVEYARD`):**
-  - `bossanova` — 404 HTTP response (likely deleted or banned on Reddit).
-  - `soundsvintage` — 403 HTTP response (likely private or restricted).
-- **Remaining low-yield 2025 staples:** `futurebass` (0), `synthrock` (0), and
-  `90shiphop` (1). The other 10 zero-2025 staples bounced back cleanly.
-- **Purgatory promote candidates (7 bounced back):** `Grindcore` (75),
-  `GermanRap` (29), `Ska` (18), `stonerrock` (16), `UKGarage` (14),
-  `vaporwave` (13), and `Sludge` (12).
-- **Zero-post archive candidates (5):** `LatinPopHeads`, `Elephant6`,
-  `nightdrive`, `UndergroundMusic`, plus re-added `TropicalHouse` (keep
-  `witch_house` [44] and `reggae` [9]).
-- **Recovered 2025 subs (5):** `garagepunk` (89), `electroswing` (45),
-  `motown` (45), `neosoul` (38), and `complextro` (1).
+- **Purgatory, archive summary:** See checked items above (11 archived on
+  2026-12-19, 7 promoted back to active, `RunningMusic` revived, 20 rotated
+  into 2027 purgatory watch).
 
 ### YouTube Music Upload Steps (2026)
 

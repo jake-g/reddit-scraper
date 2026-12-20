@@ -92,13 +92,51 @@ class TestSubredditConfig(unittest.TestCase):
         subreddit_config._normalize_sub(s)
         for s in subreddit_config.get_active_subreddits()
     }
-    for sub in ('reggae', 'witch_house', 'TropicalHouse'):
+    for sub in ('reggae', 'witch_house', 'RunningMusic'):
       self.assertIn(
           subreddit_config._normalize_sub(sub),
           active_keys,
-          msg=f'Re-added sub missing from active list: {sub}',
+          msg=f'Revived/re-added sub missing from active list: {sub}',
       )
     self.assertIn('reggae', subreddit_config.ALBUMS_ALLOWLIST)
+
+  def test_archived_2026_subs_are_not_active(self) -> None:
+    active_keys = {
+        subreddit_config._normalize_sub(s)
+        for s in subreddit_config.get_active_subreddits()
+    }
+    archived = (
+        'TropicalHouse',
+        'bossanova',
+        'soundsvintage',
+        'RootsMusic',
+        'Trap',
+        'Samplehunters',
+    )
+    for sub in archived:
+      self.assertNotIn(
+          subreddit_config._normalize_sub(sub),
+          active_keys,
+          msg=f'Archived 2026 sub should not be active: {sub}',
+      )
+
+  def test_2026_consolidation_merge_rules(self) -> None:
+    self.assertEqual(
+        subreddit_config.resolve_playlist_target('xr icm radio'),
+        'xr WorldMusic radio',
+    )
+    self.assertEqual(
+        subreddit_config.resolve_playlist_target('xr BinauralMusic radio'),
+        'xr musicforconcentration radio',
+    )
+    self.assertEqual(
+        subreddit_config.resolve_playlist_target('xr soca radio'),
+        'Reggae radio',
+    )
+    self.assertEqual(
+        subreddit_config.resolve_playlist_target('xr desertblues'),
+        'blues',
+    )
 
   def test_recovered_unlisted_2025_subs_are_active(self) -> None:
     active_keys = {

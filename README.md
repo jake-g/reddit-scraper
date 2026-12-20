@@ -8,8 +8,8 @@ history into a git-friendly ledger, and generates analytics reports.
 
 ## Files
 
-- `subreddit_config.py`: Single source of truth for active clusters (201),
-  banned (55), dated graveyard (15), purgatory (11), 2026 YTMusic `MERGE_MAP`,
+- `subreddit_config.py`: Single source of truth for active clusters (191),
+  banned (55), dated graveyard (25), purgatory (20), 2026 YTMusic `MERGE_MAP`,
   album allowlist (19), and playlist thresholds.
 - `refresh_year_subreddits.py`: Cross-platform yearly scrape runner reading
   from `subreddit_config.py` (supports `--dry-run`, `--no-cache`, and

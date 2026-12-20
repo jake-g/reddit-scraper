@@ -11,15 +11,15 @@ year	sub	cluster	status	posts_scraped	posts_matched	posts_passed	pass_rate	album
 2020	90sMusic	By_Era_And_Region	active	1306	0	0	0.0	0	uploaded	db/uploaded
 2020	90sPunk		graveyard	627	0	0	0.0	0	uploaded	db/uploaded
 2020	90sRock	Rock_And_Metal	active	649	0	0	0.0	0	uploaded	db/uploaded
-2020	90shiphop	HipHop_And_Rhythm	active	771	0	0	0.0	0	uploaded	db/uploaded
+2020	90shiphop	HipHop_And_Rhythm	purgatory	771	0	0	0.0	0	uploaded	db/uploaded
 2020	AfricanMusic	By_Era_And_Region	active	838	0	0	0.0	0	uploaded	db/uploaded
 2020	AtmosphericDnB	Electronic	active	1168	0	0	0.0	0	uploaded	db/uploaded
-2020	BinauralMusic	By_Mood_And_Function	active	119	0	0	0.0	0	uploaded	db/uploaded
+2020	BinauralMusic	By_Mood_And_Function	purgatory	119	0	0	0.0	0	uploaded	db/uploaded
 2020	ClassicRock	Rock_And_Metal	active	232	0	0	0.0	0	uploaded	db/uploaded
 2020	DoomMetal	Rock_And_Metal	active	129	0	0	0.0	0	uploaded	db/uploaded
 2020	DreamPop	Rock_And_Metal	active	1321	0	0	0.0	0	uploaded	db/uploaded
 2020	ElectronicMusic	Electronic	active	1238	0	0	0.0	0	uploaded	db/uploaded
-2020	Elephant6	By_Mood_And_Function	purgatory	118	0	0	0.0	0	uploaded	db/uploaded
+2020	Elephant6		graveyard	118	0	0	0.0	0	uploaded	db/uploaded
 2020	Exotica	Jazz_Folk_And_Roots	active	15	0	0	0.0	0	uploaded	db/uploaded
 2020	Flamenco	By_Era_And_Region	active	337	0	0	0.0	0	uploaded	db/uploaded
 2020	Gfunk		graveyard	133	0	0	0.0	0	uploaded	db/uploaded
@@ -28,7 +28,7 @@ year	sub	cluster	status	posts_scraped	posts_matched	posts_passed	pass_rate	album
 2020	IDM	Electronic	active	1292	0	0	0.0	0	uploaded	db/uploaded
 2020	IndieFolk	Jazz_Folk_And_Roots	active	1352	0	0	0.0	0	uploaded	db/uploaded
 2020	Instrumentals	HipHop_And_Rhythm	active	517	0	0	0.0	0	uploaded	db/uploaded
-2020	MelancholyMusic	By_Mood_And_Function	active	665	0	0	0.0	0	uploaded	db/uploaded
+2020	MelancholyMusic	By_Mood_And_Function	purgatory	665	0	0	0.0	0	uploaded	db/uploaded
 2020	ModernRockMusic	Rock_And_Metal	active	73	0	0	0.0	0	uploaded	db/uploaded
 2020	MusicToSleepTo		graveyard	184	0	0	0.0	0	uploaded	db/uploaded
 2020	NewWave	Rock_And_Metal	active	1746	0	0	0.0	0	uploaded	db/uploaded
@@ -40,26 +40,25 @@ year	sub	cluster	status	posts_scraped	posts_matched	posts_passed	pass_rate	album
 2020	PsychedelicRock	Rock_And_Metal	active	1290	0	0	0.0	0	uploaded	db/uploaded
 2020	Punk_Rock	Rock_And_Metal	active	226	0	0	0.0	0	uploaded	db/uploaded
 2020	Rock	Rock_And_Metal	active	632	0	0	0.0	0	uploaded	db/uploaded
-2020	RootsMusic	Jazz_Folk_And_Roots	active	17	0	0	0.0	0	uploaded	db/uploaded
-2020	Samplehunters	By_Mood_And_Function	active	175	0	0	0.0	0	uploaded	db/uploaded
-2020	SoundsVintage	By_Era_And_Region	active	898	0	0	0.0	0	uploaded	db/uploaded
+2020	RootsMusic		graveyard	17	0	0	0.0	0	uploaded	db/uploaded
+2020	Samplehunters		graveyard	175	0	0	0.0	0	uploaded	db/uploaded
 2020	SpaceMusic	By_Mood_And_Function	active	206	0	0	0.0	0	uploaded	db/uploaded
 2020	SurfPunk	Rock_And_Metal	active	287	0	0	0.0	0	uploaded	db/uploaded
 2020	Techno	Electronic	active	1134	0	0	0.0	0	uploaded	db/uploaded
 2020	TheOverload	By_Mood_And_Function	active	1846	0	0	0.0	0	uploaded	db/uploaded
 2020	TripHop	Electronic	active	1937	0	0	0.0	0	uploaded	db/uploaded
-2020	TropicalHouse	Electronic	active	588	0	0	0.0	0	uploaded	db/uploaded
+2020	TropicalHouse		graveyard	588	0	0	0.0	0	uploaded	db/uploaded
 2020	WorldMusic	By_Era_And_Region	active	1092	0	0	0.0	0	uploaded	db/uploaded
 2020	acidhouse	Electronic	active	88	0	0	0.0	0	uploaded	db/uploaded
 2020	altcountry	Jazz_Folk_And_Roots	active	205	0	0	0.0	0	uploaded	db/uploaded
 2020	ambientmusic	Electronic	active	760	0	0	0.0	0	uploaded	db/uploaded
 2020	animemusic	By_Mood_And_Function	active	1428	0	0	0.0	0	uploaded	db/uploaded
 2020	baroque	Jazz_Folk_And_Roots	active	198	0	0	0.0	0	uploaded	db/uploaded
-2020	bassheavy	Electronic	active	1067	0	0	0.0	0	uploaded	db/uploaded
+2020	bassheavy	Electronic	purgatory	1067	0	0	0.0	0	uploaded	db/uploaded
 2020	bluegrass	Jazz_Folk_And_Roots	active	555	0	0	0.0	0	uploaded	db/uploaded
 2020	blues	Jazz_Folk_And_Roots	active	759	0	0	0.0	0	uploaded	db/uploaded
 2020	bluesrock	Jazz_Folk_And_Roots	active	1276	0	0	0.0	0	uploaded	db/uploaded
-2020	bossanova	By_Era_And_Region	active	565	0	0	0.0	0	uploaded	db/uploaded
+2020	bossanova		graveyard	565	0	0	0.0	0	uploaded	db/uploaded
 2020	chicagohouse		graveyard	129	0	0	0.0	0	uploaded	db/uploaded
 2020	chillmusic	By_Mood_And_Function	active	1862	0	0	0.0	0	uploaded	db/uploaded
 2020	chillwave	Electronic	active	1968	0	0	0.0	0	uploaded	db/uploaded
@@ -71,7 +70,7 @@ year	sub	cluster	status	posts_scraped	posts_matched	posts_passed	pass_rate	album
 2020	folk	Jazz_Folk_And_Roots	active	1479	0	0	0.0	0	uploaded	db/uploaded
 2020	frenchhouse	Electronic	active	1050	0	0	0.0	0	uploaded	db/uploaded
 2020	funkhouse		graveyard	591	0	0	0.0	0	uploaded	db/uploaded
-2020	futurebass	Electronic	active	2361	0	0	0.0	0	uploaded	db/uploaded
+2020	futurebass	Electronic	purgatory	2361	0	0	0.0	0	uploaded	db/uploaded
 2020	futurebeats	Electronic	active	2132	0	0	0.0	0	uploaded	db/uploaded
 2020	futurefunkairlines		graveyard	704	0	0	0.0	0	uploaded	db/uploaded
 2020	futuregarage	Electronic	active	1102	0	0	0.0	0	uploaded	db/uploaded
@@ -92,15 +91,16 @@ year	sub	cluster	status	posts_scraped	posts_matched	posts_passed	pass_rate	album
 2020	melodichouse	Electronic	active	918	0	0	0.0	0	uploaded	db/uploaded
 2020	minimal	Electronic	active	1427	0	0	0.0	0	uploaded	db/uploaded
 2020	monsterfuzz	Rock_And_Metal	active	18	0	0	0.0	0	uploaded	db/uploaded
-2020	nudisco	Pop_And_Indie	active	1913	0	0	0.0	0	uploaded	db/uploaded
-2020	rainymood	By_Mood_And_Function	active	526	0	0	0.0	0	uploaded	db/uploaded
+2020	nudisco	Pop_And_Indie	purgatory	1913	0	0	0.0	0	uploaded	db/uploaded
+2020	rainymood	By_Mood_And_Function	purgatory	526	0	0	0.0	0	uploaded	db/uploaded
 2020	rap		graveyard	348	0	0	0.0	0	uploaded	db/uploaded
 2020	realdubstep	Electronic	active	1547	0	0	0.0	0	uploaded	db/uploaded
 2020	reggae	HipHop_And_Rhythm	active	1509	0	0	0.0	0	uploaded	db/uploaded
 2020	shoegaze	Rock_And_Metal	active	457	0	0	0.0	0	uploaded	db/uploaded
-2020	stonerrock	Rock_And_Metal	purgatory	671	0	0	0.0	0	uploaded	db/uploaded
-2020	synthrock	Rock_And_Metal	active	317	0	0	0.0	0	uploaded	db/uploaded
-2020	trapmuzik	Electronic	active	1088	0	0	0.0	0	uploaded	db/uploaded
+2020	soundsvintage		graveyard	898	0	0	0.0	0	uploaded	db/uploaded
+2020	stonerrock	Rock_And_Metal	active	671	0	0	0.0	0	uploaded	db/uploaded
+2020	synthrock		graveyard	317	0	0	0.0	0	uploaded	db/uploaded
+2020	trapmuzik	Electronic	purgatory	1088	0	0	0.0	0	uploaded	db/uploaded
 2020	treemusic	By_Mood_And_Function	active	2579	0	0	0.0	0	uploaded	db/uploaded
 2020	vintageobscura	By_Era_And_Region	active	2973	0	0	0.0	0	uploaded	db/uploaded
 2020	witch_house	Electronic	active	663	0	0	0.0	0	uploaded	db/uploaded
@@ -116,15 +116,15 @@ year	sub	cluster	status	posts_scraped	posts_matched	posts_passed	pass_rate	album
 2021	90sMusic	By_Era_And_Region	active	715	0	0	0.0	0	saved	db/new_2021
 2021	90sPunk		graveyard	609	0	0	0.0	0	saved	db/new_2021
 2021	90sRock	Rock_And_Metal	active	565	0	0	0.0	0	saved	db/new_2021
-2021	90shiphop	HipHop_And_Rhythm	active	32	0	0	0.0	0	saved	db/new_2021
+2021	90shiphop	HipHop_And_Rhythm	purgatory	32	0	0	0.0	0	saved	db/new_2021
 2021	AfricanMusic	By_Era_And_Region	active	373	0	0	0.0	0	saved	db/new_2021
 2021	AtmosphericDnB	Electronic	active	753	0	0	0.0	0	saved	db/new_2021
-2021	BinauralMusic	By_Mood_And_Function	active	125	0	0	0.0	0	saved	db/new_2021
+2021	BinauralMusic	By_Mood_And_Function	purgatory	125	0	0	0.0	0	saved	db/new_2021
 2021	ClassicRock	Rock_And_Metal	active	201	0	0	0.0	0	saved	db/new_2021
 2021	DoomMetal	Rock_And_Metal	active	118	0	0	0.0	0	saved	db/new_2021
 2021	DreamPop	Rock_And_Metal	active	648	0	0	0.0	0	saved	db/new_2021
 2021	ElectronicMusic	Electronic	active	532	0	0	0.0	0	saved	db/new_2021
-2021	Elephant6	By_Mood_And_Function	purgatory	106	0	0	0.0	0	saved	db/new_2021
+2021	Elephant6		graveyard	106	0	0	0.0	0	saved	db/new_2021
 2021	Flamenco	By_Era_And_Region	active	255	0	0	0.0	0	saved	db/new_2021
 2021	FunkSouMusic		graveyard	530	0	0	0.0	0	saved	db/new_2021
 2021	Gfunk		graveyard	137	0	0	0.0	0	saved	db/new_2021
@@ -133,7 +133,7 @@ year	sub	cluster	status	posts_scraped	posts_matched	posts_passed	pass_rate	album
 2021	IDM	Electronic	active	697	0	0	0.0	0	saved	db/new_2021
 2021	IndieFolk	Jazz_Folk_And_Roots	active	860	0	0	0.0	0	saved	db/new_2021
 2021	Instrumentals	HipHop_And_Rhythm	active	484	0	0	0.0	0	saved	db/new_2021
-2021	MelancholyMusic	By_Mood_And_Function	active	458	0	0	0.0	0	saved	db/new_2021
+2021	MelancholyMusic	By_Mood_And_Function	purgatory	458	0	0	0.0	0	saved	db/new_2021
 2021	MusicToSleepTo		graveyard	192	0	0	0.0	0	saved	db/new_2021
 2021	NewWave	Rock_And_Metal	active	891	0	0	0.0	0	saved	db/new_2021
 2021	OldiesMusic	Jazz_Folk_And_Roots	active	629	0	0	0.0	0	saved	db/new_2021
@@ -142,20 +142,19 @@ year	sub	cluster	status	posts_scraped	posts_matched	posts_passed	pass_rate	album
 2021	PsychedelicRock	Rock_And_Metal	active	424	0	0	0.0	0	saved	db/new_2021
 2021	Punk_Rock	Rock_And_Metal	active	513	0	0	0.0	0	saved	db/new_2021
 2021	Rock	Rock_And_Metal	active	348	0	0	0.0	0	saved	db/new_2021
-2021	SoundsVintage	By_Era_And_Region	active	684	0	0	0.0	0	saved	db/new_2021
 2021	SurfPunk	Rock_And_Metal	active	238	0	0	0.0	0	saved	db/new_2021
 2021	Techno	Electronic	active	577	0	0	0.0	0	saved	db/new_2021
 2021	TheOverload	By_Mood_And_Function	active	885	0	0	0.0	0	saved	db/new_2021
 2021	TripHop	Electronic	active	75	0	0	0.0	0	saved	db/new_2021
-2021	TropicalHouse	Electronic	active	576	0	0	0.0	0	saved	db/new_2021
+2021	TropicalHouse		graveyard	576	0	0	0.0	0	saved	db/new_2021
 2021	WorldMusic	By_Era_And_Region	active	791	0	0	0.0	0	saved	db/new_2021
 2021	ambientmusic	Electronic	active	514	0	0	0.0	0	saved	db/new_2021
 2021	animemusic	By_Mood_And_Function	active	746	0	0	0.0	0	saved	db/new_2021
-2021	bassheavy	Electronic	active	982	0	0	0.0	0	saved	db/new_2021
+2021	bassheavy	Electronic	purgatory	982	0	0	0.0	0	saved	db/new_2021
 2021	bluegrass	Jazz_Folk_And_Roots	active	318	0	0	0.0	0	saved	db/new_2021
 2021	blues	Jazz_Folk_And_Roots	active	17	0	0	0.0	0	saved	db/new_2021
 2021	bluesrock	Jazz_Folk_And_Roots	active	810	0	0	0.0	0	saved	db/new_2021
-2021	bossanova	By_Era_And_Region	active	436	0	0	0.0	0	saved	db/new_2021
+2021	bossanova		graveyard	436	0	0	0.0	0	saved	db/new_2021
 2021	chicagohouse		graveyard	139	0	0	0.0	0	saved	db/new_2021
 2021	chillmusic	By_Mood_And_Function	active	7	0	0	0.0	0	saved	db/new_2021
 2021	chillwave	Electronic	active	69	0	0	0.0	0	saved	db/new_2021
@@ -167,7 +166,7 @@ year	sub	cluster	status	posts_scraped	posts_matched	posts_passed	pass_rate	album
 2021	folk	Jazz_Folk_And_Roots	active	810	0	0	0.0	0	saved	db/new_2021
 2021	frenchhouse	Electronic	active	736	0	0	0.0	0	saved	db/new_2021
 2021	funkhouse		graveyard	584	0	0	0.0	0	saved	db/new_2021
-2021	futurebass	Electronic	active	113	0	0	0.0	0	saved	db/new_2021
+2021	futurebass	Electronic	purgatory	113	0	0	0.0	0	saved	db/new_2021
 2021	futurebeats	Electronic	active	45	0	0	0.0	0	saved	db/new_2021
 2021	futuregarage	Electronic	active	37	0	0	0.0	0	saved	db/new_2021
 2021	futuresynth	Electronic	active	844	0	0	0.0	0	saved	db/new_2021
@@ -184,14 +183,15 @@ year	sub	cluster	status	posts_scraped	posts_matched	posts_passed	pass_rate	album
 2021	lofihiphop		graveyard	7	0	0	0.0	0	saved	db/new_2021
 2021	melodichouse	Electronic	active	661	0	0	0.0	0	saved	db/new_2021
 2021	minimal	Electronic	active	896	0	0	0.0	0	saved	db/new_2021
-2021	nudisco	Pop_And_Indie	active	54	0	0	0.0	0	saved	db/new_2021
-2021	rainymood	By_Mood_And_Function	active	437	0	0	0.0	0	saved	db/new_2021
+2021	nudisco	Pop_And_Indie	purgatory	54	0	0	0.0	0	saved	db/new_2021
+2021	rainymood	By_Mood_And_Function	purgatory	437	0	0	0.0	0	saved	db/new_2021
 2021	realdubstep	Electronic	active	66	0	0	0.0	0	saved	db/new_2021
 2021	reggae	HipHop_And_Rhythm	active	47	0	0	0.0	0	saved	db/new_2021
 2021	shoegaze	Rock_And_Metal	active	10	0	0	0.0	0	saved	db/new_2021
-2021	stonerrock	Rock_And_Metal	purgatory	452	0	0	0.0	0	saved	db/new_2021
-2021	synthrock	Rock_And_Metal	active	268	0	0	0.0	0	saved	db/new_2021
-2021	trapmuzik	Electronic	active	718	0	0	0.0	0	saved	db/new_2021
+2021	soundsvintage		graveyard	684	0	0	0.0	0	saved	db/new_2021
+2021	stonerrock	Rock_And_Metal	active	452	0	0	0.0	0	saved	db/new_2021
+2021	synthrock		graveyard	268	0	0	0.0	0	saved	db/new_2021
+2021	trapmuzik	Electronic	purgatory	718	0	0	0.0	0	saved	db/new_2021
 2021	treemusic	By_Mood_And_Function	active	68	0	0	0.0	0	saved	db/new_2021
 2021	vintageobscura	By_Era_And_Region	active	1181	0	0	0.0	0	saved	db/new_2021
 2021	witch_house	Electronic	active	606	0	0	0.0	0	saved	db/new_2021
@@ -207,40 +207,39 @@ year	sub	cluster	status	posts_scraped	posts_matched	posts_passed	pass_rate	album
 2022	90sMusic	By_Era_And_Region	active	256	0	0	0.0	0	saved	db/new_2022
 2022	90sPunk		graveyard	14	0	0	0.0	0	saved	db/new_2022
 2022	90sRock	Rock_And_Metal	active	52	0	0	0.0	0	saved	db/new_2022
-2022	90shiphop	HipHop_And_Rhythm	active	74	0	0	0.0	0	saved	db/new_2022
+2022	90shiphop	HipHop_And_Rhythm	purgatory	74	0	0	0.0	0	saved	db/new_2022
 2022	AfricanMusic	By_Era_And_Region	active	86	0	0	0.0	0	saved	db/new_2022
 2022	AtmosphericDnB	Electronic	active	174	0	0	0.0	0	saved	db/new_2022
 2022	ClassicRock	Rock_And_Metal	active	27	0	0	0.0	0	saved	db/new_2022
 2022	DoomMetal	Rock_And_Metal	active	15	0	0	0.0	0	saved	db/new_2022
 2022	DreamPop	Rock_And_Metal	active	319	0	0	0.0	0	saved	db/new_2022
 2022	ElectronicMusic	Electronic	active	273	0	0	0.0	0	saved	db/new_2022
-2022	Elephant6	By_Mood_And_Function	purgatory	6	0	0	0.0	0	saved	db/new_2022
+2022	Elephant6		graveyard	6	0	0	0.0	0	saved	db/new_2022
 2022	Flamenco	By_Era_And_Region	active	55	0	0	0.0	0	saved	db/new_2022
 2022	GypsyJazz	Jazz_Folk_And_Roots	active	24	0	0	0.0	0	saved	db/new_2022
 2022	IDM	Electronic	active	299	0	0	0.0	0	saved	db/new_2022
 2022	IndieFolk	Jazz_Folk_And_Roots	active	216	0	0	0.0	0	saved	db/new_2022
 2022	Instrumentals	HipHop_And_Rhythm	active	44	0	0	0.0	0	saved	db/new_2022
-2022	MelancholyMusic	By_Mood_And_Function	active	8	0	0	0.0	0	saved	db/new_2022
+2022	MelancholyMusic	By_Mood_And_Function	purgatory	8	0	0	0.0	0	saved	db/new_2022
 2022	NewWave	Rock_And_Metal	active	385	0	0	0.0	0	saved	db/new_2022
 2022	OldiesMusic	Jazz_Folk_And_Roots	active	294	0	0	0.0	0	saved	db/new_2022
 2022	OldskoolRave	Electronic	active	339	0	0	0.0	0	saved	db/new_2022
 2022	PostRock	Rock_And_Metal	active	176	0	0	0.0	0	saved	db/new_2022
 2022	PsychedelicRock	Rock_And_Metal	active	154	0	0	0.0	0	saved	db/new_2022
 2022	Rock	Rock_And_Metal	active	44	0	0	0.0	0	saved	db/new_2022
-2022	SoundsVintage	By_Era_And_Region	active	120	0	0	0.0	0	saved	db/new_2022
 2022	SurfPunk	Rock_And_Metal	active	33	0	0	0.0	0	saved	db/new_2022
 2022	Techno	Electronic	active	291	0	0	0.0	0	saved	db/new_2022
 2022	TheOverload	By_Mood_And_Function	active	485	0	0	0.0	0	saved	db/new_2022
 2022	TripHop	Electronic	active	339	0	0	0.0	0	saved	db/new_2022
-2022	TropicalHouse	Electronic	active	27	0	0	0.0	0	saved	db/new_2022
+2022	TropicalHouse		graveyard	27	0	0	0.0	0	saved	db/new_2022
 2022	WorldMusic	By_Era_And_Region	active	203	0	0	0.0	0	saved	db/new_2022
 2022	ambientmusic	Electronic	active	142	0	0	0.0	0	saved	db/new_2022
 2022	animemusic	By_Mood_And_Function	active	303	0	0	0.0	0	saved	db/new_2022
-2022	bassheavy	Electronic	active	73	0	0	0.0	0	saved	db/new_2022
+2022	bassheavy	Electronic	purgatory	73	0	0	0.0	0	saved	db/new_2022
 2022	bluegrass	Jazz_Folk_And_Roots	active	134	0	0	0.0	0	saved	db/new_2022
 2022	blues	Jazz_Folk_And_Roots	active	70	0	0	0.0	0	saved	db/new_2022
 2022	bluesrock	Jazz_Folk_And_Roots	active	305	0	0	0.0	0	saved	db/new_2022
-2022	bossanova	By_Era_And_Region	active	65	0	0	0.0	0	saved	db/new_2022
+2022	bossanova		graveyard	65	0	0	0.0	0	saved	db/new_2022
 2022	chillmusic	By_Mood_And_Function	active	273	0	0	0.0	0	saved	db/new_2022
 2022	chillwave	Electronic	active	250	0	0	0.0	0	saved	db/new_2022
 2022	dancepunk		graveyard	13	0	0	0.0	0	saved	db/new_2022
@@ -250,7 +249,7 @@ year	sub	cluster	status	posts_scraped	posts_matched	posts_passed	pass_rate	album
 2022	folk	Jazz_Folk_And_Roots	active	287	0	0	0.0	0	saved	db/new_2022
 2022	frenchhouse	Electronic	active	171	0	0	0.0	0	saved	db/new_2022
 2022	funkhouse		graveyard	27	0	0	0.0	0	saved	db/new_2022
-2022	futurebass	Electronic	active	359	0	0	0.0	0	saved	db/new_2022
+2022	futurebass	Electronic	purgatory	359	0	0	0.0	0	saved	db/new_2022
 2022	futurebeats	Electronic	active	389	0	0	0.0	0	saved	db/new_2022
 2022	futuregarage	Electronic	active	117	0	0	0.0	0	saved	db/new_2022
 2022	futuresynth	Electronic	active	358	0	0	0.0	0	saved	db/new_2022
@@ -266,14 +265,15 @@ year	sub	cluster	status	posts_scraped	posts_matched	posts_passed	pass_rate	album
 2022	krautrock	Rock_And_Metal	active	182	0	0	0.0	0	saved	db/new_2022
 2022	melodichouse	Electronic	active	73	0	0	0.0	0	saved	db/new_2022
 2022	minimal	Electronic	active	286	0	0	0.0	0	saved	db/new_2022
-2022	nudisco	Pop_And_Indie	active	275	0	0	0.0	0	saved	db/new_2022
-2022	rainymood	By_Mood_And_Function	active	69	0	0	0.0	0	saved	db/new_2022
+2022	nudisco	Pop_And_Indie	purgatory	275	0	0	0.0	0	saved	db/new_2022
+2022	rainymood	By_Mood_And_Function	purgatory	69	0	0	0.0	0	saved	db/new_2022
 2022	realdubstep	Electronic	active	323	0	0	0.0	0	saved	db/new_2022
 2022	reggae	HipHop_And_Rhythm	active	155	0	0	0.0	0	saved	db/new_2022
 2022	shoegaze	Rock_And_Metal	active	53	0	0	0.0	0	saved	db/new_2022
-2022	stonerrock	Rock_And_Metal	purgatory	102	0	0	0.0	0	saved	db/new_2022
-2022	synthrock	Rock_And_Metal	active	18	0	0	0.0	0	saved	db/new_2022
-2022	trapmuzik	Electronic	active	223	0	0	0.0	0	saved	db/new_2022
+2022	soundsvintage		graveyard	120	0	0	0.0	0	saved	db/new_2022
+2022	stonerrock	Rock_And_Metal	active	102	0	0	0.0	0	saved	db/new_2022
+2022	synthrock		graveyard	18	0	0	0.0	0	saved	db/new_2022
+2022	trapmuzik	Electronic	purgatory	223	0	0	0.0	0	saved	db/new_2022
 2022	treemusic	By_Mood_And_Function	active	431	0	0	0.0	0	saved	db/new_2022
 2022	vintageobscura	By_Era_And_Region	active	606	0	0	0.0	0	saved	db/new_2022
 2023	2000smusic	By_Era_And_Region	active	367	0	0	0.0	0	saved	db/new_2023
@@ -287,19 +287,19 @@ year	sub	cluster	status	posts_scraped	posts_matched	posts_passed	pass_rate	album
 2023	90sMusic	By_Era_And_Region	active	181	0	0	0.0	0	saved	db/new_2023
 2023	90sPunk		graveyard	9	0	0	0.0	0	saved	db/new_2023
 2023	90sRock	Rock_And_Metal	active	39	0	0	0.0	0	saved	db/new_2023
-2023	90shiphop	HipHop_And_Rhythm	active	17	0	0	0.0	0	saved	db/new_2023
+2023	90shiphop	HipHop_And_Rhythm	purgatory	17	0	0	0.0	0	saved	db/new_2023
 2023	AfricanMusic	By_Era_And_Region	active	332	0	0	0.0	0	saved	db/new_2023
 2023	AtmosphericDnB	Electronic	active	171	0	0	0.0	0	saved	db/new_2023
 2023	DoomMetal	Rock_And_Metal	active	6	0	0	0.0	0	saved	db/new_2023
 2023	DreamPop	Rock_And_Metal	active	203	0	0	0.0	0	saved	db/new_2023
 2023	ElectronicMusic	Electronic	active	266	0	0	0.0	0	saved	db/new_2023
-2023	Elephant6	By_Mood_And_Function	purgatory	7	0	0	0.0	0	saved	db/new_2023
+2023	Elephant6		graveyard	7	0	0	0.0	0	saved	db/new_2023
 2023	Flamenco	By_Era_And_Region	active	19	0	0	0.0	0	saved	db/new_2023
 2023	GypsyJazz	Jazz_Folk_And_Roots	active	37	0	0	0.0	0	saved	db/new_2023
 2023	IDM	Electronic	active	202	0	0	0.0	0	saved	db/new_2023
 2023	IndieFolk	Jazz_Folk_And_Roots	active	182	0	0	0.0	0	saved	db/new_2023
 2023	Instrumentals	HipHop_And_Rhythm	active	30	0	0	0.0	0	saved	db/new_2023
-2023	MelancholyMusic	By_Mood_And_Function	active	99	0	0	0.0	0	saved	db/new_2023
+2023	MelancholyMusic	By_Mood_And_Function	purgatory	99	0	0	0.0	0	saved	db/new_2023
 2023	ModernRockMusic	Rock_And_Metal	active	43	0	0	0.0	0	saved	db/new_2023
 2023	NewWave	Rock_And_Metal	active	279	0	0	0.0	0	saved	db/new_2023
 2023	OldiesMusic	Jazz_Folk_And_Roots	active	232	0	0	0.0	0	saved	db/new_2023
@@ -309,22 +309,21 @@ year	sub	cluster	status	posts_scraped	posts_matched	posts_passed	pass_rate	album
 2023	PsychedelicRock	Rock_And_Metal	active	124	0	0	0.0	0	saved	db/new_2023
 2023	Punk_Rock	Rock_And_Metal	active	124	0	0	0.0	0	saved	db/new_2023
 2023	Rock	Rock_And_Metal	active	171	0	0	0.0	0	saved	db/new_2023
-2023	SoundsVintage	By_Era_And_Region	active	75	0	0	0.0	0	saved	db/new_2023
 2023	SpaceMusic	By_Mood_And_Function	active	143	0	0	0.0	0	saved	db/new_2023
 2023	SurfPunk	Rock_And_Metal	active	19	0	0	0.0	0	saved	db/new_2023
 2023	Techno	Electronic	active	129	0	0	0.0	0	saved	db/new_2023
 2023	TheOverload	By_Mood_And_Function	active	335	0	0	0.0	0	saved	db/new_2023
 2023	TripHop	Electronic	active	306	0	0	0.0	0	saved	db/new_2023
-2023	TropicalHouse	Electronic	active	13	0	0	0.0	0	saved	db/new_2023
+2023	TropicalHouse		graveyard	13	0	0	0.0	0	saved	db/new_2023
 2023	WorldMusic	By_Era_And_Region	active	81	0	0	0.0	0	saved	db/new_2023
 2023	acidhouse	Electronic	active	42	0	0	0.0	0	saved	db/new_2023
 2023	ambientmusic	Electronic	active	90	0	0	0.0	0	saved	db/new_2023
 2023	animemusic	By_Mood_And_Function	active	314	0	0	0.0	0	saved	db/new_2023
-2023	bassheavy	Electronic	active	62	0	0	0.0	0	saved	db/new_2023
+2023	bassheavy	Electronic	purgatory	62	0	0	0.0	0	saved	db/new_2023
 2023	bluegrass	Jazz_Folk_And_Roots	active	104	0	0	0.0	0	saved	db/new_2023
 2023	blues	Jazz_Folk_And_Roots	active	148	0	0	0.0	0	saved	db/new_2023
 2023	bluesrock	Jazz_Folk_And_Roots	active	169	0	0	0.0	0	saved	db/new_2023
-2023	bossanova	By_Era_And_Region	active	44	0	0	0.0	0	saved	db/new_2023
+2023	bossanova		graveyard	44	0	0	0.0	0	saved	db/new_2023
 2023	chillmusic	By_Mood_And_Function	active	294	0	0	0.0	0	saved	db/new_2023
 2023	chillwave	Electronic	active	113	0	0	0.0	0	saved	db/new_2023
 2023	deephouse	Electronic	active	481	0	0	0.0	0	saved	db/new_2023
@@ -333,7 +332,7 @@ year	sub	cluster	status	posts_scraped	posts_matched	posts_passed	pass_rate	album
 2023	folk	Jazz_Folk_And_Roots	active	223	0	0	0.0	0	saved	db/new_2023
 2023	frenchhouse	Electronic	active	129	0	0	0.0	0	saved	db/new_2023
 2023	funkhouse		graveyard	12	0	0	0.0	0	saved	db/new_2023
-2023	futurebass	Electronic	active	128	0	0	0.0	0	saved	db/new_2023
+2023	futurebass	Electronic	purgatory	128	0	0	0.0	0	saved	db/new_2023
 2023	futurebeats	Electronic	active	331	0	0	0.0	0	saved	db/new_2023
 2023	futuregarage	Electronic	active	75	0	0	0.0	0	saved	db/new_2023
 2023	futuresynth	Electronic	active	273	0	0	0.0	0	saved	db/new_2023
@@ -350,15 +349,16 @@ year	sub	cluster	status	posts_scraped	posts_matched	posts_passed	pass_rate	album
 2023	melodichouse	Electronic	active	168	0	0	0.0	0	saved	db/new_2023
 2023	minimal	Electronic	active	180	0	0	0.0	0	saved	db/new_2023
 2023	monsterfuzz	Rock_And_Metal	active	13	0	0	0.0	0	saved	db/new_2023
-2023	nudisco	Pop_And_Indie	active	222	0	0	0.0	0	saved	db/new_2023
-2023	rainymood	By_Mood_And_Function	active	18	0	0	0.0	0	saved	db/new_2023
+2023	nudisco	Pop_And_Indie	purgatory	222	0	0	0.0	0	saved	db/new_2023
+2023	rainymood	By_Mood_And_Function	purgatory	18	0	0	0.0	0	saved	db/new_2023
 2023	rap		graveyard	6	0	0	0.0	0	saved	db/new_2023
 2023	realdubstep	Electronic	active	244	0	0	0.0	0	saved	db/new_2023
 2023	reggae	HipHop_And_Rhythm	active	235	0	0	0.0	0	saved	db/new_2023
 2023	shoegaze	Rock_And_Metal	active	25	0	0	0.0	0	saved	db/new_2023
-2023	stonerrock	Rock_And_Metal	purgatory	100	0	0	0.0	0	saved	db/new_2023
-2023	synthrock	Rock_And_Metal	active	24	0	0	0.0	0	saved	db/new_2023
-2023	trapmuzik	Electronic	active	165	0	0	0.0	0	saved	db/new_2023
+2023	soundsvintage		graveyard	75	0	0	0.0	0	saved	db/new_2023
+2023	stonerrock	Rock_And_Metal	active	100	0	0	0.0	0	saved	db/new_2023
+2023	synthrock		graveyard	24	0	0	0.0	0	saved	db/new_2023
+2023	trapmuzik	Electronic	purgatory	165	0	0	0.0	0	saved	db/new_2023
 2023	treemusic	By_Mood_And_Function	active	385	0	0	0.0	0	saved	db/new_2023
 2023	vintageobscura	By_Era_And_Region	active	680	0	0	0.0	0	saved	db/new_2023
 2023	witch_house	Electronic	active	389	0	0	0.0	0	saved	db/new_2023
@@ -373,7 +373,7 @@ year	sub	cluster	status	posts_scraped	posts_matched	posts_passed	pass_rate	album
 2024	90sAlternative	Rock_And_Metal	active	120	0	0	0.0	0	saved	db/new_2024
 2024	90sMusic	By_Era_And_Region	active	227	0	0	0.0	0	saved	db/new_2024
 2024	90sRock	Rock_And_Metal	active	10	0	0	0.0	0	saved	db/new_2024
-2024	90shiphop	HipHop_And_Rhythm	active	25	0	0	0.0	0	saved	db/new_2024
+2024	90shiphop	HipHop_And_Rhythm	purgatory	25	0	0	0.0	0	saved	db/new_2024
 2024	AfricanMusic	By_Era_And_Region	active	67	0	0	0.0	0	saved	db/new_2024
 2024	AtmosphericDnB	Electronic	active	111	0	0	0.0	0	saved	db/new_2024
 2024	ClassicRock	Rock_And_Metal	active	34	0	0	0.0	0	saved	db/new_2024
@@ -386,7 +386,7 @@ year	sub	cluster	status	posts_scraped	posts_matched	posts_passed	pass_rate	album
 2024	IDM	Electronic	active	176	0	0	0.0	0	saved	db/new_2024
 2024	IndieFolk	Jazz_Folk_And_Roots	active	178	0	0	0.0	0	saved	db/new_2024
 2024	Instrumentals	HipHop_And_Rhythm	active	38	0	0	0.0	0	saved	db/new_2024
-2024	MelancholyMusic	By_Mood_And_Function	active	112	0	0	0.0	0	saved	db/new_2024
+2024	MelancholyMusic	By_Mood_And_Function	purgatory	112	0	0	0.0	0	saved	db/new_2024
 2024	ModernRockMusic	Rock_And_Metal	active	429	0	0	0.0	0	saved	db/new_2024
 2024	NewWave	Rock_And_Metal	active	314	0	0	0.0	0	saved	db/new_2024
 2024	OldElectronicMusic	Electronic	active	993	0	0	0.0	0	saved	db/new_2024
@@ -397,26 +397,25 @@ year	sub	cluster	status	posts_scraped	posts_matched	posts_passed	pass_rate	album
 2024	PsychedelicRock	Rock_And_Metal	active	108	0	0	0.0	0	saved	db/new_2024
 2024	Punk_Rock	Rock_And_Metal	active	148	0	0	0.0	0	saved	db/new_2024
 2024	Rock	Rock_And_Metal	active	123	0	0	0.0	0	saved	db/new_2024
-2024	RootsMusic	Jazz_Folk_And_Roots	active	400	0	0	0.0	0	saved	db/new_2024
-2024	Samplehunters	By_Mood_And_Function	active	357	0	0	0.0	0	saved	db/new_2024
-2024	SoundsVintage	By_Era_And_Region	active	42	0	0	0.0	0	saved	db/new_2024
+2024	RootsMusic		graveyard	400	0	0	0.0	0	saved	db/new_2024
+2024	Samplehunters		graveyard	357	0	0	0.0	0	saved	db/new_2024
 2024	SpaceMusic	By_Mood_And_Function	active	674	0	0	0.0	0	saved	db/new_2024
 2024	SurfPunk	Rock_And_Metal	active	13	0	0	0.0	0	saved	db/new_2024
 2024	Techno	Electronic	active	206	0	0	0.0	0	saved	db/new_2024
 2024	TheOverload	By_Mood_And_Function	active	255	0	0	0.0	0	saved	db/new_2024
 2024	TripHop	Electronic	active	284	0	0	0.0	0	saved	db/new_2024
-2024	TropicalHouse	Electronic	active	12	0	0	0.0	0	saved	db/new_2024
+2024	TropicalHouse		graveyard	12	0	0	0.0	0	saved	db/new_2024
 2024	WorldMusic	By_Era_And_Region	active	80	0	0	0.0	0	saved	db/new_2024
 2024	acidhouse	Electronic	active	270	0	0	0.0	0	saved	db/new_2024
 2024	altcountry	Jazz_Folk_And_Roots	active	431	0	0	0.0	0	saved	db/new_2024
 2024	ambientmusic	Electronic	active	53	0	0	0.0	0	saved	db/new_2024
 2024	animemusic	By_Mood_And_Function	active	165	0	0	0.0	0	saved	db/new_2024
 2024	baroque	Jazz_Folk_And_Roots	active	619	0	0	0.0	0	saved	db/new_2024
-2024	bassheavy	Electronic	active	15	0	0	0.0	0	saved	db/new_2024
+2024	bassheavy	Electronic	purgatory	15	0	0	0.0	0	saved	db/new_2024
 2024	bluegrass	Jazz_Folk_And_Roots	active	47	0	0	0.0	0	saved	db/new_2024
 2024	blues	Jazz_Folk_And_Roots	active	81	0	0	0.0	0	saved	db/new_2024
 2024	bluesrock	Jazz_Folk_And_Roots	active	54	0	0	0.0	0	saved	db/new_2024
-2024	bossanova	By_Era_And_Region	active	45	0	0	0.0	0	saved	db/new_2024
+2024	bossanova		graveyard	45	0	0	0.0	0	saved	db/new_2024
 2024	chillmusic	By_Mood_And_Function	active	270	0	0	0.0	0	saved	db/new_2024
 2024	chillwave	Electronic	active	165	0	0	0.0	0	saved	db/new_2024
 2024	deephouse	Electronic	active	322	0	0	0.0	0	saved	db/new_2024
@@ -424,7 +423,7 @@ year	sub	cluster	status	posts_scraped	posts_matched	posts_passed	pass_rate	album
 2024	dub	Electronic	active	156	0	0	0.0	0	saved	db/new_2024
 2024	folk	Jazz_Folk_And_Roots	active	255	0	0	0.0	0	saved	db/new_2024
 2024	frenchhouse	Electronic	active	100	0	0	0.0	0	saved	db/new_2024
-2024	futurebass	Electronic	active	41	0	0	0.0	0	saved	db/new_2024
+2024	futurebass	Electronic	purgatory	41	0	0	0.0	0	saved	db/new_2024
 2024	futurebeats	Electronic	active	143	0	0	0.0	0	saved	db/new_2024
 2024	futuregarage	Electronic	active	93	0	0	0.0	0	saved	db/new_2024
 2024	futuresynth	Electronic	active	265	0	0	0.0	0	saved	db/new_2024
@@ -444,20 +443,21 @@ year	sub	cluster	status	posts_scraped	posts_matched	posts_passed	pass_rate	album
 2024	minimal	Electronic	active	142	0	0	0.0	0	saved	db/new_2024
 2024	monsterfuzz	Rock_And_Metal	active	745	0	0	0.0	0	saved	db/new_2024
 2024	neopsychedelia	Rock_And_Metal	active	412	0	0	0.0	0	saved	db/new_2024
-2024	nudisco	Pop_And_Indie	active	123	0	0	0.0	0	saved	db/new_2024
-2024	rainymood	By_Mood_And_Function	active	21	0	0	0.0	0	saved	db/new_2024
+2024	nudisco	Pop_And_Indie	purgatory	123	0	0	0.0	0	saved	db/new_2024
+2024	rainymood	By_Mood_And_Function	purgatory	21	0	0	0.0	0	saved	db/new_2024
 2024	realdubstep	Electronic	active	190	0	0	0.0	0	saved	db/new_2024
 2024	reggae	HipHop_And_Rhythm	active	179	0	0	0.0	0	saved	db/new_2024
 2024	shoegaze	Rock_And_Metal	active	10	0	0	0.0	0	saved	db/new_2024
-2024	stonerrock	Rock_And_Metal	purgatory	67	0	0	0.0	0	saved	db/new_2024
-2024	synthrock	Rock_And_Metal	active	10	0	0	0.0	0	saved	db/new_2024
-2024	trapmuzik	Electronic	active	81	0	0	0.0	0	saved	db/new_2024
+2024	soundsvintage		graveyard	42	0	0	0.0	0	saved	db/new_2024
+2024	stonerrock	Rock_And_Metal	active	67	0	0	0.0	0	saved	db/new_2024
+2024	synthrock		graveyard	10	0	0	0.0	0	saved	db/new_2024
+2024	trapmuzik	Electronic	purgatory	81	0	0	0.0	0	saved	db/new_2024
 2024	treemusic	By_Mood_And_Function	active	151	0	0	0.0	0	saved	db/new_2024
 2024	vintageobscura	By_Era_And_Region	active	676	0	0	0.0	0	saved	db/new_2024
 2024	witch_house	Electronic	active	403	0	0	0.0	0	saved	db/new_2024
 2025	2000smusic	By_Era_And_Region	active	27	23	23	1.0	0	saved	db/new_2025
 2025	2010smusic	Pop_And_Indie	active	112	109	99	0.9083	0	saved	db/new_2025
-2025	2020sMusic	Pop_And_Indie	active	41	41	30	0.7317	0	saved	db/new_2025
+2025	2020sMusic	Pop_And_Indie	purgatory	41	41	30	0.7317	0	saved	db/new_2025
 2025	50sMusic	By_Era_And_Region	active	19	18	15	0.8333	0	saved	db/new_2025
 2025	60sMusic	By_Era_And_Region	active	33	33	30	0.9091	0	saved	db/new_2025
 2025	70sMusic	By_Era_And_Region	active	26	26	23	0.8846	0	saved	db/new_2025
@@ -468,20 +468,20 @@ year	sub	cluster	status	posts_scraped	posts_matched	posts_passed	pass_rate	album
 2025	90sRock	Rock_And_Metal	active	12	10	6	0.6	0	saved	db/new_2025
 2025	AfricanMusic	By_Era_And_Region	active	22	20	12	0.6	0	saved	db/new_2025
 2025	AfroBeat	HipHop_And_Rhythm	active	171	170	139	0.8176	0	saved	db/new_2025
-2025	AfroPop	By_Era_And_Region	active	104	104	79	0.7596	0	saved	db/new_2025
+2025	AfroPop	By_Era_And_Region	purgatory	104	104	79	0.7596	0	saved	db/new_2025
 2025	Aggrotech	Electronic	active	24	21	17	0.8095	1	saved	db/new_2025
 2025	AlternativeRock	Rock_And_Metal	active	25	23	20	0.8696	0	saved	db/new_2025
 2025	Americana	Jazz_Folk_And_Roots	active	29	22	12	0.5455	0	saved	db/new_2025
-2025	ArtPop	Pop_And_Indie	active	15	15	11	0.7333	0	saved	db/new_2025
+2025	ArtPop	Pop_And_Indie	purgatory	15	15	11	0.7333	0	saved	db/new_2025
 2025	AtmosphericDnB	Electronic	active	80	79	33	0.4177	1	saved	db/new_2025
 2025	BedroomPop	Pop_And_Indie	active	68	65	35	0.5385	0	saved	db/new_2025
 2025	BigBand	Jazz_Folk_And_Roots	active	87	87	69	0.7931	0	saved	db/new_2025
 2025	BigBeat	Electronic	active	23	22	9	0.4091	0	saved	db/new_2025
-2025	BinauralMusic	By_Mood_And_Function	active	8	8	3	0.375	0	saved	db/new_2025
+2025	BinauralMusic	By_Mood_And_Function	purgatory	8	8	3	0.375	0	saved	db/new_2025
 2025	BlackMetal	Rock_And_Metal	active	75	74	61	0.8243	0	saved	db/new_2025
 2025	Breakbeat	Electronic	active	43	43	22	0.5116	0	saved	db/new_2025
 2025	BritPop	Rock_And_Metal	active	19	19	17	0.8947	0	saved	db/new_2025
-2025	Brostep	Electronic	active	171	163	96	0.589	0	saved	db/new_2025
+2025	Brostep	Electronic	purgatory	171	163	96	0.589	0	saved	db/new_2025
 2025	CelticPunk	Rock_And_Metal	active	92	88	72	0.8182	1	saved	db/new_2025
 2025	ChoralMusic	Jazz_Folk_And_Roots	active	80	79	44	0.557	0	saved	db/new_2025
 2025	Coldwave	Electronic	active	17	11	5	0.4545	0	saved	db/new_2025
@@ -490,7 +490,7 @@ year	sub	cluster	status	posts_scraped	posts_matched	posts_passed	pass_rate	album
 2025	DarkJazz	Jazz_Folk_And_Roots	active	101	100	71	0.71	5	saved	db/new_2025
 2025	Darkwave	Electronic	active	31	28	24	0.8571	0	saved	db/new_2025
 2025	DeathMetal	Rock_And_Metal	active	137	137	126	0.9197	6	saved	db/new_2025
-2025	DesertBlues	By_Era_And_Region	active	54	54	30	0.5556	1	saved	db/new_2025
+2025	DesertBlues	By_Era_And_Region	purgatory	54	54	30	0.5556	1	saved	db/new_2025
 2025	Djent	Rock_And_Metal	active	7	7	2	0.2857	0	saved	db/new_2025
 2025	DnB	Electronic	active	6	6	3	0.5	0	saved	db/new_2025
 2025	DreamPop	Rock_And_Metal	active	70	70	66	0.9429	0	saved	db/new_2025
@@ -499,7 +499,7 @@ year	sub	cluster	status	posts_scraped	posts_matched	posts_passed	pass_rate	album
 2025	EBM	Electronic	active	81	81	58	0.716	1	saved	db/new_2025
 2025	EarlyMusic	Jazz_Folk_And_Roots	active	181	180	116	0.6444	0	saved	db/new_2025
 2025	ElectronicMusic	Electronic	active	38	38	29	0.7632	0	saved	db/new_2025
-2025	Elephant6	By_Mood_And_Function	purgatory	5	5	3	0.6	0	saved	db/new_2025
+2025	Elephant6		graveyard	5	5	3	0.6	0	saved	db/new_2025
 2025	ElitistClassical	Jazz_Folk_And_Roots	active	289	288	189	0.6562	0	saved	db/new_2025
 2025	Exotica	Jazz_Folk_And_Roots	active	8	7	6	0.8571	1	saved	db/new_2025
 2025	Flamenco	By_Era_And_Region	active	15	15	9	0.6	0	saved	db/new_2025
@@ -508,26 +508,26 @@ year	sub	cluster	status	posts_scraped	posts_matched	posts_passed	pass_rate	album
 2025	FrenchRap	HipHop_And_Rhythm	active	33	33	22	0.6667	0	saved	db/new_2025
 2025	Frisson	By_Mood_And_Function	active	71	69	46	0.6667	0	saved	db/new_2025
 2025	GarageRock	Rock_And_Metal	active	36	35	29	0.8286	1	saved	db/new_2025
-2025	GermanRap	HipHop_And_Rhythm	purgatory	5	5	3	0.6	0	saved	db/new_2025
+2025	GermanRap	HipHop_And_Rhythm	active	5	5	3	0.6	0	saved	db/new_2025
 2025	GlitchHop	Electronic	active	126	125	61	0.488	0	saved	db/new_2025
 2025	Grime	Electronic	active	6	6	2	0.3333	0	saved	db/new_2025
-2025	Grindcore	Rock_And_Metal	purgatory	5	5	3	0.6	0	saved	db/new_2025
+2025	Grindcore	Rock_And_Metal	active	5	5	3	0.6	0	saved	db/new_2025
 2025	GuiltyPleasureMusic	By_Mood_And_Function	active	153	150	135	0.9	0	saved	db/new_2025
 2025	GypsyJazz	Jazz_Folk_And_Roots	active	21	20	11	0.55	1	saved	db/new_2025
 2025	HeavyMetal		graveyard	5	5	5	1.0	0	saved	db/new_2025
-2025	HyperPop	Pop_And_Indie	active	6	6	4	0.6667	0	saved	db/new_2025
+2025	HyperPop	Pop_And_Indie	purgatory	6	6	4	0.6667	0	saved	db/new_2025
 2025	IDM	Electronic	active	7	6	6	1.0	0	saved	db/new_2025
-2025	IndianIndie	By_Era_And_Region	active	47	46	32	0.6957	1	saved	db/new_2025
+2025	IndianIndie	By_Era_And_Region	purgatory	47	46	32	0.6957	1	saved	db/new_2025
 2025	IndieFolk	Jazz_Folk_And_Roots	active	45	45	32	0.7111	0	saved	db/new_2025
 2025	IndustrialMetal	Rock_And_Metal	active	32	31	22	0.7097	2	saved	db/new_2025
 2025	Instrumentals	HipHop_And_Rhythm	active	20	19	8	0.4211	0	saved	db/new_2025
 2025	ItalianMusic	By_Era_And_Region	active	193	191	155	0.8115	0	saved	db/new_2025
 2025	JazzFusion	Jazz_Folk_And_Roots	active	33	33	24	0.7273	0	saved	db/new_2025
-2025	LatinPopHeads	Pop_And_Indie	purgatory	3	3	3	1.0	0	saved	db/new_2025
+2025	LatinPopHeads		graveyard	3	3	3	1.0	0	saved	db/new_2025
 2025	Liftingmusic	By_Mood_And_Function	active	70	67	56	0.8358	0	saved	db/new_2025
 2025	MathCore	Rock_And_Metal	active	27	26	23	0.8846	0	saved	db/new_2025
 2025	MathRock	Rock_And_Metal	active	16	16	10	0.625	0	saved	db/new_2025
-2025	MelancholyMusic	By_Mood_And_Function	active	61	53	38	0.717	0	saved	db/new_2025
+2025	MelancholyMusic	By_Mood_And_Function	purgatory	61	53	38	0.717	0	saved	db/new_2025
 2025	Metal	Rock_And_Metal	active	68	66	60	0.9091	0	saved	db/new_2025
 2025	ModernJazz	Jazz_Folk_And_Roots	active	136	134	61	0.4552	0	saved	db/new_2025
 2025	ModernRockMusic	Rock_And_Metal	active	12	12	9	0.75	0	saved	db/new_2025
@@ -536,7 +536,7 @@ year	sub	cluster	status	posts_scraped	posts_matched	posts_passed	pass_rate	album
 2025	NewWave	Rock_And_Metal	active	57	56	54	0.9643	0	saved	db/new_2025
 2025	NoWave	Rock_And_Metal	active	46	45	23	0.5111	3	saved	db/new_2025
 2025	NoiseRock	Rock_And_Metal	active	29	28	25	0.8929	0	saved	db/new_2025
-2025	NuJazz	Jazz_Folk_And_Roots	active	50	50	28	0.56	0	saved	db/new_2025
+2025	NuJazz	Jazz_Folk_And_Roots	purgatory	50	50	28	0.56	0	saved	db/new_2025
 2025	OldElectronicMusic	Electronic	active	153	153	116	0.7582	1	saved	db/new_2025
 2025	OldiesMusic	Jazz_Folk_And_Roots	active	19	19	19	1.0	0	saved	db/new_2025
 2025	OldskoolRave	Electronic	active	9	9	8	0.8889	0	saved	db/new_2025
@@ -549,16 +549,15 @@ year	sub	cluster	status	posts_scraped	posts_matched	posts_passed	pass_rate	album
 2025	ProgMetal	Rock_And_Metal	active	117	117	102	0.8718	3	saved	db/new_2025
 2025	PsychedelicRock	Rock_And_Metal	active	7	7	4	0.5714	0	saved	db/new_2025
 2025	Punk_Rock	Rock_And_Metal	active	73	72	61	0.8472	0	saved	db/new_2025
-2025	RootsMusic	Jazz_Folk_And_Roots	active	26	26	5	0.1923	0	saved	db/new_2025
-2025	RunningMusic		graveyard	98	98	83	0.8469	0	saved	db/new_2025
-2025	Samplehunters	By_Mood_And_Function	active	37	33	12	0.3636	0	saved	db/new_2025
+2025	RootsMusic		graveyard	26	26	5	0.1923	0	saved	db/new_2025
+2025	RunningMusic	By_Mood_And_Function	active	98	98	83	0.8469	0	saved	db/new_2025
+2025	Samplehunters		graveyard	37	33	12	0.3636	0	saved	db/new_2025
 2025	Screamo	Rock_And_Metal	active	7	7	7	1.0	0	saved	db/new_2025
-2025	Ska	Rock_And_Metal	purgatory	5	4	4	1.0	0	saved	db/new_2025
+2025	Ska	Rock_And_Metal	active	5	4	4	1.0	0	saved	db/new_2025
 2025	SkaPunk	Rock_And_Metal	active	55	53	30	0.566	0	saved	db/new_2025
 2025	Slowcore	Rock_And_Metal	active	7	7	4	0.5714	0	saved	db/new_2025
-2025	Sludge	Rock_And_Metal	purgatory	3	3	3	1.0	0	saved	db/new_2025
-2025	Soca	Pop_And_Indie	active	76	76	50	0.6579	0	saved	db/new_2025
-2025	SoundsVintage	By_Era_And_Region	active	10	9	7	0.7778	0	saved	db/new_2025
+2025	Sludge	Rock_And_Metal	active	3	3	3	1.0	0	saved	db/new_2025
+2025	Soca	Pop_And_Indie	purgatory	76	76	50	0.6579	0	saved	db/new_2025
 2025	SpaceBass	Electronic	active	7	7	2	0.2857	0	saved	db/new_2025
 2025	SpaceMusic	By_Mood_And_Function	active	46	45	21	0.4667	0	saved	db/new_2025
 2025	SpeedMetal	Rock_And_Metal	active	10	10	8	0.8	0	saved	db/new_2025
@@ -567,29 +566,29 @@ year	sub	cluster	status	posts_scraped	posts_matched	posts_passed	pass_rate	album
 2025	Techno	Electronic	active	28	27	13	0.4815	0	saved	db/new_2025
 2025	TheOverload	By_Mood_And_Function	active	29	29	14	0.4828	0	saved	db/new_2025
 2025	ThrashMetal	Rock_And_Metal	active	55	55	46	0.8364	0	saved	db/new_2025
-2025	Trap	Electronic	active	18	18	1	0.0556	0	saved	db/new_2025
+2025	Trap		graveyard	18	18	1	0.0556	0	saved	db/new_2025
 2025	TripHop	Electronic	active	25	25	14	0.56	0	saved	db/new_2025
-2025	UKGarage	Electronic	purgatory	6	6	1	0.1667	0	saved	db/new_2025
-2025	UndergroundMusic	By_Mood_And_Function	purgatory	10	9	4	0.4444	0	saved	db/new_2025
+2025	UKGarage	Electronic	active	6	6	1	0.1667	0	saved	db/new_2025
+2025	UndergroundMusic		graveyard	10	9	4	0.4444	0	saved	db/new_2025
 2025	UnheardOf	By_Mood_And_Function	active	151	148	88	0.5946	0	saved	db/new_2025
-2025	VikingMetal	Rock_And_Metal	active	50	50	32	0.64	1	saved	db/new_2025
+2025	VikingMetal	Rock_And_Metal	purgatory	50	50	32	0.64	1	saved	db/new_2025
 2025	WorldMusic	By_Era_And_Region	active	104	103	66	0.6408	0	saved	db/new_2025
 2025	acidhouse	Electronic	active	51	47	31	0.6596	0	saved	db/new_2025
 2025	altcountry	Jazz_Folk_And_Roots	active	42	41	29	0.7073	0	saved	db/new_2025
 2025	ambientmusic	Electronic	active	6	5	3	0.6	1	saved	db/new_2025
 2025	animemusic	By_Mood_And_Function	active	39	37	12	0.3243	0	saved	db/new_2025
 2025	baroque	Jazz_Folk_And_Roots	active	75	31	21	0.6774	0	saved	db/new_2025
-2025	bassheavy	Electronic	active	16	13	5	0.3846	0	saved	db/new_2025
+2025	bassheavy	Electronic	purgatory	16	13	5	0.3846	0	saved	db/new_2025
 2025	bluegrass	Jazz_Folk_And_Roots	active	5	5	1	0.2	0	saved	db/new_2025
 2025	bluesrock	Jazz_Folk_And_Roots	active	60	56	30	0.5357	1	saved	db/new_2025
-2025	bossanova	By_Era_And_Region	active	67	61	38	0.623	0	saved	db/new_2025
+2025	bossanova		graveyard	67	61	38	0.623	0	saved	db/new_2025
 2025	boybands	Pop_And_Indie	active	43	43	25	0.5814	0	saved	db/new_2025
 2025	brazilianmusic	By_Era_And_Region	active	167	167	127	0.7605	2	saved	db/new_2025
 2025	burial	Electronic	active	7	6	2	0.3333	1	saved	db/new_2025
 2025	chillmusic	By_Mood_And_Function	active	39	30	20	0.6667	3	saved	db/new_2025
 2025	chillwave	Electronic	active	34	25	11	0.44	0	saved	db/new_2025
-2025	codingmusic	By_Mood_And_Function	active	27	26	7	0.2692	0	saved	db/new_2025
-2025	complextro	Electronic	active	141	139	84	0.6043	2	saved	db/new_2025
+2025	codingmusic	By_Mood_And_Function	purgatory	27	26	7	0.2692	0	saved	db/new_2025
+2025	complextro	Electronic	purgatory	141	139	84	0.6043	2	saved	db/new_2025
 2025	contemporary	Jazz_Folk_And_Roots	active	141	140	73	0.5214	0	saved	db/new_2025
 2025	cpop	Pop_And_Indie	active	17	17	5	0.2941	0	saved	db/new_2025
 2025	deathcore	Rock_And_Metal	active	17	17	13	0.7647	0	saved	db/new_2025
@@ -628,23 +627,24 @@ year	sub	cluster	status	posts_scraped	posts_matched	posts_passed	pass_rate	album
 2025	motown	Jazz_Folk_And_Roots	active	11	11	8	0.7273	0	saved	db/new_2025
 2025	neosoul	HipHop_And_Rhythm	active	38	37	19	0.5135	0	saved	db/new_2025
 2025	newretrowave	Electronic	active	113	109	77	0.7064	6	saved	db/new_2025
-2025	nightdrive	By_Mood_And_Function	purgatory	4	4	0	0.0	0	saved	db/new_2025
-2025	nudisco	Pop_And_Indie	active	7	5	4	0.8	0	saved	db/new_2025
+2025	nightdrive		graveyard	4	4	0	0.0	0	saved	db/new_2025
+2025	nudisco	Pop_And_Indie	purgatory	7	5	4	0.8	0	saved	db/new_2025
 2025	popheads	Pop_And_Indie	active	14	14	11	0.7857	0	saved	db/new_2025
 2025	psybient	Electronic	active	130	129	109	0.845	10	saved	db/new_2025
-2025	rainymood	By_Mood_And_Function	active	15	14	4	0.2857	0	saved	db/new_2025
+2025	rainymood	By_Mood_And_Function	purgatory	15	14	4	0.2857	0	saved	db/new_2025
 2025	realdubstep	Electronic	active	6	6	4	0.6667	0	saved	db/new_2025
-2025	stonerrock	Rock_And_Metal	purgatory	4	4	4	1.0	0	saved	db/new_2025
+2025	soundsvintage		graveyard	10	9	7	0.7778	0	saved	db/new_2025
+2025	stonerrock	Rock_And_Metal	active	4	4	4	1.0	0	saved	db/new_2025
 2025	symphonicmetal	Rock_And_Metal	active	126	125	109	0.872	0	saved	db/new_2025
 2025	synthwave	Electronic	active	293	292	190	0.6507	0	saved	db/new_2025
 2025	tech_house	Electronic	active	25	24	16	0.6667	0	saved	db/new_2025
-2025	trapmuzik	Electronic	active	17	15	9	0.6	0	saved	db/new_2025
+2025	trapmuzik	Electronic	purgatory	17	15	9	0.6	0	saved	db/new_2025
 2025	treemusic	By_Mood_And_Function	active	31	28	21	0.75	0	saved	db/new_2025
-2025	vaporwave	Electronic	purgatory	5	5	4	0.8	1	saved	db/new_2025
+2025	vaporwave	Electronic	active	5	5	4	0.8	1	saved	db/new_2025
 2025	vintageobscura	By_Era_And_Region	active	153	152	67	0.4408	0	saved	db/new_2025
 2026	2000smusic	By_Era_And_Region	active	31	0	0	0.0	0	saved	scrape_run_2026
 2026	2010smusic	Pop_And_Indie	active	291	0	0	0.0	0	saved	scrape_run_2026
-2026	2020sMusic	Pop_And_Indie	active	0	0	0	0.0	0	skipped_low_yield	scrape_run_2026
+2026	2020sMusic	Pop_And_Indie	purgatory	0	0	0	0.0	0	skipped_low_yield	scrape_run_2026
 2026	50sMusic	By_Era_And_Region	active	60	0	0	0.0	0	saved	scrape_run_2026
 2026	60sMusic	By_Era_And_Region	active	106	0	0	0.0	0	saved	scrape_run_2026
 2026	70sMusic	By_Era_And_Region	active	139	0	0	0.0	0	saved	scrape_run_2026
@@ -653,23 +653,23 @@ year	sub	cluster	status	posts_scraped	posts_matched	posts_passed	pass_rate	album
 2026	90sAlternative	Rock_And_Metal	active	287	0	0	0.0	0	saved	scrape_run_2026
 2026	90sMusic	By_Era_And_Region	active	71	0	0	0.0	0	saved	scrape_run_2026
 2026	90sRock	Rock_And_Metal	active	17	0	0	0.0	0	saved	scrape_run_2026
-2026	90shiphop	HipHop_And_Rhythm	active	1	0	0	0.0	0	skipped_low_yield	scrape_run_2026
+2026	90shiphop	HipHop_And_Rhythm	purgatory	1	0	0	0.0	0	skipped_low_yield	scrape_run_2026
 2026	AfricanMusic	By_Era_And_Region	active	35	0	0	0.0	0	saved	scrape_run_2026
 2026	AfroBeat	HipHop_And_Rhythm	active	171	0	0	0.0	0	saved	scrape_run_2026
-2026	AfroPop	By_Era_And_Region	active	2	0	0	0.0	0	skipped_low_yield	scrape_run_2026
+2026	AfroPop	By_Era_And_Region	purgatory	2	0	0	0.0	0	skipped_low_yield	scrape_run_2026
 2026	Aggrotech	Electronic	active	19	0	0	0.0	0	saved	scrape_run_2026
 2026	AlternativeRock	Rock_And_Metal	active	42	0	0	0.0	0	saved	scrape_run_2026
 2026	Americana	Jazz_Folk_And_Roots	active	60	0	0	0.0	0	saved	scrape_run_2026
-2026	ArtPop	Pop_And_Indie	active	0	0	0	0.0	0	skipped_low_yield	scrape_run_2026
+2026	ArtPop	Pop_And_Indie	purgatory	0	0	0	0.0	0	skipped_low_yield	scrape_run_2026
 2026	AtmosphericDnB	Electronic	active	116	0	0	0.0	0	saved	scrape_run_2026
 2026	BedroomPop	Pop_And_Indie	active	103	0	0	0.0	0	saved	scrape_run_2026
 2026	BigBand	Jazz_Folk_And_Roots	active	3	0	0	0.0	0	saved	scrape_run_2026
 2026	BigBeat	Electronic	active	12	0	0	0.0	0	saved	scrape_run_2026
-2026	BinauralMusic	By_Mood_And_Function	active	0	0	0	0.0	0	skipped_low_yield	scrape_run_2026
+2026	BinauralMusic	By_Mood_And_Function	purgatory	0	0	0	0.0	0	skipped_low_yield	scrape_run_2026
 2026	BlackMetal	Rock_And_Metal	active	141	0	0	0.0	0	saved	scrape_run_2026
 2026	Breakbeat	Electronic	active	94	0	0	0.0	0	saved	scrape_run_2026
 2026	BritPop	Rock_And_Metal	active	24	0	0	0.0	0	saved	scrape_run_2026
-2026	Brostep	Electronic	active	0	0	0	0.0	0	skipped_low_yield	scrape_run_2026
+2026	Brostep	Electronic	purgatory	0	0	0	0.0	0	skipped_low_yield	scrape_run_2026
 2026	CelticPunk	Rock_And_Metal	active	4	0	0	0.0	0	saved	scrape_run_2026
 2026	ChoralMusic	Jazz_Folk_And_Roots	active	56	0	0	0.0	0	saved	scrape_run_2026
 2026	ClassicRock	Rock_And_Metal	active	80	0	0	0.0	0	saved	scrape_run_2026
@@ -679,7 +679,7 @@ year	sub	cluster	status	posts_scraped	posts_matched	posts_passed	pass_rate	album
 2026	DarkJazz	Jazz_Folk_And_Roots	active	6	0	0	0.0	0	saved	scrape_run_2026
 2026	Darkwave	Electronic	active	76	0	0	0.0	0	saved	scrape_run_2026
 2026	DeathMetal	Rock_And_Metal	active	193	0	0	0.0	0	saved	scrape_run_2026
-2026	DesertBlues	By_Era_And_Region	active	0	0	0	0.0	0	skipped_low_yield	scrape_run_2026
+2026	DesertBlues	By_Era_And_Region	purgatory	0	0	0	0.0	0	skipped_low_yield	scrape_run_2026
 2026	Djent	Rock_And_Metal	active	9	0	0	0.0	0	saved	scrape_run_2026
 2026	DnB	Electronic	active	20	0	0	0.0	0	saved	scrape_run_2026
 2026	DoomMetal	Rock_And_Metal	active	5	0	0	0.0	0	saved	scrape_run_2026
@@ -689,7 +689,7 @@ year	sub	cluster	status	posts_scraped	posts_matched	posts_passed	pass_rate	album
 2026	EBM	Electronic	active	55	0	0	0.0	0	saved	scrape_run_2026
 2026	EarlyMusic	Jazz_Folk_And_Roots	active	154	0	0	0.0	0	saved	scrape_run_2026
 2026	ElectronicMusic	Electronic	active	105	0	0	0.0	0	saved	scrape_run_2026
-2026	Elephant6	By_Mood_And_Function	purgatory	0	0	0	0.0	0	skipped_low_yield	scrape_run_2026
+2026	Elephant6		graveyard	0	0	0	0.0	0	skipped_low_yield	scrape_run_2026
 2026	ElitistClassical	Jazz_Folk_And_Roots	active	131	0	0	0.0	0	saved	scrape_run_2026
 2026	Exotica	Jazz_Folk_And_Roots	active	3	0	0	0.0	0	saved	scrape_run_2026
 2026	Flamenco	By_Era_And_Region	active	22	0	0	0.0	0	saved	scrape_run_2026
@@ -698,25 +698,25 @@ year	sub	cluster	status	posts_scraped	posts_matched	posts_passed	pass_rate	album
 2026	FrenchRap	HipHop_And_Rhythm	active	53	0	0	0.0	0	saved	scrape_run_2026
 2026	Frisson	By_Mood_And_Function	active	86	0	0	0.0	0	saved	scrape_run_2026
 2026	GarageRock	Rock_And_Metal	active	125	0	0	0.0	0	saved	scrape_run_2026
-2026	GermanRap	HipHop_And_Rhythm	purgatory	29	0	0	0.0	0	saved	scrape_run_2026
+2026	GermanRap	HipHop_And_Rhythm	active	29	0	0	0.0	0	saved	scrape_run_2026
 2026	GlitchHop	Electronic	active	4	0	0	0.0	0	saved	scrape_run_2026
 2026	Grime	Electronic	active	13	0	0	0.0	0	saved	scrape_run_2026
-2026	Grindcore	Rock_And_Metal	purgatory	75	0	0	0.0	0	saved	scrape_run_2026
+2026	Grindcore	Rock_And_Metal	active	75	0	0	0.0	0	saved	scrape_run_2026
 2026	GuiltyPleasureMusic	By_Mood_And_Function	active	198	0	0	0.0	0	saved	scrape_run_2026
 2026	GypsyJazz	Jazz_Folk_And_Roots	active	27	0	0	0.0	0	saved	scrape_run_2026
-2026	HyperPop	Pop_And_Indie	active	2	0	0	0.0	0	skipped_low_yield	scrape_run_2026
+2026	HyperPop	Pop_And_Indie	purgatory	2	0	0	0.0	0	skipped_low_yield	scrape_run_2026
 2026	IDM	Electronic	active	25	0	0	0.0	0	saved	scrape_run_2026
-2026	IndianIndie	By_Era_And_Region	active	0	0	0	0.0	0	skipped_low_yield	scrape_run_2026
+2026	IndianIndie	By_Era_And_Region	purgatory	0	0	0	0.0	0	skipped_low_yield	scrape_run_2026
 2026	IndieFolk	Jazz_Folk_And_Roots	active	61	0	0	0.0	0	saved	scrape_run_2026
 2026	IndustrialMetal	Rock_And_Metal	active	3	0	0	0.0	0	saved	scrape_run_2026
 2026	Instrumentals	HipHop_And_Rhythm	active	4	0	0	0.0	0	saved	scrape_run_2026
 2026	ItalianMusic	By_Era_And_Region	active	178	0	0	0.0	0	saved	scrape_run_2026
 2026	JazzFusion	Jazz_Folk_And_Roots	active	127	0	0	0.0	0	saved	scrape_run_2026
-2026	LatinPopHeads	Pop_And_Indie	purgatory	0	0	0	0.0	0	skipped_low_yield	scrape_run_2026
+2026	LatinPopHeads		graveyard	0	0	0	0.0	0	skipped_low_yield	scrape_run_2026
 2026	Liftingmusic	By_Mood_And_Function	active	7	0	0	0.0	0	saved	scrape_run_2026
 2026	MathCore	Rock_And_Metal	active	35	0	0	0.0	0	saved	scrape_run_2026
 2026	MathRock	Rock_And_Metal	active	44	0	0	0.0	0	saved	scrape_run_2026
-2026	MelancholyMusic	By_Mood_And_Function	active	0	0	0	0.0	0	skipped_low_yield	scrape_run_2026
+2026	MelancholyMusic	By_Mood_And_Function	purgatory	0	0	0	0.0	0	skipped_low_yield	scrape_run_2026
 2026	Metal	Rock_And_Metal	active	157	0	0	0.0	0	saved	scrape_run_2026
 2026	ModernJazz	Jazz_Folk_And_Roots	active	232	0	0	0.0	0	saved	scrape_run_2026
 2026	ModernRockMusic	Rock_And_Metal	active	10	0	0	0.0	0	saved	scrape_run_2026
@@ -725,7 +725,7 @@ year	sub	cluster	status	posts_scraped	posts_matched	posts_passed	pass_rate	album
 2026	NewWave	Rock_And_Metal	active	258	0	0	0.0	0	saved	scrape_run_2026
 2026	NoWave	Rock_And_Metal	active	3	0	0	0.0	0	saved	scrape_run_2026
 2026	NoiseRock	Rock_And_Metal	active	56	0	0	0.0	0	saved	scrape_run_2026
-2026	NuJazz	Jazz_Folk_And_Roots	active	0	0	0	0.0	0	skipped_low_yield	scrape_run_2026
+2026	NuJazz	Jazz_Folk_And_Roots	purgatory	0	0	0	0.0	0	skipped_low_yield	scrape_run_2026
 2026	OldElectronicMusic	Electronic	active	294	0	0	0.0	0	saved	scrape_run_2026
 2026	OldiesMusic	Jazz_Folk_And_Roots	active	100	0	0	0.0	0	saved	scrape_run_2026
 2026	OldskoolRave	Electronic	active	29	0	0	0.0	0	saved	scrape_run_2026
@@ -739,15 +739,15 @@ year	sub	cluster	status	posts_scraped	posts_matched	posts_passed	pass_rate	album
 2026	PsychedelicRock	Rock_And_Metal	active	22	0	0	0.0	0	saved	scrape_run_2026
 2026	Punk_Rock	Rock_And_Metal	active	170	0	0	0.0	0	saved	scrape_run_2026
 2026	Rock	Rock_And_Metal	active	57	0	0	0.0	0	saved	scrape_run_2026
-2026	RootsMusic	Jazz_Folk_And_Roots	active	20	0	0	0.0	0	saved	scrape_run_2026
-2026	Samplehunters	By_Mood_And_Function	active	49	0	0	0.0	0	saved	scrape_run_2026
+2026	RootsMusic		graveyard	20	0	0	0.0	0	saved	scrape_run_2026
+2026	RunningMusic	By_Mood_And_Function	active	11	0	0	0.0	0	saved	scrape_run_2026
+2026	Samplehunters		graveyard	49	0	0	0.0	0	saved	scrape_run_2026
 2026	Screamo	Rock_And_Metal	active	22	0	0	0.0	0	saved	scrape_run_2026
-2026	Ska	Rock_And_Metal	purgatory	18	0	0	0.0	0	saved	scrape_run_2026
+2026	Ska	Rock_And_Metal	active	18	0	0	0.0	0	saved	scrape_run_2026
 2026	SkaPunk	Rock_And_Metal	active	4	0	0	0.0	0	saved	scrape_run_2026
 2026	Slowcore	Rock_And_Metal	active	42	0	0	0.0	0	saved	scrape_run_2026
-2026	Sludge	Rock_And_Metal	purgatory	12	0	0	0.0	0	saved	scrape_run_2026
-2026	Soca	Pop_And_Indie	active	2	0	0	0.0	0	skipped_low_yield	scrape_run_2026
-2026	SoundsVintage	By_Era_And_Region	active	0	0	0	0.0	0	error	scrape_run_2026
+2026	Sludge	Rock_And_Metal	active	12	0	0	0.0	0	saved	scrape_run_2026
+2026	Soca	Pop_And_Indie	purgatory	2	0	0	0.0	0	skipped_low_yield	scrape_run_2026
 2026	SpaceBass	Electronic	active	8	0	0	0.0	0	saved	scrape_run_2026
 2026	SpaceMusic	By_Mood_And_Function	active	80	0	0	0.0	0	saved	scrape_run_2026
 2026	SpeedMetal	Rock_And_Metal	active	6	0	0	0.0	0	saved	scrape_run_2026
@@ -756,31 +756,31 @@ year	sub	cluster	status	posts_scraped	posts_matched	posts_passed	pass_rate	album
 2026	Techno	Electronic	active	100	0	0	0.0	0	saved	scrape_run_2026
 2026	TheOverload	By_Mood_And_Function	active	61	0	0	0.0	0	saved	scrape_run_2026
 2026	ThrashMetal	Rock_And_Metal	active	103	0	0	0.0	0	saved	scrape_run_2026
-2026	Trap	Electronic	active	26	0	0	0.0	0	saved	scrape_run_2026
+2026	Trap		graveyard	26	0	0	0.0	0	saved	scrape_run_2026
 2026	TripHop	Electronic	active	47	0	0	0.0	0	saved	scrape_run_2026
-2026	TropicalHouse	Electronic	active	0	0	0	0.0	0	skipped_low_yield	scrape_run_2026
-2026	UKGarage	Electronic	purgatory	14	0	0	0.0	0	saved	scrape_run_2026
-2026	UndergroundMusic	By_Mood_And_Function	purgatory	0	0	0	0.0	0	skipped_low_yield	scrape_run_2026
+2026	TropicalHouse		graveyard	0	0	0	0.0	0	skipped_low_yield	scrape_run_2026
+2026	UKGarage	Electronic	active	14	0	0	0.0	0	saved	scrape_run_2026
+2026	UndergroundMusic		graveyard	0	0	0	0.0	0	skipped_low_yield	scrape_run_2026
 2026	UnheardOf	By_Mood_And_Function	active	70	0	0	0.0	0	saved	scrape_run_2026
-2026	VikingMetal	Rock_And_Metal	active	0	0	0	0.0	0	skipped_low_yield	scrape_run_2026
+2026	VikingMetal	Rock_And_Metal	purgatory	0	0	0	0.0	0	skipped_low_yield	scrape_run_2026
 2026	WorldMusic	By_Era_And_Region	active	187	0	0	0.0	0	saved	scrape_run_2026
 2026	acidhouse	Electronic	active	89	0	0	0.0	0	saved	scrape_run_2026
 2026	altcountry	Jazz_Folk_And_Roots	active	101	0	0	0.0	0	saved	scrape_run_2026
 2026	ambientmusic	Electronic	active	24	0	0	0.0	0	saved	scrape_run_2026
 2026	animemusic	By_Mood_And_Function	active	66	0	0	0.0	0	saved	scrape_run_2026
 2026	baroque	Jazz_Folk_And_Roots	active	185	0	0	0.0	0	saved	scrape_run_2026
-2026	bassheavy	Electronic	active	1	0	0	0.0	0	skipped_low_yield	scrape_run_2026
+2026	bassheavy	Electronic	purgatory	1	0	0	0.0	0	skipped_low_yield	scrape_run_2026
 2026	bluegrass	Jazz_Folk_And_Roots	active	16	0	0	0.0	0	saved	scrape_run_2026
 2026	blues	Jazz_Folk_And_Roots	active	13	0	0	0.0	0	saved	scrape_run_2026
 2026	bluesrock	Jazz_Folk_And_Roots	active	117	0	0	0.0	0	saved	scrape_run_2026
-2026	bossanova	By_Era_And_Region	active	0	0	0	0.0	0	error	scrape_run_2026
+2026	bossanova		graveyard	0	0	0	0.0	0	error	scrape_run_2026
 2026	boybands	Pop_And_Indie	active	66	0	0	0.0	0	saved	scrape_run_2026
 2026	brazilianmusic	By_Era_And_Region	active	94	0	0	0.0	0	saved	scrape_run_2026
 2026	burial	Electronic	active	30	0	0	0.0	0	saved	scrape_run_2026
 2026	chillmusic	By_Mood_And_Function	active	98	0	0	0.0	0	saved	scrape_run_2026
 2026	chillwave	Electronic	active	41	0	0	0.0	0	saved	scrape_run_2026
-2026	codingmusic	By_Mood_And_Function	active	0	0	0	0.0	0	skipped_low_yield	scrape_run_2026
-2026	complextro	Electronic	active	1	0	0	0.0	0	skipped_low_yield	scrape_run_2026
+2026	codingmusic	By_Mood_And_Function	purgatory	0	0	0	0.0	0	skipped_low_yield	scrape_run_2026
+2026	complextro	Electronic	purgatory	1	0	0	0.0	0	skipped_low_yield	scrape_run_2026
 2026	contemporary	Jazz_Folk_And_Roots	active	6	0	0	0.0	0	saved	scrape_run_2026
 2026	cpop	Pop_And_Indie	active	84	0	0	0.0	0	saved	scrape_run_2026
 2026	deathcore	Rock_And_Metal	active	38	0	0	0.0	0	saved	scrape_run_2026
@@ -791,7 +791,7 @@ year	sub	cluster	status	posts_scraped	posts_matched	posts_passed	pass_rate	album
 2026	electroswing	Electronic	active	45	0	0	0.0	0	saved	scrape_run_2026
 2026	folk	Jazz_Folk_And_Roots	active	32	0	0	0.0	0	saved	scrape_run_2026
 2026	frenchhouse	Electronic	active	94	0	0	0.0	0	saved	scrape_run_2026
-2026	futurebass	Electronic	active	0	0	0	0.0	0	skipped_low_yield	scrape_run_2026
+2026	futurebass	Electronic	purgatory	0	0	0	0.0	0	skipped_low_yield	scrape_run_2026
 2026	futurebeats	Electronic	active	5	0	0	0.0	0	saved	scrape_run_2026
 2026	futuregarage	Electronic	active	23	0	0	0.0	0	saved	scrape_run_2026
 2026	futuresynth	Electronic	active	94	0	0	0.0	0	saved	scrape_run_2026
@@ -825,21 +825,22 @@ year	sub	cluster	status	posts_scraped	posts_matched	posts_passed	pass_rate	album
 2026	neopsychedelia	Rock_And_Metal	active	16	0	0	0.0	0	saved	scrape_run_2026
 2026	neosoul	HipHop_And_Rhythm	active	38	0	0	0.0	0	saved	scrape_run_2026
 2026	newretrowave	Electronic	active	72	0	0	0.0	0	saved	scrape_run_2026
-2026	nightdrive	By_Mood_And_Function	purgatory	0	0	0	0.0	0	skipped_low_yield	scrape_run_2026
-2026	nudisco	Pop_And_Indie	active	0	0	0	0.0	0	skipped_low_yield	scrape_run_2026
+2026	nightdrive		graveyard	0	0	0	0.0	0	skipped_low_yield	scrape_run_2026
+2026	nudisco	Pop_And_Indie	purgatory	0	0	0	0.0	0	skipped_low_yield	scrape_run_2026
 2026	popheads	Pop_And_Indie	active	15	0	0	0.0	0	saved	scrape_run_2026
 2026	psybient	Electronic	active	164	0	0	0.0	0	saved	scrape_run_2026
-2026	rainymood	By_Mood_And_Function	active	0	0	0	0.0	0	skipped_low_yield	scrape_run_2026
+2026	rainymood	By_Mood_And_Function	purgatory	0	0	0	0.0	0	skipped_low_yield	scrape_run_2026
 2026	realdubstep	Electronic	active	34	0	0	0.0	0	saved	scrape_run_2026
 2026	reggae	HipHop_And_Rhythm	active	9	0	0	0.0	0	saved	scrape_run_2026
 2026	shoegaze	Rock_And_Metal	active	5	0	0	0.0	0	saved	scrape_run_2026
-2026	stonerrock	Rock_And_Metal	purgatory	16	0	0	0.0	0	saved	scrape_run_2026
+2026	soundsvintage		graveyard	0	0	0	0.0	0	error	scrape_run_2026
+2026	stonerrock	Rock_And_Metal	active	16	0	0	0.0	0	saved	scrape_run_2026
 2026	symphonicmetal	Rock_And_Metal	active	120	0	0	0.0	0	saved	scrape_run_2026
-2026	synthrock	Rock_And_Metal	active	0	0	0	0.0	0	skipped_low_yield	scrape_run_2026
+2026	synthrock		graveyard	0	0	0	0.0	0	skipped_low_yield	scrape_run_2026
 2026	synthwave	Electronic	active	122	0	0	0.0	0	saved	scrape_run_2026
 2026	tech_house	Electronic	active	38	0	0	0.0	0	saved	scrape_run_2026
-2026	trapmuzik	Electronic	active	2	0	0	0.0	0	skipped_low_yield	scrape_run_2026
+2026	trapmuzik	Electronic	purgatory	2	0	0	0.0	0	skipped_low_yield	scrape_run_2026
 2026	treemusic	By_Mood_And_Function	active	10	0	0	0.0	0	saved	scrape_run_2026
-2026	vaporwave	Electronic	purgatory	13	0	0	0.0	0	saved	scrape_run_2026
+2026	vaporwave	Electronic	active	13	0	0	0.0	0	saved	scrape_run_2026
 2026	vintageobscura	By_Era_And_Region	active	424	0	0	0.0	0	saved	scrape_run_2026
 2026	witch_house	Electronic	active	44	0	0	0.0	0	saved	scrape_run_2026

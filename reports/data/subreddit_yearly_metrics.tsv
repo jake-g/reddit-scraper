@@ -61,7 +61,7 @@ SpaceMusic	By_Mood_And_Function	active		2	0	212	180	392	392	206	0	0	143	674	46	8
 ClassicRock	Rock_And_Metal	active	rock classic radio	0	0	0	0	0	0	232	201	27	0	34	0	80	4	85.5	574	2026	80	2025	0	0	0.0	0	keep
 minimal	Electronic	active		2	43	396	0	439	439	1427	896	286	180	142	58	79	6	273.5	3068	2026	79	2025	55	10	0.1818	0	keep
 Darkwave	Electronic	active	Rock 1980s New Wave radio	0	0	0	0	0	1075	0	0	0	0	0	31	76	2	53.5	107	2026	76	2025	28	24	0.8571	0	keep
-Grindcore	Rock_And_Metal	purgatory	xr metal radio	0	0	0	0	0	836	0	0	0	0	0	5	75	2	40.0	80	2026	75	2025	5	3	0.6	0	revisit_purgatory
+Grindcore	Rock_And_Metal	active	xr metal radio	0	0	0	0	0	836	0	0	0	0	0	5	75	2	40.0	80	2026	75	2025	5	3	0.6	0	keep
 newretrowave	Electronic	active		1	0	67	0	67	67	0	0	0	0	0	113	72	2	92.5	185	2026	72	2025	109	77	0.7064	6	keep
 90sMusic	By_Era_And_Region	active		2	245	359	0	604	604	1306	715	256	181	227	20	71	6	245.0	2776	2026	71	2025	19	19	1.0	0	keep
 UnheardOf	By_Mood_And_Function	active		1	0	87	0	87	87	0	0	0	0	0	151	70	2	110.5	221	2026	70	2025	148	88	0.5946	0	keep
@@ -79,7 +79,7 @@ NoiseRock	Rock_And_Metal	active	rock garage radio	0	0	0	0	0	425	0	0	0	0	0	29	56	
 MusicForConcentration	By_Mood_And_Function	active		2	27	148	0	175	175	0	0	0	0	0	124	55	2	89.5	179	2026	55	2025	121	57	0.4711	10	keep
 EBM	Electronic	active		1	0	66	0	66	66	0	0	0	0	0	81	55	2	68.0	136	2026	55	2025	81	58	0.716	1	keep
 FrenchRap	HipHop_And_Rhythm	active	xr foreignrap radio	0	0	0	0	0	25	0	0	0	0	0	33	53	2	43.0	86	2026	53	2025	33	22	0.6667	0	keep
-Samplehunters	By_Mood_And_Function	active		1	0	23	0	23	23	175	0	0	0	357	37	49	3	147.7	618	2026	49	2025	33	12	0.3636	0	keep
+Samplehunters		graveyard		1	0	23	0	23	23	175	0	0	0	357	37	49	3	147.7	618	2026	49	2025	33	12	0.3636	0	archived
 TripHop	Electronic	active		1	0	850	0	850	850	1937	75	339	306	284	25	47	6	179.3	3013	2026	47	2025	25	14	0.56	0	keep
 80sHipHop	HipHop_And_Rhythm	active		2	31	280	0	311	311	483	420	23	30	29	60	47	6	101.5	1092	2026	47	2025	58	51	0.8793	0	keep
 electroswing	Electronic	active		0	0	0	0	0	0	0	0	0	0	0	66	45	2	55.5	111	2026	45	2025	66	49	0.7424	0	keep
@@ -108,12 +108,12 @@ japanesemusic	By_Era_And_Region	active	xr WorldMusic radio	0	0	0	0	0	745	0	0	0	0
 burial	Electronic	active	xr futuregarage radio	0	0	0	0	0	1196	0	0	0	0	0	7	30	2	18.5	37	2026	30	2025	6	2	0.3333	1	keep
 OldskoolRave	Electronic	active	xr OldElectronicMusic	1	0	361	0	361	106	1632	592	339	367	397	9	29	6	288.8	3365	2026	29	2025	9	8	0.8889	0	keep
 FreeJazz	Jazz_Folk_And_Roots	active	xr jazz radio	0	0	0	0	0	444	0	0	0	0	0	74	29	2	51.5	103	2026	29	2025	72	35	0.4861	1	keep
-GermanRap	HipHop_And_Rhythm	purgatory	xr foreignrap radio	0	0	0	0	0	25	0	0	0	0	0	5	29	2	17.0	34	2026	29	2025	5	3	0.6	0	revisit_purgatory
+GermanRap	HipHop_And_Rhythm	active	xr foreignrap radio	0	0	0	0	0	25	0	0	0	0	0	5	29	2	17.0	34	2026	29	2025	5	3	0.6	0	keep
 dub	Electronic	active		2	0	278	260	538	538	1121	621	203	183	156	21	28	6	202.0	2333	2026	28	2025	21	13	0.619	1	keep
 hiphopheads	HipHop_And_Rhythm	active	xr hiphop radio	0	0	0	0	0	1767	591	18	62	74	87	12	28	6	46.8	872	2026	28	2025	11	7	0.6364	0	keep
 GypsyJazz	Jazz_Folk_And_Roots	active	jazz gypsy radio	0	0	0	0	0	0	427	350	24	37	36	21	27	6	82.5	922	2026	27	2025	20	11	0.55	1	keep
 kpop	Pop_And_Indie	active		1	0	60	0	60	60	0	0	0	0	0	60	27	2	43.5	87	2026	27	2025	60	56	0.9333	0	keep
-Trap	Electronic	active	xr trapmuzik radio	0	0	0	0	0	1066	0	0	0	0	0	18	26	2	22.0	44	2026	26	2025	18	1	0.0556	0	keep
+Trap		graveyard	xr trapmuzik radio	0	0	0	0	0	1066	0	0	0	0	0	18	26	2	22.0	44	2026	26	2025	18	1	0.0556	0	archived
 IDM	Electronic	active		2	0	330	110	440	440	1292	697	299	202	176	7	25	6	234.3	2698	2026	25	2025	6	6	1.0	0	keep
 lostwave	By_Mood_And_Function	active	xr VintageObscura radio	0	0	0	0	0	751	0	0	0	0	0	12	25	2	18.5	37	2026	25	2025	12	3	0.25	0	keep
 ambientmusic	Electronic	active	ambient radio	1	0	0	336	336	560	760	514	142	90	53	6	24	6	138.2	1589	2026	24	2025	5	3	0.6	1	keep
@@ -124,28 +124,29 @@ PsychedelicRock	Rock_And_Metal	active		2	1112	0	446	1558	1558	1290	424	154	124	1
 Flamenco	By_Era_And_Region	active		1	0	93	0	93	93	337	255	55	19	18	15	22	6	64.0	721	2026	22	2025	15	9	0.6	0	keep
 gamemusic	By_Mood_And_Function	active		1	0	27	0	27	27	0	0	0	0	0	55	22	2	38.5	77	2026	22	2025	55	27	0.4909	0	keep
 Screamo	Rock_And_Metal	active	xr metal radio	0	0	0	0	0	836	0	0	0	0	0	7	22	2	14.5	29	2026	22	2025	7	7	1.0	0	keep
-RootsMusic	Jazz_Folk_And_Roots	active		1	91	0	0	91	91	17	0	0	0	400	26	20	3	148.7	463	2026	20	2025	26	5	0.1923	0	keep
+RootsMusic		graveyard		1	91	0	0	91	91	17	0	0	0	400	26	20	3	148.7	463	2026	20	2025	26	5	0.1923	0	archived
 DnB	Electronic	active	xr AtmosphericDnB radio	0	0	0	0	0	352	0	0	0	0	0	6	20	2	13.0	26	2026	20	2025	6	3	0.5	0	keep
 melodichouse	Electronic	active		1	0	593	0	593	593	918	661	73	168	54	32	19	6	167.8	1925	2026	19	2025	28	10	0.3571	0	keep
 Aggrotech	Electronic	active	xr theOverload radio	0	0	0	0	0	773	0	0	0	0	0	24	19	2	21.5	43	2026	19	2025	21	17	0.8095	1	keep
-Ska	Rock_And_Metal	purgatory	Reggae radio	0	0	0	0	0	1601	0	0	0	0	0	5	18	2	11.5	23	2026	18	2025	4	4	1.0	0	revisit_purgatory
+Ska	Rock_And_Metal	active	Reggae radio	0	0	0	0	0	1601	0	0	0	0	0	5	18	2	11.5	23	2026	18	2025	4	4	1.0	0	keep
 90sRock	Rock_And_Metal	active	rock 1990s radio	1	284	0	0	284	168	649	565	52	39	10	12	17	6	115.8	1344	2026	17	2025	10	6	0.6	0	keep
 industrialmusic	Electronic	active		1	0	91	0	91	91	66	0	0	0	154	0	17	2	85.5	237	2026	17	2025	0	0	0.0	0	keep
-stonerrock	Rock_And_Metal	purgatory	rock stoner sludge dank radio	2	0	549	224	773	379	671	452	102	100	67	4	16	6	123.5	1412	2026	16	2025	4	4	1.0	0	revisit_purgatory
+stonerrock	Rock_And_Metal	active	rock stoner sludge dank radio	2	0	549	224	773	379	671	452	102	100	67	4	16	6	123.5	1412	2026	16	2025	4	4	1.0	0	keep
 bluegrass	Jazz_Folk_And_Roots	active		2	109	80	0	189	189	555	318	134	104	47	5	16	6	104.0	1179	2026	16	2025	5	1	0.2	0	keep
 indie	Pop_And_Indie	active		1	0	1028	0	1028	1028	868	5	17	69	86	0	16	5	38.6	1061	2026	16	2025	0	0	0.0	0	keep
 neopsychedelia	Rock_And_Metal	active		3	165	61	97	323	323	0	0	0	0	412	0	16	2	214.0	428	2026	16	2025	0	0	0.0	0	keep
 popheads	Pop_And_Indie	active	xr 2020smusic radio	0	0	0	0	0	191	0	0	0	0	0	14	15	2	14.5	29	2026	15	2025	14	11	0.7857	0	keep
-UKGarage	Electronic	purgatory	electronic Garage Bass House radio	0	0	0	0	0	330	0	0	0	0	0	6	14	2	10.0	20	2026	14	2025	6	1	0.1667	0	revisit_purgatory
+UKGarage	Electronic	active	electronic Garage Bass House radio	0	0	0	0	0	330	0	0	0	0	0	6	14	2	10.0	20	2026	14	2025	6	1	0.1667	0	keep
 blues	Jazz_Folk_And_Roots	active	blues radio	0	0	0	0	0	0	759	17	70	148	81	0	13	5	65.8	1088	2026	13	2025	0	0	0.0	0	keep
 Grime	Electronic	active	hiphop modern radio	0	0	0	0	0	673	0	0	0	0	0	6	13	2	9.5	19	2026	13	2025	6	2	0.3333	0	keep
-vaporwave	Electronic	purgatory	xr chillwave radio	0	0	0	0	0	658	0	0	0	0	0	5	13	2	9.0	18	2026	13	2025	5	4	0.8	1	revisit_purgatory
+vaporwave	Electronic	active	xr chillwave radio	0	0	0	0	0	658	0	0	0	0	0	5	13	2	9.0	18	2026	13	2025	5	4	0.8	1	keep
 SurfPunk	Rock_And_Metal	active		2	24	173	0	197	197	287	238	33	19	13	6	12	6	53.5	608	2026	12	2025	6	3	0.5	0	keep
 indieheads	Pop_And_Indie	active	xr indie radio	0	0	0	0	0	1028	326	9	55	38	27	0	12	5	28.2	467	2026	12	2025	0	0	0.0	0	keep
-icm	Jazz_Folk_And_Roots	active		1	0	30	0	30	30	0	0	0	0	0	70	12	2	41.0	82	2026	12	2025	70	30	0.4286	0	keep
+icm	Jazz_Folk_And_Roots	active	xr WorldMusic radio	1	0	30	0	30	745	0	0	0	0	0	70	12	2	41.0	82	2026	12	2025	70	30	0.4286	0	keep
 BigBeat	Electronic	active	electronic big beats radio	0	0	0	0	0	95	0	0	0	0	0	23	12	2	17.5	35	2026	12	2025	22	9	0.4091	0	keep
 Dancehall	HipHop_And_Rhythm	active	Reggae radio	0	0	0	0	0	1601	0	0	0	0	0	22	12	2	17.0	34	2026	12	2025	22	14	0.6364	0	keep
-Sludge	Rock_And_Metal	purgatory	rock stoner sludge dank radio	0	0	0	0	0	379	0	0	0	0	0	3	12	2	7.5	15	2026	12	2025	3	3	1.0	0	revisit_purgatory
+Sludge	Rock_And_Metal	active	rock stoner sludge dank radio	0	0	0	0	0	379	0	0	0	0	0	3	12	2	7.5	15	2026	12	2025	3	3	1.0	0	keep
+RunningMusic	By_Mood_And_Function	active	electronic Focus radio	0	0	0	0	0	226	0	0	0	0	0	98	11	2	54.5	109	2026	11	2025	98	83	0.8469	0	keep
 treemusic	By_Mood_And_Function	active		3	1843	428	421	2692	2692	2579	68	431	385	151	31	10	6	179.3	3655	2026	10	2025	28	21	0.75	0	keep
 ModernRockMusic	Rock_And_Metal	active		2	23	364	0	387	387	73	0	0	43	429	12	10	4	123.5	567	2026	10	2025	12	9	0.75	0	keep
 koreanrock	By_Era_And_Region	active		1	0	76	0	76	76	0	0	0	0	0	132	10	2	71.0	142	2026	10	2025	131	77	0.5878	0	keep
@@ -171,27 +172,27 @@ Exotica	Jazz_Folk_And_Roots	active		2	111	111	0	222	222	15	0	0	0	577	8	3	3	196.0
 BigBand	Jazz_Folk_And_Roots	active		1	0	65	0	65	65	0	0	0	0	0	87	3	2	45.0	90	2026	3	2025	87	69	0.7931	0	review_low_yield
 NoWave	Rock_And_Metal	active	Post-Punk 1970s-1980s radio	0	0	0	0	0	0	0	0	0	0	0	46	3	2	24.5	49	2026	3	2025	45	23	0.5111	3	review_low_yield
 IndustrialMetal	Rock_And_Metal	active	xr metal radio	0	0	0	0	0	836	0	0	0	0	0	32	3	2	17.5	35	2026	3	2025	31	22	0.7097	2	review_low_yield
-trapmuzik	Electronic	active		2	193	1066	0	1259	1259	1088	718	223	165	81	17	2	6	201.0	2294	2026	2	2025	15	9	0.6	0	review_low_yield
-AfroPop	By_Era_And_Region	active	xr AfricanMusic radio	0	0	0	0	0	284	0	0	0	0	0	104	2	2	53.0	106	2026	2	2025	104	79	0.7596	0	review_low_yield
-Soca	Pop_And_Indie	active		1	0	49	0	49	49	0	0	0	0	0	76	2	2	39.0	78	2026	2	2025	76	50	0.6579	0	review_low_yield
-HyperPop	Pop_And_Indie	active	xr futurebass radio	0	0	0	0	0	923	0	0	0	0	0	6	2	2	4.0	8	2026	2	2025	6	4	0.6667	0	review_low_yield
-bassheavy	Electronic	active		2	42	420	0	462	462	1067	982	73	62	15	16	1	6	191.5	2216	2026	1	2025	13	5	0.3846	0	review_low_yield
-90shiphop	HipHop_And_Rhythm	active	Hip Hop 1990s radio	2	204	0	603	807	337	771	32	74	17	25	0	1	5	29.8	920	2026	1	2025	0	0	0.0	0	review_low_yield
-complextro	Electronic	active		1	0	114	0	114	114	0	0	0	0	0	141	1	2	71.0	142	2026	1	2025	139	84	0.6043	2	review_low_yield
-futurebass	Electronic	active	future bass	1	0	923	0	923	256	2361	113	359	128	41	0	0	4	160.2	3002	2026	0	2025	0	0	0.0	0	review_low_yield
-nudisco	Pop_And_Indie	active	nudisco radio	0	0	0	0	0	1696	1913	54	275	222	123	7	0	5	136.2	2594	2026	0	2025	5	4	0.8	0	review_low_yield
-SoundsVintage	By_Era_And_Region	active		2	264	130	0	394	394	898	684	120	75	42	10	0	5	186.2	1829	2026	0	2025	9	7	0.7778	0	review_low_yield
-MelancholyMusic	By_Mood_And_Function	active		2	43	251	0	294	294	665	458	8	99	112	61	0	5	147.6	1403	2026	0	2025	53	38	0.717	0	review_low_yield
+trapmuzik	Electronic	purgatory		2	193	1066	0	1259	1259	1088	718	223	165	81	17	2	6	201.0	2294	2026	2	2025	15	9	0.6	0	revisit_purgatory
+AfroPop	By_Era_And_Region	purgatory	xr AfricanMusic radio	0	0	0	0	0	284	0	0	0	0	0	104	2	2	53.0	106	2026	2	2025	104	79	0.7596	0	revisit_purgatory
+Soca	Pop_And_Indie	purgatory	Reggae radio	1	0	49	0	49	1601	0	0	0	0	0	76	2	2	39.0	78	2026	2	2025	76	50	0.6579	0	revisit_purgatory
+HyperPop	Pop_And_Indie	purgatory	xr futurebass radio	0	0	0	0	0	923	0	0	0	0	0	6	2	2	4.0	8	2026	2	2025	6	4	0.6667	0	revisit_purgatory
+bassheavy	Electronic	purgatory		2	42	420	0	462	462	1067	982	73	62	15	16	1	6	191.5	2216	2026	1	2025	13	5	0.3846	0	revisit_purgatory
+90shiphop	HipHop_And_Rhythm	purgatory	Hip Hop 1990s radio	2	204	0	603	807	337	771	32	74	17	25	0	1	5	29.8	920	2026	1	2025	0	0	0.0	0	revisit_purgatory
+complextro	Electronic	purgatory		1	0	114	0	114	114	0	0	0	0	0	141	1	2	71.0	142	2026	1	2025	139	84	0.6043	2	revisit_purgatory
+futurebass	Electronic	purgatory	future bass	1	0	923	0	923	256	2361	113	359	128	41	0	0	4	160.2	3002	2026	0	2025	0	0	0.0	0	revisit_purgatory
+nudisco	Pop_And_Indie	purgatory	nudisco radio	0	0	0	0	0	1696	1913	54	275	222	123	7	0	5	136.2	2594	2026	0	2025	5	4	0.8	0	revisit_purgatory
+soundsvintage		graveyard		2	264	130	0	394	394	898	684	120	75	42	10	0	5	186.2	1829	2026	0	2025	9	7	0.7778	0	archived
+MelancholyMusic	By_Mood_And_Function	purgatory		2	43	251	0	294	294	665	458	8	99	112	61	0	5	147.6	1403	2026	0	2025	53	38	0.717	0	revisit_purgatory
 90sPunk		graveyard		2	30	568	0	598	598	627	609	14	9	0	0	0	3	210.7	1259	2026	0	2025	0	0	0.0	0	archived
-bossanova	By_Era_And_Region	active		1	0	261	0	261	261	565	436	65	44	45	67	0	5	131.4	1222	2026	0	2025	61	38	0.623	0	review_low_yield
-TropicalHouse	Electronic	active		1	0	261	0	261	261	588	576	27	13	12	0	0	4	157.0	1216	2026	0	2025	0	0	0.0	0	review_low_yield
+bossanova		graveyard		1	0	261	0	261	261	565	436	65	44	45	67	0	5	131.4	1222	2026	0	2025	61	38	0.623	0	archived
+TropicalHouse		graveyard		1	0	261	0	261	261	588	576	27	13	12	0	0	4	157.0	1216	2026	0	2025	0	0	0.0	0	archived
 funkhouse		graveyard		1	0	212	0	212	212	591	584	27	12	0	0	0	3	207.7	1214	2026	0	2025	0	0	0.0	0	archived
 hiphopheadsnorthwest	HipHop_And_Rhythm	active	xr hiphop radio	0	0	0	0	0	1767	548	522	30	28	10	6	0	5	119.2	1144	2026	0	2025	5	4	0.8	0	review_low_yield
-rainymood	By_Mood_And_Function	active	ambient modern radio	0	0	0	0	0	290	526	437	69	18	21	15	0	5	112.0	1086	2026	0	2025	14	4	0.2857	0	review_low_yield
+rainymood	By_Mood_And_Function	purgatory	ambient modern radio	0	0	0	0	0	290	526	437	69	18	21	15	0	5	112.0	1086	2026	0	2025	14	4	0.2857	0	revisit_purgatory
 70s		graveyard	xr 70sMusic radio	0	0	0	0	0	131	503	359	152	0	35	0	0	3	182.0	1049	2026	0	2025	0	0	0.0	0	archived
 futurefunkairlines		graveyard		2	435	234	0	669	669	704	0	0	0	0	0	0	0	0.0	704	2026	0	2025	0	0	0.0	0	archived
 deepcuts		graveyard		1	136	0	0	136	136	336	342	0	0	0	0	0	1	342.0	678	2026	0	2025	0	0	0.0	0	archived
-synthrock	Rock_And_Metal	active		2	26	164	0	190	190	317	268	18	24	10	0	0	4	80.0	637	2026	0	2025	0	0	0.0	0	review_low_yield
+synthrock		graveyard		2	26	164	0	190	190	317	268	18	24	10	0	0	4	80.0	637	2026	0	2025	0	0	0.0	0	archived
 HeadNodders		graveyard		2	29	132	0	161	161	294	297	0	0	0	0	0	1	297.0	591	2026	0	2025	0	0	0.0	0	archived
 FunkSouMusic		graveyard	soul radio	0	0	0	0	0	238	0	530	0	0	0	0	0	1	530.0	530	2026	0	2025	0	0	0.0	0	archived
 MusicToSleepTo		graveyard		0	0	0	0	0	0	184	192	0	0	0	0	0	1	192.0	376	2026	0	2025	0	0	0.0	0	archived
@@ -199,20 +200,19 @@ rap		graveyard	xr hiphop radio	0	0	0	0	0	1767	348	0	0	6	0	0	0	1	6.0	354	2026	0	2
 lofihiphop		graveyard	hiphop modern radio	1	0	0	165	165	673	312	7	0	0	0	0	0	1	7.0	319	2026	0	2025	0	0	0.0	0	archived
 Gfunk		graveyard	Hip Hop 1990s west Coast radio	0	0	0	0	0	0	133	137	0	0	0	0	0	1	137.0	270	2026	0	2025	0	0	0.0	0	archived
 chicagohouse		graveyard		1	0	92	0	92	92	129	139	0	0	0	0	0	1	139.0	268	2026	0	2025	0	0	0.0	0	archived
-BinauralMusic	By_Mood_And_Function	active		1	0	31	0	31	31	119	125	0	0	0	8	0	2	66.5	252	2026	0	2025	8	3	0.375	0	review_low_yield
-Elephant6	By_Mood_And_Function	purgatory		2	146	263	0	409	409	118	106	6	7	0	5	0	4	31.0	242	2026	0	2025	5	3	0.6	0	revisit_purgatory
+BinauralMusic	By_Mood_And_Function	purgatory	xr musicforconcentration radio	1	0	31	0	31	148	119	125	0	0	0	8	0	2	66.5	252	2026	0	2025	8	3	0.375	0	revisit_purgatory
+Elephant6		graveyard		2	146	263	0	409	409	118	106	6	7	0	5	0	4	31.0	242	2026	0	2025	5	3	0.6	0	archived
 dancepunk		graveyard		1	32	0	0	32	32	111	100	13	0	0	0	0	2	56.5	224	2026	0	2025	0	0	0.0	0	archived
-Brostep	Electronic	active	xr dubstep radio	0	0	0	0	0	103	0	0	0	0	0	171	0	1	171.0	171	2026	0	2025	163	96	0.589	0	review_low_yield
-RunningMusic		graveyard	electronic Focus radio	0	0	0	0	0	226	0	0	0	0	0	98	0	1	98.0	98	2026	0	2025	98	83	0.8469	0	archived
-DesertBlues	By_Era_And_Region	active		1	19	0	0	19	19	0	0	0	0	0	54	0	1	54.0	54	2026	0	2025	54	30	0.5556	1	review_low_yield
-NuJazz	Jazz_Folk_And_Roots	active	xr jazz radio	0	0	0	0	0	444	0	0	0	0	0	50	0	1	50.0	50	2026	0	2025	50	28	0.56	0	review_low_yield
-VikingMetal	Rock_And_Metal	active	xr metal radio	0	0	0	0	0	836	0	0	0	0	0	50	0	1	50.0	50	2026	0	2025	50	32	0.64	1	review_low_yield
-IndianIndie	By_Era_And_Region	active	xr WorldMusic radio	0	0	0	0	0	745	0	0	0	0	0	47	0	1	47.0	47	2026	0	2025	46	32	0.6957	1	review_low_yield
-2020sMusic	Pop_And_Indie	active		1	0	191	0	191	191	0	0	0	0	0	41	0	1	41.0	41	2026	0	2025	41	30	0.7317	0	review_low_yield
-codingmusic	By_Mood_And_Function	active	electronic Focus radio	0	0	0	0	0	226	0	0	0	0	0	27	0	1	27.0	27	2026	0	2025	26	7	0.2692	0	review_low_yield
-ArtPop	Pop_And_Indie	active	xr 2020smusic radio	0	0	0	0	0	191	0	0	0	0	0	15	0	1	15.0	15	2026	0	2025	15	11	0.7333	0	review_low_yield
-UndergroundMusic	By_Mood_And_Function	purgatory	hiphop modern radio	0	0	0	0	0	673	0	0	0	0	0	10	0	1	10.0	10	2026	0	2025	9	4	0.4444	0	revisit_purgatory
+Brostep	Electronic	purgatory	xr dubstep radio	0	0	0	0	0	103	0	0	0	0	0	171	0	1	171.0	171	2026	0	2025	163	96	0.589	0	revisit_purgatory
+DesertBlues	By_Era_And_Region	purgatory	blues radio	1	19	0	0	19	19	0	0	0	0	0	54	0	1	54.0	54	2026	0	2025	54	30	0.5556	1	revisit_purgatory
+NuJazz	Jazz_Folk_And_Roots	purgatory	xr jazz radio	0	0	0	0	0	444	0	0	0	0	0	50	0	1	50.0	50	2026	0	2025	50	28	0.56	0	revisit_purgatory
+VikingMetal	Rock_And_Metal	purgatory	xr metal radio	0	0	0	0	0	836	0	0	0	0	0	50	0	1	50.0	50	2026	0	2025	50	32	0.64	1	revisit_purgatory
+IndianIndie	By_Era_And_Region	purgatory	xr WorldMusic radio	0	0	0	0	0	745	0	0	0	0	0	47	0	1	47.0	47	2026	0	2025	46	32	0.6957	1	revisit_purgatory
+2020sMusic	Pop_And_Indie	purgatory		1	0	191	0	191	191	0	0	0	0	0	41	0	1	41.0	41	2026	0	2025	41	30	0.7317	0	revisit_purgatory
+codingmusic	By_Mood_And_Function	purgatory	electronic Focus radio	0	0	0	0	0	226	0	0	0	0	0	27	0	1	27.0	27	2026	0	2025	26	7	0.2692	0	revisit_purgatory
+ArtPop	Pop_And_Indie	purgatory	xr 2020smusic radio	0	0	0	0	0	191	0	0	0	0	0	15	0	1	15.0	15	2026	0	2025	15	11	0.7333	0	revisit_purgatory
+UndergroundMusic		graveyard	hiphop modern radio	0	0	0	0	0	673	0	0	0	0	0	10	0	1	10.0	10	2026	0	2025	9	4	0.4444	0	archived
 HeavyMetal		graveyard	xr metal radio	0	0	0	0	0	836	0	0	0	0	0	5	0	1	5.0	5	2026	0	2025	5	5	1.0	0	archived
-nightdrive	By_Mood_And_Function	purgatory	xr synthwave radio	0	0	0	0	0	185	0	0	0	0	0	4	0	1	4.0	4	2026	0	2025	4	0	0.0	0	revisit_purgatory
-LatinPopHeads	Pop_And_Indie	purgatory	xr WorldMusic radio	0	0	0	0	0	745	0	0	0	0	0	3	0	1	3.0	3	2026	0	2025	3	3	1.0	0	revisit_purgatory
+nightdrive		graveyard	xr synthwave radio	0	0	0	0	0	185	0	0	0	0	0	4	0	1	4.0	4	2026	0	2025	4	0	0.0	0	archived
+LatinPopHeads		graveyard	xr WorldMusic radio	0	0	0	0	0	745	0	0	0	0	0	3	0	1	3.0	3	2026	0	2025	3	3	1.0	0	archived
 foreignrap		unlisted		1	0	25	0	25	25	0	0	0	0	0	0	0	0	0.0	0	2026	0	2025	0	0	0.0	0	review_low_yield

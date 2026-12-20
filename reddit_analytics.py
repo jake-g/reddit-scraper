@@ -38,7 +38,9 @@ HISTORY_COLUMNS: list[str] = [
     'source',
 ]
 
-READDED_WATCHLIST: tuple[str, ...] = ('reggae', 'witch_house', 'TropicalHouse')
+READDED_WATCHLIST: tuple[str, ...] = (
+    'reggae', 'witch_house', 'RunningMusic'
+)
 RECOVERED_2025: tuple[str, ...] = (
     'complextro',
     'electroswing',
@@ -1287,10 +1289,10 @@ def write_markdown_report(
       '- **Archive completeness check**: Scanned PC drives `D:\\D_Archive`, '
       '`D:\\B_Archive`, and `W:\\` on 2026-12-19; confirmed local `db/` plus '
       '`legacy/2019-2025` contain the complete historical archive.',
-      '- **Archived subs in 2025 charts**: Two graveyard entries appear under '
-      '`Archived (Graveyard)` in 2025 plots: `RunningMusic` (98 posts, 84.7% '
-      'pass; merged to `electronic Focus`) and `HeavyMetal` (5 posts, 100% '
-      'pass; merged to `xr metal radio`).',
+      '- **Archived subs in 2025 charts**: One graveyard entry appears under '
+      '`Archived (Graveyard)` in 2025 plots: `HeavyMetal` (5 posts, 100% '
+      'pass; merged to `xr metal radio`). `RunningMusic` (98 posts, 84.7% '
+      'pass in 2025; 25 live YT/SC links in 2026) was revived on 2026-12-19.',
       '',
   ])
 

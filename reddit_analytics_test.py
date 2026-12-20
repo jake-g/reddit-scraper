@@ -69,7 +69,7 @@ class TestRedditAnalytics(unittest.TestCase):
           pd.DataFrame([
               {'title': 'xr indie radio', 'trackCount': 120},
               {'title': 'xr reggae albums', 'trackCount': 353},
-              {'title': 'xr Sludge radio', 'trackCount': 6},
+              {'title': 'xr desertblues', 'trackCount': 19},
               {'title': 'xr metal radio', 'trackCount': 888},
           ]),
       )
@@ -114,8 +114,8 @@ class TestRedditAnalytics(unittest.TestCase):
       self.assertEqual(dm_row['target_yt_tracks'], 888)
       self.assertEqual(dm_row['years_active'], 1)
 
-      sludge_row = metrics[metrics['sub'] == 'Sludge'].iloc[0]
-      self.assertEqual(sludge_row['recommendation'], 'revisit_purgatory')
+      db_row = metrics[metrics['sub'] == 'DesertBlues'].iloc[0]
+      self.assertEqual(db_row['recommendation'], 'revisit_purgatory')
 
       plots = reddit_analytics.generate_plots(
           df_reloaded, yt_xr, reports_dir / 'plots', metrics

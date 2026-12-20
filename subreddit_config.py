@@ -101,11 +101,6 @@ GRAVEYARD: list[dict[str, str]] = [
         'reason': 'Silently removed; merged to xr metal radio',
     },
     {
-        'sub': 'RunningMusic',
-        'date': '2025-12-14',
-        'reason': 'Silently removed; merged to electronic Focus',
-    },
-    {
         'sub': '70s',
         'date': '2026-12-19',
         'reason': 'Redundant with 70sMusic; merged via MERGE_MAP',
@@ -155,24 +150,88 @@ GRAVEYARD: list[dict[str, str]] = [
         'date': '2026-12-19',
         'reason': 'Zero posts in both 2024 and 2025 scrapes',
     },
+    {
+        'sub': 'bossanova',
+        'date': '2026-12-19',
+        'reason': '404 NotFound on Reddit; still has xr bossanova radio',
+    },
+    {
+        'sub': 'soundsvintage',
+        'date': '2026-12-19',
+        'reason': '403 Forbidden/private; still has xr SoundsVintage + radio',
+    },
+    {
+        'sub': 'RootsMusic',
+        'date': '2026-12-19',
+        'reason': '95% vinyl DJ set spam in 2026; 19.2% pass rate in 2025',
+    },
+    {
+        'sub': 'Trap',
+        'date': '2026-12-19',
+        'reason': '35% live EDM sets, 5.6% pass in 2025; trapmuzik covers trap',
+    },
+    {
+        'sub': 'Samplehunters',
+        'date': '2026-12-19',
+        'reason': 'Producer loop kits/clips; 36.4% pass rate in 2025',
+    },
+    {
+        'sub': 'TropicalHouse',
+        'date': '2026-12-19',
+        'reason': 'Zero posts in both 2025 and 2026 after re-adding',
+    },
+    {
+        'sub': 'synthrock',
+        'date': '2026-12-19',
+        'reason': 'Zero posts in both 2025 and 2026 scrapes',
+    },
+    {
+        'sub': 'LatinPopHeads',
+        'date': '2026-12-19',
+        'reason': 'Zero posts in 2026 after 3 in 2025; purgatory archive',
+    },
+    {
+        'sub': 'nightdrive',
+        'date': '2026-12-19',
+        'reason': 'Zero posts in 2026 after 0 passing in 2025; purgatory archive',
+    },
+    {
+        'sub': 'Elephant6',
+        'date': '2026-12-19',
+        'reason': 'Zero posts in 2026 after 5 in 2025; purgatory archive',
+    },
+    {
+        'sub': 'UndergroundMusic',
+        'date': '2026-12-19',
+        'reason': 'Zero posts in 2026 after 4 passing in 2025; purgatory archive',
+    },
 ]
 
 # ==========================================
-# PURGATORY (KEEP FOR 2026, REVISIT AFTER)
+# PURGATORY (KEEP FOR 2027 WATCH)
 # ==========================================
-# Subreddits yielding <= 5 posts in 2025 or near-zero passing tracks.
+# Subreddits yielding <= 2 posts in 2026; revisit after the 2027 scrape.
 PURGATORY_SUBS: dict[str, str] = {
-    'LatinPopHeads': '3 posts in 2025; revisit after 2026 run',
-    'Sludge': '3 posts in 2025; revisit after 2026 run',
-    'Elephant6': '5 posts in 2025; revisit after 2026 run',
-    'GermanRap': '5 posts in 2025; revisit after 2026 run',
-    'Grindcore': '5 posts in 2025; revisit after 2026 run',
-    'Ska': '5 posts in 2025; revisit after 2026 run',
-    'nightdrive': '4 deduped posts in 2025 (0 passing); revisit after 2026 run',
-    'stonerrock': '4 deduped posts in 2025 (67 in 2024); revisit after 2026 run',
-    'vaporwave': '5 posts in 2025; revisit after 2026 run',
-    'UKGarage': '6 posts in 2025 (1 passing); revisit after 2026 run',
-    'UndergroundMusic': '10 posts in 2025 (4 passing); revisit after 2026 run',
+    'futurebass': '0 posts in 2025 and 2026 (923 YT tracks); watch in 2027',
+    '90shiphop': '1 post in 2026 (0 in 2025); watch in 2027',
+    'complextro': '1 post in 2026 (141 in 2025); watch in 2027',
+    'bassheavy': '1 post in 2026; watch in 2027',
+    'AfroPop': '2 posts in 2026; watch in 2027',
+    'HyperPop': '2 posts in 2026; watch in 2027',
+    'Soca': '2 posts in 2026; watch in 2027',
+    'trapmuzik': '2 posts in 2026; watch in 2027',
+    'BinauralMusic': '0 posts in 2026; watch in 2027',
+    'DesertBlues': '0 posts in 2026; watch in 2027',
+    'codingmusic': '0 posts in 2026; watch in 2027',
+    'rainymood': '0 posts in 2026; watch in 2027',
+    'nudisco': '0 posts in 2026; watch in 2027',
+    'NuJazz': '0 posts in 2026; watch in 2027',
+    '2020sMusic': '0 posts in 2026; watch in 2027',
+    'ArtPop': '0 posts in 2026; watch in 2027',
+    'Brostep': '0 posts in 2026; watch in 2027',
+    'IndianIndie': '0 posts in 2026; watch in 2027',
+    'MelancholyMusic': '0 posts in 2026; watch in 2027',
+    'VikingMetal': '0 posts in 2026; watch in 2027',
 }
 
 # ==========================================
@@ -228,7 +287,6 @@ CLUSTERS: dict[str, list[str]] = {
         'SurfPunk',
         'SurfRock',
         'symphonicmetal',
-        'synthrock',
         'ThrashMetal',
         'VikingMetal',
     ],
@@ -277,10 +335,8 @@ CLUSTERS: dict[str, list[str]] = {
         'synthwave',
         'tech_house',
         'Techno',
-        'Trap',
         'trapmuzik',
         'TripHop',
-        'TropicalHouse',
         'UKGarage',
         'vaporwave',
         'witch_house',
@@ -314,7 +370,6 @@ CLUSTERS: dict[str, list[str]] = {
         'indierock',
         'jpop',
         'kpop',
-        'LatinPopHeads',
         'NewMusic',
         'nudisco',
         'popheads',
@@ -347,7 +402,6 @@ CLUSTERS: dict[str, list[str]] = {
         'NuJazz',
         'OldiesMusic',
         'OutlawCountry',
-        'RootsMusic',
     ],
     'By_Era_And_Region': [
         '2000smusic',
@@ -358,7 +412,6 @@ CLUSTERS: dict[str, list[str]] = {
         '90sMusic',
         'AfricanMusic',
         'AfroPop',
-        'bossanova',
         'brazilianmusic',
         'DesertBlues',
         'Flamenco',
@@ -367,7 +420,6 @@ CLUSTERS: dict[str, list[str]] = {
         'japanesemusic',
         'kindie',
         'koreanrock',
-        'SoundsVintage',
         'vintageobscura',
         'WorldMusic',
     ],
@@ -377,7 +429,6 @@ CLUSTERS: dict[str, list[str]] = {
         'chillmusic',
         'codingmusic',
         'Cyberpunk_Music',
-        'Elephant6',
         'Frisson',
         'gamemusic',
         'GuiltyPleasureMusic',
@@ -385,14 +436,12 @@ CLUSTERS: dict[str, list[str]] = {
         'lostwave',
         'MelancholyMusic',
         'MusicForConcentration',
-        'nightdrive',
         'rainymood',
-        'Samplehunters',
+        'RunningMusic',
         'SpaceMusic',
         'TheOverload',
         'treemusic',
         'UnheardOf',
-        'UndergroundMusic',
     ],
 }
 
@@ -509,6 +558,8 @@ MERGE_MAP: dict[str, str] = {
     'xr motown radio': 'soul motown radio',
     'xr blues': 'blues',
     'xr blues radio': 'blues radio',
+    'xr desertblues': 'blues',
+    'xr desertblues radio': 'blues radio',
     'xr gypsyjazz': 'jazz gypsy',
     'xr gypsyjazz radio': 'jazz gypsy radio',
     'xr jazzfusion radio': 'xr jazz radio',
@@ -523,6 +574,7 @@ MERGE_MAP: dict[str, str] = {
     'xr rainymood radio': 'ambient modern radio',
     'xr lostwave radio': 'xr VintageObscura radio',
     'xr vaporwave radio': 'xr chillwave radio',
+    'xr binauralmusic radio': 'xr musicforconcentration radio',
     # 7. WORLD / FOREIGN
     'xr afropop radio': 'xr AfricanMusic radio',
     'xr cpop radio': 'xr kpop radio',
@@ -532,9 +584,11 @@ MERGE_MAP: dict[str, str] = {
     'xr japanesemusic radio': 'xr WorldMusic radio',
     'xr italianmusic radio': 'xr WorldMusic radio',
     'xr indianindie radio': 'xr WorldMusic radio',
+    'xr icm radio': 'xr WorldMusic radio',
     'xr frenchrap radio': 'xr foreignrap radio',
     'xr germanrap radio': 'xr foreignrap radio',
     'xr ska radio': 'Reggae radio',
+    'xr soca radio': 'Reggae radio',
     'xr dancehall radio': 'Reggae radio',
     'xr reggae radio': 'Reggae radio',
     # 8. DECADES / MISC
