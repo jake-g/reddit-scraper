@@ -67,6 +67,57 @@ NON_SONG_PATTERN = re.compile(
     re.IGNORECASE,
 )
 
+JUNK_YTM_PATTERN = re.compile(
+    r'\bkaraoke\b|\btribute\b|in the style of|made popular by|'
+    r'\bringtone\b|\bbacking track\b|\b8-bit\b|\bnightcore\b|'
+    r'\bslowed\b|\bsped up\b|\bpiano cover\b|\bguitar cover\b|'
+    r'\bbass cover\b|\bdrum cover\b|\bvocal cover\b',
+    re.IGNORECASE,
+)
+
+_ARTIST_STOP_WORDS: frozenset[str] = frozenset(
+    {'the', 'and', 'band', 'feat', 'music', 'official'}
+)
+
+
+def _ascii_fold(text: str) -> str:
+  """Returns lowercase ASCII-folded text for accent-insensitive comparison."""
+  return (
+      unicodedata.normalize('NFKD', str(text or '').lower())
+      .encode('ascii', 'ignore')
+      .decode()
+  )
+
+
+def _has_artist_mismatch(reddit_title: str, ytmusic_artist: str) -> bool:
+  """Returns True if YTMusic artist tokens are absent from 'Artist - Song'."""
+  if pd.isna(ytmusic_artist) or pd.isna(reddit_title):
+    return False
+  raw_title = str(reddit_title)
+  if ' - ' not in raw_title:
+    return False
+  left_raw = raw_title.split(' - ', 1)[0]
+  if any(ord(ch) > 127 and ch.isalpha() for ch in left_raw):
+    return False
+  rt = _ascii_fold(raw_title)
+  ya_str = str(ytmusic_artist).strip()
+  if not ya_str or ya_str.lower() == 'nan':
+    return False
+  ya_spaced = re.sub(r'[^a-z0-9]+', ' ', _ascii_fold(ya_str)).strip()
+  if len(ya_spaced) < 3:
+    return False
+  rt_spaced = re.sub(r'[^a-z0-9]+', ' ', rt)
+  ya_compact = ya_spaced.replace(' ', '')
+  rt_compact = rt_spaced.replace(' ', '')
+  if len(ya_compact) >= 3 and ya_compact in rt_compact:
+    return False
+  tokens = [
+      w for w in ya_spaced.split() if len(w) >= 3 and w not in _ARTIST_STOP_WORDS
+  ]
+  if not tokens:
+    return False
+  return not any(tok in rt_spaced for tok in tokens)
+
 
 def scrub_title(title: str) -> str:
   """Cleans noisy YouTube suffixes/tags from a Reddit post title."""
@@ -493,17 +544,30 @@ def run_grade(year: int, ytmusic_logs_dir: Path) -> Path:
   labels: list[str] = []
   for row in df.itertuples():
     title = str(getattr(row, 'reddit_title', '') or '')
+    raw_artist = getattr(row, 'ytmusic_artist', '')
+    ytm_artist = '' if pd.isna(raw_artist) else str(raw_artist)
+    raw_key = getattr(row, 'ytmusic_key', '')
+    ytm_key = '' if pd.isna(raw_key) else str(raw_key)
     t_set = float(getattr(row, 'match_score_token_set_ratio', 0) or 0)
     t_sort = float(getattr(row, 'match_score_token_sort_ratio', 0) or 0)
     t_sim = float(getattr(row, 'match_score_title_sim', 0) or 0)
     yt_vid = str(getattr(row, 'youtube_videoId', '') or '').strip()
     ytm_vid = str(getattr(row, 'ytmusic_videoId', '') or '').strip()
     quality = float(getattr(row, 'match_quality', 0) or 0)
+    exact_vid = bool(yt_vid and ytm_vid and yt_vid == ytm_vid)
 
     if NON_SONG_PATTERN.search(title):
       labels.append('fail')
-    elif yt_vid and ytm_vid and yt_vid == ytm_vid:
+    elif JUNK_YTM_PATTERN.search(ytm_key) or JUNK_YTM_PATTERN.search(
+        ytm_artist
+    ):
+      labels.append('fail')
+    elif not exact_vid and JUNK_YTM_PATTERN.search(title):
+      labels.append('fail')
+    elif exact_vid:
       labels.append('pass')
+    elif _has_artist_mismatch(title, ytm_artist):
+      labels.append('fail')
     elif quality == 0.0 or t_set < 75:
       labels.append('fail')
     elif t_set >= 92 and t_sort >= 65:
@@ -541,7 +605,7 @@ def run_grade(year: int, ytmusic_logs_dir: Path) -> Path:
     add_df = df.reindex(columns=master_df.columns, fill_value='')
     combined = pd.concat([master_df, add_df], ignore_index=True)
     combined = combined.drop_duplicates(
-        subset=['reddit_post_id'], keep='first'
+        subset=['reddit_post_id'], keep='last'
     )
     combined.to_csv(master_path, sep='\t', index=True)
     LOGGER.info(
