@@ -19,9 +19,10 @@ else
     endif
 endif
 
-PY_FILES = subreddit_config.py subreddit_config_test.py refresh_year_subreddits.py reddit_scraper_tests.py reddit_analytics.py reddit_analytics_test.py
+PY_FILES = subreddit_config.py subreddit_config_test.py refresh_year_subreddits.py reddit_scraper_tests.py reddit_analytics.py reddit_analytics_test.py merge_reddit_logs.py merge_reddit_logs_test.py sync_to_ytmusic.py sync_to_ytmusic_test.py
+YEAR ?= 2026
 
-.PHONY: help run dry-run report test test-auth format clean
+.PHONY: help run dry-run merge yt-match yt-grade yt-upload report test test-auth format clean
 
 help:
 	@echo "========================================================="
@@ -30,6 +31,10 @@ help:
 	@echo "Scraping:"
 	@echo "  make run        - Run yearly Reddit scrape via refresh_year_subreddits.py"
 	@echo "  make dry-run    - Preview active subreddit list and command without scraping"
+	@echo "  make merge      - Merge raw YEAR logs into db/new_YEAR"
+	@echo "  make yt-match   - Match db/new_YEAR entries against YouTube Music"
+	@echo "  make yt-grade   - Grade scored YEAR matches and update manual labels DB"
+	@echo "  make yt-upload  - Upload passing YEAR tracks and albums to YouTube Music"
 	@echo "  make report     - Consolidate scrape_history.tsv and regenerate reports/plots"
 	@echo ""
 	@echo "Maintenance:"
@@ -46,6 +51,18 @@ run:
 dry-run:
 	@$(PYTHON) refresh_year_subreddits.py --dry-run
 
+merge:
+	@$(PYTHON) merge_reddit_logs.py --year $(YEAR)
+
+yt-match:
+	@$(PYTHON) sync_to_ytmusic.py --phase match --year $(YEAR)
+
+yt-grade:
+	@$(PYTHON) sync_to_ytmusic.py --phase grade --year $(YEAR)
+
+yt-upload:
+	@$(PYTHON) sync_to_ytmusic.py --phase upload --year $(YEAR)
+
 report:
 	@$(PYTHON) reddit_analytics.py
 
@@ -54,6 +71,8 @@ test:
 	@$(PYTHON) reddit_scraper_tests.py
 	@$(PYTHON) subreddit_config_test.py
 	@$(PYTHON) reddit_analytics_test.py
+	@$(PYTHON) merge_reddit_logs_test.py
+	@$(PYTHON) sync_to_ytmusic_test.py
 
 test-auth:
 	@$(PYTHON) -c "import praw, secret; r = praw.Reddit(client_id=secret.CLIENT, client_secret=secret.SECRET, user_agent=secret.APPNAME); posts = list(r.subreddit('indieheads').top(time_filter='year', limit=1)); print('REDDIT AUTH OK! Sample:', posts[0].title[:60] if posts else 'no posts')"

@@ -122,21 +122,20 @@ class TestSubredditConfig(unittest.TestCase):
 
   def test_2026_consolidation_merge_rules(self) -> None:
     self.assertEqual(
-        subreddit_config.resolve_playlist_target('xr icm radio'),
-        'xr WorldMusic radio',
+        subreddit_config.resolve_playlist_target('xr electroswing radio'),
+        'electronic big beats radio',
     )
-    self.assertEqual(
-        subreddit_config.resolve_playlist_target('xr BinauralMusic radio'),
-        'xr musicforconcentration radio',
-    )
-    self.assertEqual(
-        subreddit_config.resolve_playlist_target('xr soca radio'),
-        'Reggae radio',
-    )
-    self.assertEqual(
-        subreddit_config.resolve_playlist_target('xr desertblues'),
-        'blues',
-    )
+    # Unique small genres intentionally stay standalone (not merged).
+    for standalone in (
+        'xr icm radio',
+        'xr BinauralMusic radio',
+        'xr soca radio',
+        'xr desertblues',
+    ):
+      self.assertEqual(
+          subreddit_config.resolve_playlist_target(standalone),
+          standalone,
+      )
 
   def test_recovered_unlisted_2025_subs_are_active(self) -> None:
     active_keys = {
