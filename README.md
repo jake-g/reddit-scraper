@@ -87,52 +87,11 @@ make run         # Run the yearly scrape (uses cache by default)
 
 ## Highlight Changelog
 
-- **Dec 2026**
-  - **Auth, repo hygiene, archive check:** Restored `secret.py` from bytecode
-    on Mac and PC; verified PC archives (`D:\D_Archive`, `D:\B_Archive`, `W:\`)
-    contain no deeper Reddit history beyond local `db/` and
-    `legacy/2019-2025/`; reorganized old logs, notebooks, and `notes.md` into
-    `legacy/<YYYY>/`; fixed `redacted/` Forgejo remote URL
-    (`redacted-tracker.git`).
-  - **Config, purgatory, graveyard (`subreddit_config.py`):** 191 active, 55
-    banned, 25 graveyard, 20 purgatory (2027 watch), 19 `ALBUMS_ALLOWLIST`.
-    Promoted 7 bounced-back purgatory subs (`Grindcore`, `GermanRap`, `Ska`,
-    `stonerrock`, `UKGarage`, `vaporwave`, `Sludge`); archived 4 zero-post
-    purgatory subs (`LatinPopHeads`, `Elephant6`, `nightdrive`,
-    `UndergroundMusic`) plus 7 broken, spam, or dead subs (`bossanova` 404,
-    `soundsvintage` 403, `RootsMusic` vinyl DJ sets, `Trap` live EDM sets,
-    `Samplehunters` loop kits, `TropicalHouse`, `synthrock`); recovered 5
-    unlisted 2025 subs (`complextro`, `electroswing`, `garagepunk`, `neosoul`,
-    `motown`); probed 29 archived or banned subs live via PRAW and revived
-    `RunningMusic` (98 posts / 84.7% pass in 2025, 11 media posts in 2026);
-    kept `reggae` (9) and `witch_house` (44).
-  - **2026 scrape, merge, YTMusic sync:** Ran 2026 scrape on PC (172 saved,
-    12,087 media posts, +24.5% vs. 2025) plus 25 `top-all` backfills; ported
-    `merge_reddit_logs.py` (merged 174 subs / 12,994 new rows into
-    `db/new_2026/`) and resumable `sync_to_ytmusic.py` (12,634 matched;
-    hardened grading 2,385 pass / 107 albums rejecting karaoke, tributes,
-    covers, and wrong artists while preserving accented, hyphenated, and CJK
-    artists; +3,159 tracks uploaded across playlists including 3 new album
-    playlists: `xr bluesrock albums`, `xr deathmetal albums`,
-    `xr psybient albums`).
-  - **YTMusic cleanup, merge rules:** Mapped `xr electroswing radio` to
-    `electronic big beats radio`; kept `icm`, `BinauralMusic`, `soca`,
-    `desertblues`, and `gamemusic` standalone; deleted `xr darkjazz radio` (0
-    missing in `xr jazznoir radio`), merged and deleted `xr futuregarage` into
-    `future garage`, deleted `xr Samplehunters radio`; merged and deleted 3
-    underscore-naming duplicates (`xr Punk_Rock radio`, `xr witch_house radio`,
-    `xr Cyberpunk_Music radio`) and added their aliases (plus
-    `xr tech_house radio`) to `MERGE_MAP`.
-  - **Analytics, tooling:** Built git-friendly
-    `reports/data/scrape_history.tsv`, `subreddit_yearly_metrics.tsv`,
-    `historical_scrape_report.md`, and 7 PNG plots (`reddit_analytics.py`),
-    added `refresh_year_subreddits.py`, `Makefile`, `TODO.md` SOP, and 5
-    offline unit test suites; aligned docs with `AGENTS.md`.
-  - **2026 closeout archive:** Archived raw 2026 scrape logs, retired
-    `notebooks/` (`merge_reddit_logs.ipynb`,
-    `merge_gemini_match_results.ipynb`), and deprecated `config.py` into
-    `legacy/2026/` (keeping `logs/ytmusic/` active); removed empty `notebooks/`
-    folder.
+- **Dec 2026**: Centralized `subreddit_config.py`, ran 2026 scrape and
+  YTMusic sync via ported Python scripts (`merge_reddit_logs.py`,
+  `sync_to_ytmusic.py`), added historical analytics and unit tests, and archived
+  legacy logs and notebooks (see git log and `legacy/2026/notes.md` for
+  details).
 - **May 2026**: Modularized Reddit Scraper directory; moved notebooks to
   `notebooks/` and updated tracking.
 - **Dec 2025**: Performed 2025 scrape with deep research additions and
