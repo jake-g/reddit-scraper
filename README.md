@@ -36,19 +36,15 @@ history into a git-friendly ledger, and generates analytics reports.
   schema preservation.
 - `sync_to_ytmusic_test.py`: Unit tests for title scrubbing, fuzzy scoring, and
   grading rules.
-- `TODO.md`: Yearly refresh SOP, Dec 30 re-run schedule, remaining notebook
-  notes, and open 2026 tasks.
+- `TODO.md`: Yearly refresh SOP, optional Dec 30 re-run, and 2027 open items.
 - `Makefile`: Automation targets (`help`, `run`, `dry-run`, `merge`,
   `yt-match`, `yt-grade`, `yt-upload`, `report`, `test`, `test-auth`, `format`,
   `clean`).
 - `reports/`: Git-friendly consolidated ledger (`data/scrape_history.tsv`),
   wide summary (`data/subreddit_yearly_metrics.tsv`),
   `historical_scrape_report.md`, and 7 charts in `plots/*.png`.
-- `notebooks/`: Legacy notebooks (`merge_reddit_logs.ipynb` now ported to
-  `merge_reddit_logs.py`; `merge_gemini_match_results.ipynb` retained for
-  optional Gemini CSV override merges).
-- `legacy/<YYYY>/`: Year-organized archive of older scripts, notebooks, raw
-  logs, and historical `notes.md`.
+- `legacy/<YYYY>/`: Year-organized archive of older scripts, retired
+  notebooks, deprecated `config.py`, raw logs, and historical `notes.md`.
 
 ## Setup
 
@@ -72,15 +68,6 @@ make yt-upload   # Upload passing YEAR tracks and albums to YouTube Music
 make report      # Rebuild scrape_history.tsv, metrics TSV, report, and 7 plots
 make run         # Run the yearly scrape (uses cache by default)
 ```
-
-## Remaining Notebooks
-
-- `notebooks/merge_reddit_logs.ipynb`: Ported to `merge_reddit_logs.py` (can be
-  archived to `legacy/2026/` after verifying the 2026 run).
-- `notebooks/merge_gemini_match_results.ipynb`: Merges optional Gemini match
-  override CSVs back into scored YTMusic match TSVs for manual review.
-
-See [TODO.md](TODO.md) for porting notes and the full yearly SOP.
 
 ## Timeline Summary
 
@@ -141,6 +128,11 @@ See [TODO.md](TODO.md) for porting notes and the full yearly SOP.
     `historical_scrape_report.md`, and 7 PNG plots (`reddit_analytics.py`),
     added `refresh_year_subreddits.py`, `Makefile`, `TODO.md` SOP, and 5
     offline unit test suites; aligned docs with `AGENTS.md`.
+  - **2026 closeout archive:** Archived raw 2026 scrape logs, retired
+    `notebooks/` (`merge_reddit_logs.ipynb`,
+    `merge_gemini_match_results.ipynb`), and deprecated `config.py` into
+    `legacy/2026/` (keeping `logs/ytmusic/` active); removed empty `notebooks/`
+    folder.
 - **May 2026**: Modularized Reddit Scraper directory; moved notebooks to
   `notebooks/` and updated tracking.
 - **Dec 2025**: Performed 2025 scrape with deep research additions and
