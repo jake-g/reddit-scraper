@@ -31,7 +31,7 @@ Consolidated from `reports/data/scrape_history.tsv` and current YouTube Music pl
 | 2023 | 86 | 13,688 | — | — | — | — |
 | 2024 | 93 | 17,760 | — | — | — | — |
 | 2025 | 187 | 9,706 | 9,411 | 6,481 | 68.9% | 91 |
-| 2026 | 180 | 12,098 | 12,634 | 2,385 | 18.9% | 107 |
+| 2026 | 179 | 12,161 | 13,061 | 2,196 | 16.8% | 106 |
 
 ## Cluster Breakdown
 
@@ -43,26 +43,26 @@ Consolidated from `reports/data/scrape_history.tsv` and current YouTube Music pl
 
 | Subreddit | Status | Scraped | Pass Rate | Merge Target | Effective YT Tracks |
 | --- | --- | --- | --- | --- | --- |
-| vintageobscura | active | 424 | 8.6% | — | 1053 |
-| OldElectronicMusic | active | 294 | 18.7% | — | 766 |
-| 2010smusic | active | 291 | 30.9% | — | 1423 |
-| 90sAlternative | active | 287 | 8.9% | rock 1990s alternative | 252 |
-| NewWave | active | 258 | 8.1% | Rock 1980s New Wave radio | 1110 |
-| ModernJazz | active | 232 | 17.2% | xr jazz radio | 520 |
-| SurfRock | active | 226 | 10.2% | rock surf radio | 51 |
-| PostPunk | active | 219 | 16.5% | Post-Punk 1970s-1980s radio | 33 |
-| downtempo | active | 210 | 24.1% | — | 191 |
-| GuiltyPleasureMusic | active | 198 | 9.0% | — | 146 |
-| DeathMetal | active | 193 | 41.4% | xr metal radio | 1565 |
-| WorldMusic | active | 187 | 27.5% | — | 846 |
-| baroque | active | 185 | 0.5% | — | 178 |
-| ItalianMusic | active | 178 | 16.4% | xr WorldMusic radio | 827 |
-| AfroBeat | active | 171 | 26.4% | — | 158 |
-| Punk_Rock | active | 170 | 23.4% | xr PunkRock radio | 599 |
-| psybient | active | 164 | 27.8% | — | 312 |
-| deephouse | active | 160 | 12.7% | — | 824 |
-| indierock | active | 158 | 22.0% | — | 305 |
-| Metal | active | 157 | 42.9% | — | 1565 |
+| vintageobscura | active | 425 | 6.2% | — | 1053 |
+| OldElectronicMusic | active | 297 | 17.1% | — | 767 |
+| 2010smusic | active | 293 | 31.3% | — | 1446 |
+| 90sAlternative | active | 293 | 9.6% | rock 1990s alternative | 252 |
+| NewWave | active | 267 | 6.5% | Rock 1980s New Wave radio | 1112 |
+| ModernJazz | active | 232 | 15.5% | xr jazz radio | 520 |
+| GuiltyPleasureMusic | active | 231 | 9.0% | — | 155 |
+| SurfRock | active | 228 | 7.9% | rock surf radio | 51 |
+| PostPunk | active | 222 | 12.7% | Post-Punk 1970s-1980s radio | 31 |
+| downtempo | active | 206 | 20.8% | — | 191 |
+| DeathMetal | active | 196 | 37.5% | xr metal radio | 1572 |
+| baroque | active | 188 | 0.5% | — | 178 |
+| WorldMusic | active | 184 | 25.3% | — | 848 |
+| Punk_Rock | active | 169 | 22.1% | xr PunkRock radio | 599 |
+| ItalianMusic | active | 166 | 15.1% | xr WorldMusic radio | 829 |
+| AfroBeat | active | 164 | 23.5% | — | 161 |
+| deephouse | active | 162 | 10.7% | — | 825 |
+| psybient | active | 162 | 26.3% | — | 312 |
+| Metal | active | 156 | 38.3% | — | 1572 |
+| indierock | active | 154 | 19.5% | — | 305 |
 
 ## Match Quality (2026)
 
@@ -79,18 +79,18 @@ Consolidated from `reports/data/scrape_history.tsv` and current YouTube Music pl
 | Subreddit | Albums Passed | Allowlisted | Action |
 | --- | --- | --- | --- |
 | psybient | 23 | no | create/keep |
-| DeathMetal | 14 | no | create/keep |
+| DeathMetal | 15 | no | create/keep |
 | bluesrock | 8 | no | create/keep |
 | MathRock | 4 | no | merge (<8) |
 | ambientmusic | 4 | yes | create/keep |
 | downtempo | 4 | no | merge (<8) |
 | Cyberpunk_Music | 3 | no | merge (<8) |
-| UnheardOf | 3 | no | merge (<8) |
 | neopsychedelia | 3 | yes | create/keep |
 | FolkMetal | 2 | no | merge (<8) |
 | ProgMetal | 2 | no | merge (<8) |
 | SurfRock | 2 | no | merge (<8) |
 | TripHop | 2 | no | merge (<8) |
+| UnheardOf | 2 | no | merge (<8) |
 | complextro | 2 | no | merge (<8) |
 | garagepunk | 2 | no | merge (<8) |
 
@@ -98,26 +98,26 @@ Consolidated from `reports/data/scrape_history.tsv` and current YouTube Music pl
 
 | Subreddit | Status | 2026 Posts | All-Time | Merge Target | Effective YT Tracks | Recommendation |
 | --- | --- | --- | --- | --- | --- | --- |
-| ArtPop | purgatory | 0 | 15 | xr 2020smusic radio | 231 | revisit_purgatory |
+| ArtPop | purgatory | 0 | 15 | xr 2020smusic radio | 234 | revisit_purgatory |
 | codingmusic | purgatory | 0 | 27 | electronic Focus radio | 243 | revisit_purgatory |
-| 2020sMusic | purgatory | 0 | 41 | — | 231 | revisit_purgatory |
-| IndianIndie | purgatory | 0 | 47 | xr WorldMusic radio | 827 | revisit_purgatory |
+| 2020sMusic | purgatory | 0 | 41 | — | 234 | revisit_purgatory |
+| IndianIndie | purgatory | 0 | 47 | xr WorldMusic radio | 829 | revisit_purgatory |
 | NuJazz | purgatory | 0 | 50 | xr jazz radio | 520 | revisit_purgatory |
-| VikingMetal | purgatory | 0 | 50 | xr metal radio | 1565 | revisit_purgatory |
+| VikingMetal | purgatory | 0 | 50 | xr metal radio | 1572 | revisit_purgatory |
 | DesertBlues | purgatory | 0 | 54 | — | 19 | revisit_purgatory |
 | Brostep | purgatory | 0 | 171 | xr dubstep radio | 104 | revisit_purgatory |
 | BinauralMusic | purgatory | 0 | 252 | — | 31 | revisit_purgatory |
-| rainymood | purgatory | 0 | 1086 | ambient modern radio | 290 | revisit_purgatory |
+| rainymood | purgatory | 0 | 1086 | ambient modern radio | 289 | revisit_purgatory |
 | hiphopheadsnorthwest | active | 0 | 1144 | xr hiphop radio | 1775 | review_low_yield |
 | MelancholyMusic | purgatory | 0 | 1403 | — | 294 | revisit_purgatory |
+| bassheavy | purgatory | 0 | 2215 | — | 462 | revisit_purgatory |
 | nudisco | purgatory | 0 | 2594 | nudisco radio | 1696 | revisit_purgatory |
 | futurebass | purgatory | 0 | 3002 | future bass | 256 | revisit_purgatory |
 | complextro | purgatory | 1 | 142 | — | 161 | revisit_purgatory |
 | 90shiphop | purgatory | 1 | 920 | Hip Hop 1990s radio | 337 | revisit_purgatory |
-| bassheavy | purgatory | 1 | 2216 | — | 462 | revisit_purgatory |
 | HyperPop | purgatory | 2 | 8 | xr futurebass radio | 923 | revisit_purgatory |
+| IndustrialMetal | active | 2 | 34 | xr metal radio | 1572 | review_low_yield |
 | Soca | purgatory | 2 | 78 | — | 49 | revisit_purgatory |
-| AfroPop | purgatory | 2 | 106 | xr AfricanMusic radio | 288 | revisit_purgatory |
 
 ## Purgatory Watchlist
 
@@ -126,7 +126,7 @@ Consolidated from `reports/data/scrape_history.tsv` and current YouTube Music pl
 | futurebass | 0 | 256 | 0 posts in 2025 and 2026 (923 YT tracks); watch in 2027 |
 | 90shiphop | 1 | 337 | 1 post in 2026 (0 in 2025); watch in 2027 |
 | complextro | 1 | 161 | 1 post in 2026 (141 in 2025); watch in 2027 |
-| bassheavy | 1 | 462 | 1 post in 2026; watch in 2027 |
+| bassheavy | 0 | 462 | 1 post in 2026; watch in 2027 |
 | AfroPop | 2 | 288 | 2 posts in 2026; watch in 2027 |
 | HyperPop | 2 | 923 | 2 posts in 2026; watch in 2027 |
 | Soca | 2 | 49 | 2 posts in 2026; watch in 2027 |
@@ -134,22 +134,22 @@ Consolidated from `reports/data/scrape_history.tsv` and current YouTube Music pl
 | BinauralMusic | 0 | 31 | 0 posts in 2026; watch in 2027 |
 | DesertBlues | 0 | 19 | 0 posts in 2026; watch in 2027 |
 | codingmusic | 0 | 243 | 0 posts in 2026; watch in 2027 |
-| rainymood | 0 | 290 | 0 posts in 2026; watch in 2027 |
+| rainymood | 0 | 289 | 0 posts in 2026; watch in 2027 |
 | nudisco | 0 | 1696 | 0 posts in 2026; watch in 2027 |
 | NuJazz | 0 | 520 | 0 posts in 2026; watch in 2027 |
-| 2020sMusic | 0 | 231 | 0 posts in 2026; watch in 2027 |
-| ArtPop | 0 | 231 | 0 posts in 2026; watch in 2027 |
+| 2020sMusic | 0 | 234 | 0 posts in 2026; watch in 2027 |
+| ArtPop | 0 | 234 | 0 posts in 2026; watch in 2027 |
 | Brostep | 0 | 104 | 0 posts in 2026; watch in 2027 |
-| IndianIndie | 0 | 827 | 0 posts in 2026; watch in 2027 |
+| IndianIndie | 0 | 829 | 0 posts in 2026; watch in 2027 |
 | MelancholyMusic | 0 | 294 | 0 posts in 2026; watch in 2027 |
-| VikingMetal | 0 | 1565 | 0 posts in 2026; watch in 2027 |
+| VikingMetal | 0 | 1572 | 0 posts in 2026; watch in 2027 |
 
 ## Re-Added Subreddits Watch (2026)
 
 | Subreddit | Status | Hist Posts | YT xr* Lists | Effective Tracks |
 | --- | --- | --- | --- | --- |
 | reggae | active | 2134 | 1 | 1606 |
-| witch_house | active | 2105 | 1 | 597 |
+| witch_house | active | 2107 | 1 | 598 |
 | RunningMusic | active | 109 | 0 | 243 |
 
 ## YTMusic `xr *` Playlist Health
@@ -158,9 +158,9 @@ Consolidated from `reports/data/scrape_history.tsv` and current YouTube Music pl
 
 | Type | Playlists | Total Tracks | Median Tracks | < 10 Tracks |
 | --- | --- | --- | --- | --- |
-| albums | 22 | 5630 | 226 | 0 |
-| like | 52 | 11672 | 107 | 0 |
-| radio | 108 | 38847 | 250 | 0 |
+| albums | 22 | 5642 | 226 | 0 |
+| like | 52 | 11693 | 107 | 0 |
+| radio | 108 | 38878 | 250 | 0 |
 
 ## Anomalies, Audit Notes
 

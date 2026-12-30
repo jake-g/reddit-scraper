@@ -90,15 +90,19 @@ def _ascii_fold(text: str) -> str:
 
 
 def _has_artist_mismatch(reddit_title: str, ytmusic_artist: str) -> bool:
-  """Returns True if YTMusic artist tokens are absent from 'Artist - Song'."""
+  """Returns True if YTMusic artist tokens are absent from Reddit title.
+
+  Applies both to `'Artist - Song'` titles and title-only posts (which cannot
+  verify the artist via text search alone unless `exact_vid` matched).
+  Preserves non-Latin script artist names when ASCII folding drops all text.
+  """
   if pd.isna(ytmusic_artist) or pd.isna(reddit_title):
     return False
   raw_title = str(reddit_title)
-  if ' - ' not in raw_title:
-    return False
-  left_raw = raw_title.split(' - ', 1)[0]
-  if any(ord(ch) > 127 and ch.isalpha() for ch in left_raw):
-    return False
+  if ' - ' in raw_title:
+    left_raw = raw_title.split(' - ', 1)[0]
+    if any(ord(ch) > 127 and ch.isalpha() for ch in left_raw):
+      return False
   rt = _ascii_fold(raw_title)
   ya_str = str(ytmusic_artist).strip()
   if not ya_str or ya_str.lower() == 'nan':

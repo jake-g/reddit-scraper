@@ -157,6 +157,30 @@ class TestSyncToYtmusic(unittest.TestCase):
               'youtube_videoId': 'i1',
               'ytmusic_videoId': 'i2',
           },
+          {
+              'reddit_title': 'Wishmaster',
+              'reddit_post_id': 'sub//11',
+              'ytmusic_key': 'big dead - wishmaster',
+              'ytmusic_artist': 'Big Dead',
+              'match_score_token_set_ratio': 100,
+              'match_score_token_sort_ratio': 68,
+              'match_score_title_sim': 33,
+              'match_quality': 1.0,
+              'youtube_videoId': 'w1',
+              'ytmusic_videoId': 'w2',
+          },
+          {
+              'reddit_title': 'FACS "When You Say" (Official Video)',
+              'reddit_post_id': 'sub//12',
+              'ytmusic_key': 'facs - when you say',
+              'ytmusic_artist': 'FACS',
+              'match_score_token_set_ratio': 100,
+              'match_score_token_sort_ratio': 100,
+              'match_score_title_sim': 100,
+              'match_quality': 1.0,
+              'youtube_videoId': 'f1',
+              'ytmusic_videoId': 'f2',
+          },
       ])
       scored_path = logs_dir / 'reddit_2026-new_ytmusic_scored_new_matches.tsv'
       scored.to_csv(scored_path, sep='\t', index=True)
@@ -175,6 +199,8 @@ class TestSyncToYtmusic(unittest.TestCase):
               'fail',
               'pass',
               'pass',
+              'pass',
+              'fail',
               'pass',
           ],
       )

@@ -53,8 +53,6 @@ Historical narrative notes from 2019–2026 live in `legacy/2026/notes.md`.
 
 ## Open Items
 
-- [ ] Optional Dec 30, 2026 year-end catch-up re-run on PC (`--use_cache` /
-      `--no-cache`).
 - [ ] Revisit 2027 `PURGATORY_SUBS` (20) after next year's scrape.
 - [ ] Upgrade `sync_to_ytmusic.py --phase match` in 2027 to query
       `ytm.get_song(youtube_id)` before falling back to text search.
