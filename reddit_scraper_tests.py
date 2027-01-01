@@ -1,11 +1,16 @@
 """Unit tests for reddit_scraper_lib.py."""
 
+from pathlib import Path
+import tempfile
 import unittest
 from unittest.mock import MagicMock
 from unittest.mock import mock_open
 from unittest.mock import patch
 
+import pandas as pd
+
 import reddit_scraper_lib
+import scrape_subs
 
 
 class TestRedditScraperUtils(unittest.TestCase):
@@ -99,6 +104,66 @@ class TestRedditScraperUtils(unittest.TestCase):
     self.assertEqual(df, mock_df)
     mock_read_csv.assert_called_once_with(
         "/dummy/cache/sub_search_0_2000.tsv", sep='\t', index_col=0)
+
+
+class TestMergeAndConfig(unittest.TestCase):
+  """Tests log deduplication and default subreddit config fallback."""
+
+  def _write_raw(self, path: Path, rows: list[dict[str, object]]) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    pd.DataFrame(rows, columns=scrape_subs.EXPECTED_COLS).to_csv(
+        path, sep='\t', index=True
+    )
+
+  def test_dedupes_against_history_and_across_log_dirs(self) -> None:
+    with tempfile.TemporaryDirectory() as tmp:
+      root = Path(tmp)
+      db_dir = root / 'db'
+      logs_year = root / 'logs'
+      logs_all = root / 'logs' / '2026_all'
+      self._write_raw(
+          db_dir / 'new_2025' / 'indie_all.tsv',
+          [{'reddit': 'indie', 'title': 'Old Song',
+            'url': 'https://youtube.com/watch?v=old'}],
+      )
+      self._write_raw(
+          logs_year / 'indie_top-year_1000_1700000001.tsv',
+          [
+              {'reddit': 'indie', 'title': 'Old Song',
+               'url': 'https://youtube.com/watch?v=old2'},
+              {'reddit': 'indie', 'title': 'New Song 1',
+               'url': 'https://youtube.com/watch?v=new1'},
+          ],
+      )
+      self._write_raw(
+          logs_all / 'indie_top-all_1000_1700000002.tsv',
+          [
+              {'reddit': 'indie', 'title': 'Alt Title New Song 1',
+               'url': 'https://youtube.com/watch?v=new1'},
+              {'reddit': 'indie', 'title': 'Classic Song',
+               'url': 'https://youtube.com/watch?v=cls'},
+          ],
+      )
+      pd.DataFrame({'sub': ['indie']}).to_csv(
+          logs_year / 'scrape_run_stats_2026.tsv', sep='\t', index=False
+      )
+      summary = scrape_subs.merge_logs_for_year(
+          year=2026, log_dirs=[logs_year, logs_all], db_dir=db_dir
+      )
+      self.assertEqual(summary['files_processed'], 2)
+      self.assertEqual(summary['new_rows'], 2)
+      self.assertEqual(summary['duplicates'], 2)
+      self.assertEqual(summary['subs_written'], 1)
+      out_df = pd.read_csv(
+          db_dir / 'new_2026' / 'indie_all.tsv', sep='\t', index_col=0
+      )
+      self.assertEqual(
+          sorted(out_df['title'].tolist()), ['Classic Song', 'New Song 1']
+      )
+
+  def test_load_example_config_fallback(self) -> None:
+    cfg = scrape_subs.load_subreddit_config()
+    self.assertGreater(len(cfg.get_active_subreddits()), 50)
 
 
 if __name__ == "__main__":

@@ -19,8 +19,9 @@ else
     endif
 endif
 
-PY_FILES = subreddit_config.py subreddit_config_test.py refresh_year_subreddits.py reddit_scraper_tests.py reddit_analytics.py reddit_analytics_test.py merge_reddit_logs.py merge_reddit_logs_test.py sync_to_ytmusic.py sync_to_ytmusic_test.py
+PY_FILES = subreddit_config.example.py scrape_subs.py reddit_scraper_lib.py reddit_scraper_tests.py
 YEAR ?= 2026
+REPORTS_DIR ?= reports
 
 .PHONY: help run dry-run merge yt-match yt-grade yt-upload report test test-auth format clean
 
@@ -46,33 +47,29 @@ help:
 
 run:
 	@echo "Starting Reddit Scraper (Yearly Update)..."
-	@$(PYTHON) refresh_year_subreddits.py
+	@$(PYTHON) scrape_subs.py --all-subs --sort=top --time_range=year --num_posts=1000 --use_cache --log_filenames
 
 dry-run:
-	@$(PYTHON) refresh_year_subreddits.py --dry-run
+	@$(PYTHON) scrape_subs.py --all-subs --dry-run
 
 merge:
-	@$(PYTHON) merge_reddit_logs.py --year $(YEAR)
+	@$(PYTHON) scrape_subs.py --merge --year $(YEAR)
 
 yt-match:
-	@$(PYTHON) sync_to_ytmusic.py --phase match --year $(YEAR)
+	@$(PYTHON) ../music-sources-unified/sync_reddit_to_ytmusic.py --phase match --year $(YEAR)
 
 yt-grade:
-	@$(PYTHON) sync_to_ytmusic.py --phase grade --year $(YEAR)
+	@$(PYTHON) ../music-sources-unified/sync_reddit_to_ytmusic.py --phase grade --year $(YEAR)
 
 yt-upload:
-	@$(PYTHON) sync_to_ytmusic.py --phase upload --year $(YEAR)
+	@$(PYTHON) ../music-sources-unified/sync_reddit_to_ytmusic.py --phase upload --year $(YEAR)
 
 report:
-	@$(PYTHON) reddit_analytics.py
+	@$(PYTHON) ../music-sources-unified/reports/reddit/reddit_analytics.py --reports_dir $(REPORTS_DIR)
 
 test:
 	@echo "Running Reddit Scraper unit tests..."
 	@$(PYTHON) reddit_scraper_tests.py
-	@$(PYTHON) subreddit_config_test.py
-	@$(PYTHON) reddit_analytics_test.py
-	@$(PYTHON) merge_reddit_logs_test.py
-	@$(PYTHON) sync_to_ytmusic_test.py
 
 test-auth:
 	@$(PYTHON) -c "import praw, secret; r = praw.Reddit(client_id=secret.CLIENT, client_secret=secret.SECRET, user_agent=secret.APPNAME); posts = list(r.subreddit('indieheads').top(time_filter='year', limit=1)); print('REDDIT AUTH OK! Sample:', posts[0].title[:60] if posts else 'no posts')"

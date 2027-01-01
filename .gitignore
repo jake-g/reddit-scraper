@@ -17,3 +17,6 @@ secret*
 *.DS_Store
 notebooks/
 config.py
+subreddit_config.py
+reports/
+personal/

@@ -1,5 +1,3 @@
-> **Navigation**: [README](README.md) | [TODO](TODO.md) | [Historical Report](reports/historical_scrape_report.md)
-
 # Reddit Scraper
 
 This module scrapes Reddit music discovery subreddits for YouTube and
@@ -8,43 +6,24 @@ history into a git-friendly ledger, and generates analytics reports.
 
 ## Files
 
-- `subreddit_config.py`: Single source of truth for active clusters (191),
-  banned (55), dated graveyard (25), purgatory (20), 2026 YTMusic `MERGE_MAP`,
-  album allowlist (19), and playlist thresholds.
-- `refresh_year_subreddits.py`: Cross-platform yearly scrape runner reading
-  from `subreddit_config.py` (supports `--dry-run`, `--no-cache`, and
-  `--stats_out`).
-- `refresh_year_subreddits.ps1`: Thin Windows PowerShell wrapper invoking
-  `refresh_year_subreddits.py`.
-- `scrape_subs.py`: Main scraper that fetches media posts and emits per-sub
-  run stats TSVs.
-- `reddit_analytics.py`: Consolidates history into
-  `reports/data/scrape_history.tsv` and generates wide metrics, 7 PNG plots,
-  and `reports/historical_scrape_report.md`.
-- `reddit_scraper_lib.py`: Shared helpers for fetching data and string
-  processing.
-- `merge_reddit_logs.py`: Deduplicates raw scraped TSV logs into
-  `db/new_<YEAR>/` snapshots (ported from `merge_reddit_logs.ipynb`).
-- `sync_to_ytmusic.py`: Resumable 3-phase CLI (`match`, `grade`, `upload`)
-  syncing `db/new_<YEAR>/` entries to YouTube Music using `subreddit_config.py`.
-- `reddit_scraper_tests.py`: Unit tests for library functions.
-- `subreddit_config_test.py`: Unit tests for subreddit config invariants, merge
-  map, and album thresholds.
-- `reddit_analytics_test.py`: Unit tests for history consolidation, upsert
-  idempotency, merge-target resolution, and 7-plot report generation.
-- `merge_reddit_logs_test.py`: Unit tests for cross-year log deduplication and
-  schema preservation.
-- `sync_to_ytmusic_test.py`: Unit tests for title scrubbing, fuzzy scoring, and
-  grading rules.
-- `TODO.md`: Yearly refresh SOP, optional Dec 30 re-run, and 2027 open items.
-- `Makefile`: Automation targets (`help`, `run`, `dry-run`, `merge`,
-  `yt-match`, `yt-grade`, `yt-upload`, `report`, `test`, `test-auth`, `format`,
-  `clean`).
-- `reports/`: Git-friendly consolidated ledger (`data/scrape_history.tsv`),
-  wide summary (`data/subreddit_yearly_metrics.tsv`),
-  `historical_scrape_report.md`, and 7 charts in `plots/*.png`.
-- `legacy/<YYYY>/`: Year-organized archive of older scripts, retired
-  notebooks, deprecated `config.py`, raw logs, and historical `notes.md`.
+- `scrape_subs.py`: Unified CLI to scrape media posts (`--subs` or `--all-subs`
+  from config, `--dry-run` preview) and deduplicate raw logs into
+  `db/new_<YEAR>/` (`--merge --year <YYYY>`).
+- `reddit_scraper_lib.py`: Shared helpers for PRAW fetching, URL parsing, and
+  string matching.
+- `subreddit_config.example.py`: Default configuration with common music
+  discovery subreddits across 7 genre clusters. Copy to `subreddit_config.py`
+  or `personal/subreddit_config.py` (both gitignored) to customize clusters,
+  bans, or merge maps; `scrape_subs.py` falls back to this file automatically.
+- `reddit_scraper_tests.py`: Offline unit tests (library helpers, log merging,
+  and config fallback).
+- `Makefile`: Automation targets (`help`, `run`, `dry-run`, `merge`, `report`,
+  `test`, `test-auth`, `format`, `clean`).
+
+*Cross-service scripts (`sync_reddit_to_ytmusic.py`, `run_reddit_refresh.ps1`)
+and reports (`reports/reddit/`) live in `../music-sources-unified/`. Local
+Reddit-specific config (`subreddit_config.py`, `TODO.md`) lives in gitignored
+`personal/`.*
 
 ## Setup
 
@@ -69,42 +48,17 @@ make report      # Rebuild scrape_history.tsv, metrics TSV, report, and 7 plots
 make run         # Run the yearly scrape (uses cache by default)
 ```
 
-## Timeline Summary
-
-| Date | Milestone |
-| :--- | :--- |
-| Dec 2026 | Restored `secret.py`; centralized `subreddit_config.py`; ran 2026 scrape (12,087 posts) + 25 `top-all` backfills; merged 174 subs (12,994 new rows) into `db/new_2026/`; cleaned 3 YTMusic playlists; ported `merge_reddit_logs.py` and `sync_to_ytmusic.py` with unit tests; built `scrape_history.tsv` and 7-plot analytics |
-| May 2026 | Modularized repository layout and moved notebooks into `notebooks/` |
-| Dec 2025 | Expanded 2025 scrape with deep-research subs and Gemini match grading |
-| Jan 2025 | Tested ML-based match pass/fail classification |
-| Nov 2024 | Updated yearly runner script and completed 2024 full-year scrape |
-| May 2024 | Added manual labels using Gemini Advanced |
-| Jan 2024 | Scraped and processed 2023 full albums |
-| Jan 2023 | Implemented fuzzy match grading for YouTube-Reddit links |
-| Dec 2022 | Expanded scraping to include 2022 subreddit additions |
-| Dec 2021 | Refreshed all-time subreddits and merged entries into central DB |
-| Aug 2019 | Initial commit and start of Reddit scraper project |
-
 ## Highlight Changelog
 
-- **Dec 2026**: Centralized `subreddit_config.py`, ran 2026 scrape and
-  YTMusic sync via ported Python scripts (`merge_reddit_logs.py`,
-  `sync_to_ytmusic.py`), added historical analytics and unit tests, and archived
-  legacy logs and notebooks (see git log and `legacy/2026/notes.md` for
-  details).
-- **May 2026**: Modularized Reddit Scraper directory; moved notebooks to
-  `notebooks/` and updated tracking.
-- **Dec 2025**: Performed 2025 scrape with deep research additions and
-  integrated Gemini-graded ratings.
-- **Jan 2025**: Experimented with Machine Learning for match pass/fail
-  verification.
-- **Nov 2024**: Updated run scripts and performed a full-year run across
-  expanded subreddits.
+- **Jan 2027**: Consolidated scraping, yearly batching, and log merging into `scrape_subs.py`; added `subreddit_config.example.py` and isolated cross-service bridges/reports in `music-sources-unified`.
+- **Dec 2026**: Ported log merging and YTMusic sync from notebooks to Python with unit tests, centralized subreddit config, and completed the 2026 scrape.
+- **May 2026**: Modularized repository layout and moved notebooks into `notebooks/`.
+- **Dec 2025**: Expanded 2025 scrape and integrated Gemini-graded matches.
+- **Jan 2025**: Experimented with ML-based match pass/fail classification.
+- **Nov 2024**: Updated yearly runner and completed the 2024 full-year scrape.
 - **May 2024**: Added manual labels using Gemini Advanced.
-- **Jan 2024**: Scraped and processed albums from 2023.
-- **Jan 2023**: Implemented grading for fuzzy YouTube-Reddit matches.
-- **Dec 2022**: Expanded scraping to include new 2022 subreddits.
-- **Dec 2021**: Refreshed all subreddits for all time and merged entries into
-  the main database.
-- **Nov 2021**: Finalized the first set of subreddits with generated playlists.
+- **Jan 2024**: Scraped and processed 2023 full albums.
+- **Jan 2023**: Implemented fuzzy match grading for YouTube–Reddit links.
+- **Dec 2022**: Expanded scraping with 2022 subreddit additions.
+- **Dec 2021**: Refreshed all-time subreddits and merged entries into the main DB.
 - **Aug 2019**: Initial commit and start of the Reddit scraper project.
